@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-28T13:07:43.266Z",
+ "updatedAt": "2026-11-28T21:45:55.806Z",
  "feeds": {
   "formel1de": {
    "ok": true
@@ -9,6 +9,360 @@
   }
  },
  "items": [
+  {
+   "title": "Antonelli questions Mercedes’ Qualifying run plan in Qatar",
+   "summary": "Kimi Antonelli has called for a review of Mercedes’ Qualifying run plan after missing out on pole position to team mate George Russell in Qatar.",
+   "url": "https://www.formula1.com/en/latest/article/why-did-you-send-me-first-antonelli-questions-mercedes-qualifying-run-plan-in-qatar.pxEMGQt1I1x0JFWI7YEhM",
+   "date": "2026-11-28T21:45:55.787Z",
+   "source": "Formula1.com",
+   "sourceId": "f1com",
+   "lang": "en",
+   "drivers": [
+    "antonelli",
+    "russell"
+   ],
+   "teams": [
+    "mercedes"
+   ],
+   "team": "mercedes",
+   "category": "Rennen",
+   "firstSeen": "2026-11-28T21:45:55.787Z"
+  },
+  {
+   "title": "Mercedes 'in another category' in Qatar – Norris",
+   "summary": "Lando Norris has praised McLaren's Qualifying performance in Qatar but is doubtful the team can challenge Mercedes for victory on Sunday.",
+   "url": "https://www.formula1.com/en/latest/article/theyve-been-in-another-category-norris-doubtful-mclaren-can-challenge-mercedes-for-victory-in-qatar.3YW7bpNm078EAB3lslCjiV",
+   "date": "2026-11-28T21:44:55.787Z",
+   "source": "Formula1.com",
+   "sourceId": "f1com",
+   "lang": "en",
+   "drivers": [
+    "norris"
+   ],
+   "teams": [
+    "mercedes",
+    "mclaren"
+   ],
+   "team": "mercedes",
+   "category": "Rennen",
+   "firstSeen": "2026-11-28T21:45:55.787Z"
+  },
+  {
+   "title": "Leclerc explains the ‘problem’ that impacted Qatar Qualifying",
+   "summary": "Charles Leclerc has identified what affected Ferrari’s pace as they were limited to P7 and P9 in Qualifying for the Qatar Grand Prix.",
+   "url": "https://www.formula1.com/en/latest/article/there-is-something-not-working-leclerc-explains-the-problem-that-impacted-his-qatar-qualifying.3pRfCOwi1D8Incz1sqMlWB",
+   "date": "2026-11-28T21:43:55.787Z",
+   "source": "Formula1.com",
+   "sourceId": "f1com",
+   "lang": "en",
+   "drivers": [
+    "leclerc"
+   ],
+   "teams": [
+    "ferrari"
+   ],
+   "team": "ferrari",
+   "category": "Rennen",
+   "firstSeen": "2026-11-28T21:45:55.787Z"
+  },
+  {
+   "title": "Red Bull 'not quick enough' in Qatar Qualifying – Verstappen",
+   "summary": "Max Verstappen believes that Red Bull are \"not quick enough\" ahead of the Qatar Grand Prix, with the Dutchman and team mate Isack Hadjar set to start on the third row of the grid.",
+   "url": "https://www.formula1.com/en/latest/article/were-not-quick-enough-verstappen-laments-red-bulls-lack-of-pace-in-qatar-gp-qualifying.4MXc5z8aK8D4Mn5MG1a2ix",
+   "date": "2026-11-28T21:42:55.787Z",
+   "source": "Formula1.com",
+   "sourceId": "f1com",
+   "lang": "en",
+   "drivers": [
+    "max_verstappen",
+    "hadjar"
+   ],
+   "teams": [
+    "red_bull"
+   ],
+   "team": "red_bull",
+   "category": "Rennen",
+   "firstSeen": "2026-11-28T21:45:55.787Z"
+  },
+  {
+   "title": "Camara handed penalty after Qatar Qualifying incident",
+   "summary": "Haas' Rafael Camara is set to serve a penalty following an incident during Q2 of Qualifying for the Qatar Grand Prix.",
+   "url": "https://www.formula1.com/en/latest/article/camara-handed-penalty-after-qatar-qualifying-incident-with-bortoleto.7x7J1uorVBmypRfRZA9QNz",
+   "date": "2026-11-28T21:41:55.787Z",
+   "source": "Formula1.com",
+   "sourceId": "f1com",
+   "lang": "en",
+   "drivers": [
+    "rafael_camara"
+   ],
+   "teams": [
+    "haas"
+   ],
+   "team": "haas",
+   "category": "Regeln",
+   "firstSeen": "2026-11-28T21:45:55.787Z"
+  },
+  {
+   "title": "Russell hails ‘absolutely brilliant’ Mercedes in Qatar Qualifying",
+   "summary": "George Russell has reacted to his return to pole position during Qualifying for the Qatar Grand Prix.",
+   "url": "https://www.formula1.com/en/latest/article/its-been-a-while-russell-hails-absolutely-brilliant-mercedes-in-qatar-qualifying.6hsrn7lA2Dgtuf1CIx45Q4",
+   "date": "2026-11-28T21:40:55.787Z",
+   "source": "Formula1.com",
+   "sourceId": "f1com",
+   "lang": "en",
+   "drivers": [
+    "russell"
+   ],
+   "teams": [
+    "mercedes"
+   ],
+   "team": "mercedes",
+   "category": "Rennen",
+   "firstSeen": "2026-11-28T21:45:55.787Z"
+  },
+  {
+   "title": "Russell seizes pole in Qatar ahead of Antonelli and Norris",
+   "summary": "Mercedes' George Russell will line up in pole position for the Qatar Grand Prix, ahead of team mate Kimi Antonelli and McLaren's Lando Norris.",
+   "url": "https://www.formula1.com/en/latest/article/russell-seizes-pole-position-for-qatar-grand-prix-ahead-of-antonelli-and-norris.35eDWSp6CLyv0Nmq5zxhXi",
+   "date": "2026-11-28T21:39:55.787Z",
+   "source": "Formula1.com",
+   "sourceId": "f1com",
+   "lang": "en",
+   "drivers": [
+    "russell",
+    "antonelli",
+    "norris"
+   ],
+   "teams": [
+    "mercedes",
+    "mclaren"
+   ],
+   "team": "mercedes",
+   "category": "Rennen",
+   "firstSeen": "2026-11-28T21:45:55.787Z"
+  },
+  {
+   "title": "Betting mistakes to avoid during the Qatar Grand Prix",
+   "summary": "Safer gambling is important, so we’ve flagged some key areas where you should keep a cool head when betting during Sunday's race in Lusail.",
+   "url": "https://www.formula1.com/en/latest/article/betting-mistakes-to-avoid-when-watching-the-qatar-grand-prix.71RLWn0uOOlKDJQYpp7rc7",
+   "date": "2026-11-28T21:38:55.787Z",
+   "source": "Formula1.com",
+   "sourceId": "f1com",
+   "lang": "en",
+   "drivers": [],
+   "teams": [],
+   "team": null,
+   "category": "Rennen",
+   "firstSeen": "2026-11-28T21:45:55.787Z"
+  },
+  {
+   "title": "Stenshorne dominates in Qatar to mark F2’s 250th race",
+   "summary": "Martinius Stenshorne took a commanding victory in the Formula 2 Sprint Race in Qatar.",
+   "url": "https://www.formula1.com/en/latest/article/f2-stenshorne-dominates-in-qatar-to-mark-formula-2s-250th-race.5XKHFY9sCurHIGKoobcb73",
+   "date": "2026-11-28T21:37:55.787Z",
+   "source": "Formula1.com",
+   "sourceId": "f1com",
+   "lang": "en",
+   "drivers": [],
+   "teams": [],
+   "team": null,
+   "category": "Rennen",
+   "firstSeen": "2026-11-28T21:45:55.787Z"
+  },
+  {
+   "title": "AS IT HAPPENED: Russell beats Antonelli to Qatar GP pole",
+   "summary": "Live coverage of Saturday's Qualifying session for the 2026 Qatar Grand Prix.",
+   "url": "https://www.formula1.com/en/latest/article/live-coverage-qualifying-in-qatar-2026.7bvFDt8DoTdWy7ypbMykjN",
+   "date": "2026-11-28T21:36:55.787Z",
+   "source": "Formula1.com",
+   "sourceId": "f1com",
+   "lang": "en",
+   "drivers": [
+    "russell",
+    "antonelli"
+   ],
+   "teams": [],
+   "team": "mercedes",
+   "category": "Rennen",
+   "firstSeen": "2026-11-28T21:45:55.787Z"
+  },
+  {
+   "title": "Fans empört: FIA-Präsident vergleicht Katar mit Mexiko und Brasilien",
+   "summary": "FIA-Präsident Mohammed Ben Sulayem sorgt nach dem Qualifying in Katar mit einer ungewöhnlichen Frage an George Russell und Lando Norris für heftige Reaktionen",
+   "url": "https://www.formel1.de/nc/150102",
+   "date": "2026-11-28T21:34:21.000Z",
+   "source": "Formel1.de",
+   "sourceId": "formel1de",
+   "lang": "de",
+   "drivers": [
+    "russell",
+    "norris"
+   ],
+   "teams": [],
+   "team": "mercedes",
+   "category": "Regeln",
+   "firstSeen": "2026-11-28T21:45:55.787Z"
+  },
+  {
+   "title": "Oscar Piastri nach P4 in Katar erleichtert: Fahren fühlt sich wieder \"natürlicher\" an",
+   "summary": "Oscar Piastri fühlt sich in Katar wieder wohler im McLaren, erklärt seine Fortschritte und analysiert den überraschend grossen Rückstand auf Mercedes",
+   "url": "https://www.formel1.de/nc/150101",
+   "date": "2026-11-28T20:57:21.000Z",
+   "source": "Formel1.de",
+   "sourceId": "formel1de",
+   "lang": "de",
+   "drivers": [
+    "piastri"
+   ],
+   "teams": [
+    "mercedes",
+    "mclaren"
+   ],
+   "team": "mclaren",
+   "category": "News",
+   "firstSeen": "2026-11-28T21:45:55.787Z"
+  },
+  {
+   "title": "Wolff verteidigt Team gegen Antonelli-Frust: \"Es gibt einen guten Grund!\"",
+   "summary": "Trotz Platz zwei war Kimi Antonelli nach dem Qualifying in Katar sauer, da Mercedes seinem Wunsch nicht nachgekommen war: Toto Wolff erklärt den Hintergrund",
+   "url": "https://www.formel1.de/nc/150100",
+   "date": "2026-11-28T20:36:30.000Z",
+   "source": "Formel1.de",
+   "sourceId": "formel1de",
+   "lang": "de",
+   "drivers": [
+    "antonelli"
+   ],
+   "teams": [
+    "mercedes"
+   ],
+   "team": "mercedes",
+   "category": "Rennen",
+   "firstSeen": "2026-11-28T21:45:55.787Z"
+  },
+  {
+   "title": "Katar-Qualifying: Russell auf Pole, aber bei Mercedes gibt's Redebedarf",
+   "summary": "Mercedes dominiert das Qualifying zum Grand Prix von Katar letztendlich klar, doch teamintern gibt es nach der Pole von George Russell Redebedarf",
+   "url": "https://www.formel1.de/nc/150099",
+   "date": "2026-11-28T19:45:26.000Z",
+   "source": "Formel1.de",
+   "sourceId": "formel1de",
+   "lang": "de",
+   "drivers": [
+    "russell"
+   ],
+   "teams": [
+    "mercedes"
+   ],
+   "team": "mercedes",
+   "category": "Rennen",
+   "firstSeen": "2026-11-28T21:45:55.787Z"
+  },
+  {
+   "title": "Die Qualifying-, Sprint- und Rennduelle der Formel-1-Saison 2026",
+   "summary": "Der aktuelle Zwischenstand bei den Qualifying- und Rennduellen der Teamkollegen in der Formel-1-Saison 2026",
+   "url": "https://www.formel1.de/nc/146557",
+   "date": "2026-11-28T19:14:48.000Z",
+   "source": "Formel1.de",
+   "sourceId": "formel1de",
+   "lang": "de",
+   "drivers": [],
+   "teams": [],
+   "team": null,
+   "category": "Rennen",
+   "firstSeen": "2026-11-28T21:45:55.787Z"
+  },
+  {
+   "title": "E-Auto mit Soundgenerator: Dieses Beispiel nennt Kimi Antonelli",
+   "summary": "Andrea Kimi Antonelli freut sich auf die Rückkehr der V8-Motoren und erklärt anhand eines Elektroautos, wie Sound das Geschwindigkeitsempfinden beeinflusst",
+   "url": "https://www.formel1.de/nc/150098",
+   "date": "2026-11-28T16:04:01.000Z",
+   "source": "Formel1.de",
+   "sourceId": "formel1de",
+   "lang": "de",
+   "drivers": [
+    "antonelli"
+   ],
+   "teams": [],
+   "team": "mercedes",
+   "category": "News",
+   "firstSeen": "2026-11-28T21:45:55.787Z"
+  },
+  {
+   "title": "Drittes Training Katar: Mercedes dominiert, Probleme bei Nico Hülkenberg",
+   "summary": "Kimi Antonelli sammelt in Doha weiterhin Bestzeiten und geht als Favorit ins Qualifying, während Lewis Hamilton mit dem Ferrari noch zu kämpfen hat",
+   "url": "https://www.formel1.de/nc/150097",
+   "date": "2026-11-28T15:47:00.000Z",
+   "source": "Formel1.de",
+   "sourceId": "formel1de",
+   "lang": "de",
+   "drivers": [
+    "hulkenberg",
+    "antonelli",
+    "hamilton"
+   ],
+   "teams": [
+    "mercedes",
+    "ferrari"
+   ],
+   "team": "mercedes",
+   "category": "Rennen",
+   "firstSeen": "2026-11-28T21:45:55.787Z"
+  },
+  {
+   "title": "Russell deutet an: Ich kenne Toto Wolffs wahre Meinung zum Zoff mit Verstappen",
+   "summary": "Nach dem Zoff mit Verstappen verrät Russell, wie der gemeinsame Rückflug mit Toto Wolff verlaufen ist - und deutet an, wie der Mercedes-Teamchef über den Streit denkt",
+   "url": "https://www.formel1.de/nc/150096",
+   "date": "2026-11-28T15:24:28.000Z",
+   "source": "Formel1.de",
+   "sourceId": "formel1de",
+   "lang": "de",
+   "drivers": [
+    "russell",
+    "max_verstappen"
+   ],
+   "teams": [
+    "mercedes"
+   ],
+   "team": "mercedes",
+   "category": "News",
+   "firstSeen": "2026-11-28T21:45:55.787Z"
+  },
+  {
+   "title": "Brundle: Warum Russell die Attacke von Verstappen als Kompliment sehen sollte",
+   "summary": "Max Verstappen und George Russell lieferten sich in Vegas ein hitziges Duell: Martin Brundle sieht die Attacken des Red-Bull-Piloten sogar als Kompliment für den Briten",
+   "url": "https://www.formel1.de/nc/150095",
+   "date": "2026-11-28T14:24:04.000Z",
+   "source": "Formel1.de",
+   "sourceId": "formel1de",
+   "lang": "de",
+   "drivers": [
+    "russell",
+    "max_verstappen"
+   ],
+   "teams": [
+    "red_bull"
+   ],
+   "team": "mercedes",
+   "category": "News",
+   "firstSeen": "2026-11-28T21:45:55.787Z"
+  },
+  {
+   "title": "Laurent Mekies: Max Verstappen \"der beste Sensor\" im Auto",
+   "summary": "Für Laurent Mekies war die Vertragsverlängerung in einer schwierigen Phase der Wendepunkt für Max Verstappen - Niederländer der \"beste Sensor\" im Auto",
+   "url": "https://www.formel1.de/nc/150094",
+   "date": "2026-11-28T13:24:04.000Z",
+   "source": "Formel1.de",
+   "sourceId": "formel1de",
+   "lang": "de",
+   "drivers": [
+    "max_verstappen"
+   ],
+   "teams": [],
+   "team": "red_bull",
+   "category": "Transfer",
+   "firstSeen": "2026-11-28T21:45:55.787Z"
+  },
   {
    "title": "Mit V8-Einführung: Das klassische DRS könnte Overtake-Modus wieder ersetzen",
    "summary": "Gemeinsam mit den V8-Motoren könnte 2030 auch ein bekanntes Überholsystem in die Formel 1 zurückkehren: die FIA prüft eine Kombination aus DRS und Push-to-Pass",
@@ -76,7 +430,7 @@
    "title": "Nach 18 Jahren Pirelli: Bekommt die Formel 1 einen neuen Reifenlieferanten?",
    "summary": "Pirelli bekommt offenbar einen neuen Herausforderer: Hankook bereitet nach Informationen von Motorsport-Total.com einen Angriff auf den Formel-1-Vertrag vor",
    "url": "https://www.formel1.de/nc/150088",
-   "date": "2026-11-28T08:00:04.000Z",
+   "date": "2026-11-28T08:00:00.000Z",
    "source": "Formel1.de",
    "sourceId": "formel1de",
    "lang": "de",
@@ -672,343 +1026,6 @@
    "team": "red_bull",
    "category": "News",
    "firstSeen": "2026-11-27T13:56:12.236Z"
-  },
-  {
-   "title": "Cadillac muss länger warten: Warum sich ein wichtiger Fortschritt verzögert",
-   "summary": "Ein wichtiger Baustein für die Zukunft des Formel-1-Teams Cadillac steht erst mit Verspätung zur Verfügung: Was das für die Entwicklung des Rennstalls bedeutet",
-   "url": "https://www.formel1.de/nc/150064",
-   "date": "2026-11-27T07:56:04.000Z",
-   "source": "Formel1.de",
-   "sourceId": "formel1de",
-   "lang": "de",
-   "drivers": [],
-   "teams": [
-    "cadillac"
-   ],
-   "team": "cadillac",
-   "category": "News",
-   "firstSeen": "2026-11-27T13:56:12.236Z"
-  },
-  {
-   "title": "Kimi Antonelli gibt zu: Fokus hat nachgelassen, seit ich Weltmeister bin",
-   "summary": "Kimi Antonelli räumt ein, dass sein Fokus nach dem Titelgewinn nachgelassen hat: Der Fehler in Brasilien wäre ihm im Titelkampf vermutlich nicht passiert",
-   "url": "https://www.formel1.de/nc/150063",
-   "date": "2026-11-27T07:04:25.000Z",
-   "source": "Formel1.de",
-   "sourceId": "formel1de",
-   "lang": "de",
-   "drivers": [
-    "antonelli"
-   ],
-   "teams": [],
-   "team": "mercedes",
-   "category": "News",
-   "firstSeen": "2026-11-27T13:56:12.236Z"
-  },
-  {
-   "title": "Persönliche Gründe: Gianpiero Lambiase fehlt Red Bull in Katar",
-   "summary": "Max Verstappens Renningenieur Gianpiero Lambiase wird in Katar und vielleicht auch Abu Dhabi aus persönlichen Gründen fehlen - Nachfolger übernimmt erneut",
-   "url": "https://www.formel1.de/nc/150062",
-   "date": "2026-11-27T06:30:00.000Z",
-   "source": "Formel1.de",
-   "sourceId": "formel1de",
-   "lang": "de",
-   "drivers": [],
-   "teams": [
-    "red_bull"
-   ],
-   "team": "red_bull",
-   "category": "Transfer",
-   "firstSeen": "2026-11-27T13:56:12.236Z"
-  },
-  {
-   "title": "Nico Rosberg: Was ihn der Formel-1-WM-Titel 2016 wirklich gekostet hat",
-   "summary": "Schlafmangel, panische Angst und ein zitternder Fuss: Nico Rosberg schildert, was sich bei den entscheidenden Formel-1-Rennen 2016 hinter den Kulissen abspielte",
-   "url": "https://www.formel1.de/nc/150061",
-   "date": "2026-11-27T05:06:04.000Z",
-   "source": "Formel1.de",
-   "sourceId": "formel1de",
-   "lang": "de",
-   "drivers": [],
-   "teams": [],
-   "team": null,
-   "category": "Rennen",
-   "firstSeen": "2026-11-27T13:56:12.236Z"
-  },
-  {
-   "title": "What could shake up the Qatar betting markets?",
-   "summary": "After the lights go out in Lusail, clued-up bettors will be poised to make smart betting decisions in real time markets.",
-   "url": "https://www.formula1.com/en/latest/article/what-could-turn-the-race-on-its-head-during-the-qatar-grand-prix.4En8C9V0hDrmUFFiwxjmu1",
-   "date": "2026-11-26T23:01:58.283Z",
-   "source": "Formula1.com",
-   "sourceId": "f1com",
-   "lang": "en",
-   "drivers": [],
-   "teams": [],
-   "team": null,
-   "category": "News",
-   "firstSeen": "2026-11-26T23:01:58.283Z"
-  },
-  {
-   "title": "Russell reacts to Verstappen’s Las Vegas comments",
-   "summary": "After tensions between himself and Max Verstappen resurfaced following the Las Vegas Grand Prix, George Russell has given his take on how the situation stands.",
-   "url": "https://www.formula1.com/en/latest/article/it-was-quite-amusing-russell-shares-his-reaction-to-verstappens-las-vegas-comments.6sv6Xkop4lBcCxge8ZgxXv",
-   "date": "2026-11-26T23:00:58.283Z",
-   "source": "Formula1.com",
-   "sourceId": "f1com",
-   "lang": "en",
-   "drivers": [
-    "russell",
-    "max_verstappen"
-   ],
-   "teams": [],
-   "team": "mercedes",
-   "category": "Rennen",
-   "firstSeen": "2026-11-26T23:01:58.283Z"
-  },
-  {
-   "title": "Leclerc and Hamilton address aftermath of Las Vegas clash",
-   "summary": "After contact limited them to the lower end of the points in Las Vegas, Charles Leclerc and Lewis Hamilton have insisted they’re working towards a solution to avoid further intra-team incidents.",
-   "url": "https://www.formula1.com/en/latest/article/were-all-disappointed-leclerc-and-hamilton-address-aftermath-of-las-vegas-clash.34d9bV1J0varyAnDCWPAjU",
-   "date": "2026-11-26T22:59:58.283Z",
-   "source": "Formula1.com",
-   "sourceId": "f1com",
-   "lang": "en",
-   "drivers": [
-    "leclerc",
-    "hamilton"
-   ],
-   "teams": [],
-   "team": "ferrari",
-   "category": "News",
-   "firstSeen": "2026-11-26T23:01:58.283Z"
-  },
-  {
-   "title": "Lindblad left ‘trying to hold back tears’ after Las Vegas spin",
-   "summary": "The Las Vegas Grand Prix ended in heartbreak for Arvid Lindblad, with the Racing Bulls driver having since opened up about the emotions he experienced following his spin out of the race.",
-   "url": "https://www.formula1.com/en/latest/article/lindblad-left-trying-to-hold-back-tears-after-las-vegas-spin-as-he-reflects-on-emotional-social-media-post.6eGFigwGZhsbeR31PHHf4j",
-   "date": "2026-11-26T22:58:58.283Z",
-   "source": "Formula1.com",
-   "sourceId": "f1com",
-   "lang": "en",
-   "drivers": [
-    "arvid_lindblad"
-   ],
-   "teams": [
-    "rb"
-   ],
-   "team": "rb",
-   "category": "Rennen",
-   "firstSeen": "2026-11-26T23:01:58.283Z"
-  },
-  {
-   "title": "Camara reacts to decision to sacrifice F2 title challenge",
-   "summary": "Rafael Camara will see out the 2026 season with Haas instead of pursuing the Formula 2 title.",
-   "url": "https://www.formula1.com/en/latest/article/obviously-not-easy-camara-reacts-to-decision-to-sacrifice-f2-title-challenge-for-haas-drive.ltxdSbb5ibvHqIXHBAMId",
-   "date": "2026-11-26T22:57:58.283Z",
-   "source": "Formula1.com",
-   "sourceId": "f1com",
-   "lang": "en",
-   "drivers": [
-    "rafael_camara"
-   ],
-   "teams": [
-    "haas"
-   ],
-   "team": "haas",
-   "category": "News",
-   "firstSeen": "2026-11-26T23:01:58.283Z"
-  },
-  {
-   "title": "Bearman reflects on new Haas deal and Ferrari hopes",
-   "summary": "Ollie Bearman arrives into the Qatar Grand Prix weekend with his future finally confirmed, following the announcement that he will continue to drive for Haas in 2027.",
-   "url": "https://www.formula1.com/en/latest/article/im-looking-forward-to-the-future-bearman-reflects-on-new-haas-deal-and-hopes-of-dream-ferrari-drive.2HEQCXu8ItvVTJrmYBR5H1",
-   "date": "2026-11-26T22:56:58.283Z",
-   "source": "Formula1.com",
-   "sourceId": "f1com",
-   "lang": "en",
-   "drivers": [
-    "bearman"
-   ],
-   "teams": [
-    "ferrari",
-    "haas"
-   ],
-   "team": "ferrari",
-   "category": "Rennen",
-   "firstSeen": "2026-11-26T23:01:58.283Z"
-  },
-  {
-   "title": "Norris concedes 2026 ‘certainly not been our finest’ year",
-   "summary": "Lando Norris has reflected on how his position in the championship has changed over the last 12 months, accepting that “you can’t win them all”.",
-   "url": "https://www.formula1.com/en/latest/article/you-cant-win-them-all-norris-concedes-it-hasnt-been-mclarens-finest-year-in-2026-assessment.bJdxL08P1IOeV8wzQkUsX",
-   "date": "2026-11-26T22:55:58.283Z",
-   "source": "Formula1.com",
-   "sourceId": "f1com",
-   "lang": "en",
-   "drivers": [
-    "norris"
-   ],
-   "teams": [],
-   "team": "mclaren",
-   "category": "Rennen",
-   "firstSeen": "2026-11-26T23:01:58.283Z"
-  },
-  {
-   "title": "Kimi Antonelli: Ich will mit Max Verstappen auf die Nordschleife!",
-   "summary": "Auch nach seiner ersten Weltmeisterschaft träumt Kimi Antonelli davon, gemeinsam mit Max Verstappen auf der Nordschleife zu fahren",
-   "url": "https://www.formel1.de/nc/150060",
-   "date": "2026-11-26T20:52:07.000Z",
-   "source": "Formel1.de",
-   "sourceId": "formel1de",
-   "lang": "de",
-   "drivers": [
-    "antonelli",
-    "max_verstappen"
-   ],
-   "teams": [],
-   "team": "mercedes",
-   "category": "News",
-   "firstSeen": "2026-11-26T23:01:58.283Z"
-  },
-  {
-   "title": "Max Verstappen: Schwiegervater ein Grund, warum er Indy 500 nicht fahren will",
-   "summary": "In Katar erklärt Max Verstappen, warum er auch nach dem spektakulären Grand Prix von Las Vegas nicht an einem Indy 500 teilnehmen möchte",
-   "url": "https://www.formel1.de/nc/150059",
-   "date": "2026-11-26T20:09:00.000Z",
-   "source": "Formel1.de",
-   "sourceId": "formel1de",
-   "lang": "de",
-   "drivers": [
-    "max_verstappen"
-   ],
-   "teams": [],
-   "team": "red_bull",
-   "category": "Rennen",
-   "firstSeen": "2026-11-26T23:01:58.283Z"
-  },
-  {
-   "title": "Formel 1 statt Formel-2-Titel: Rafael Camara ist \"ein bisschen traurig\"",
-   "summary": "Rafael Camara wird keine Chance bekommen, in Katar und Abu Dhabi um den Titel in der Formel 2 kämpfen zu können, was der Haas-Pilot ziemlich schade findet",
-   "url": "https://www.formel1.de/nc/150058",
-   "date": "2026-11-26T20:00:00.000Z",
-   "source": "Formel1.de",
-   "sourceId": "formel1de",
-   "lang": "de",
-   "drivers": [
-    "rafael_camara"
-   ],
-   "teams": [
-    "haas"
-   ],
-   "team": "haas",
-   "category": "News",
-   "firstSeen": "2026-11-26T23:01:58.283Z"
-  },
-  {
-   "title": "\"Ich bin noch nicht darüber hinweg\": Lindblad spricht über Las-Vegas-Patzer",
-   "summary": "Nach seinem Patzer beim Grossen Preis von Las Vegas spricht Arvid Lindblad offen darüber, wie sehr in diese verpasste Chance weiterhin verfolgt",
-   "url": "https://www.formel1.de/nc/150057",
-   "date": "2026-11-26T18:54:21.000Z",
-   "source": "Formel1.de",
-   "sourceId": "formel1de",
-   "lang": "de",
-   "drivers": [
-    "arvid_lindblad"
-   ],
-   "teams": [],
-   "team": "rb",
-   "category": "News",
-   "firstSeen": "2026-11-26T23:01:58.283Z"
-  },
-  {
-   "title": "Eine Woche nach Las Vegas: Das sagen die Ferrari-Piloten jetzt!",
-   "summary": "Charles Leclerc und Lewis Hamilton verweisen trotz der jüngsten Vorkommnisse auf eine gute Beziehung untereinander, möchten zu Konsequenzen aber nichts sagen",
-   "url": "https://www.formel1.de/nc/150056",
-   "date": "2026-11-26T18:49:14.000Z",
-   "source": "Formel1.de",
-   "sourceId": "formel1de",
-   "lang": "de",
-   "drivers": [
-    "leclerc",
-    "hamilton"
-   ],
-   "teams": [
-    "ferrari"
-   ],
-   "team": "ferrari",
-   "category": "News",
-   "firstSeen": "2026-11-26T23:01:58.283Z"
-  },
-  {
-   "title": "Isack Hadjar verrät Grund für rätselhaften Frontflügelbruch in Las Vegas",
-   "summary": "Der rätselhafte Defekt am Frontflügel kostete Isack Hadjar in Las Vegas ein starkes Ergebnis: Der Red-Bull-Pilot erklärt, warum sein Flügel plötzlich auseinanderbrach",
-   "url": "https://www.formel1.de/nc/150055",
-   "date": "2026-11-26T18:35:24.000Z",
-   "source": "Formel1.de",
-   "sourceId": "formel1de",
-   "lang": "de",
-   "drivers": [
-    "hadjar"
-   ],
-   "teams": [
-    "red_bull"
-   ],
-   "team": "red_bull",
-   "category": "Technik",
-   "firstSeen": "2026-11-26T23:01:58.283Z"
-  },
-  {
-   "title": "George Russell: Ich stehe zu dem, was ich über Max Verstappen gesagt habe",
-   "summary": "Trotz seiner bitteren Niederlage beim Grand Prix von Las Vegas steht George Russell zu seiner Kritik an Max Verstappen",
-   "url": "https://www.formel1.de/nc/150054",
-   "date": "2026-11-26T17:45:03.000Z",
-   "source": "Formel1.de",
-   "sourceId": "formel1de",
-   "lang": "de",
-   "drivers": [
-    "russell",
-    "max_verstappen"
-   ],
-   "teams": [],
-   "team": "mercedes",
-   "category": "Rennen",
-   "firstSeen": "2026-11-26T23:01:58.283Z"
-  },
-  {
-   "title": "Leclerc räumt mit Gerüchten auf: Was wirklich in seinem Ferrari-Vertrag steht",
-   "summary": "Nach der Kollision mit Lewis Hamilton in Las Vegas kursierten neue Gerüchte über den Ferrari-Vertrag von Charles Leclerc: Jetzt reagiert der Monegasse - und klärt auf",
-   "url": "https://www.formel1.de/nc/150053",
-   "date": "2026-11-26T17:38:40.000Z",
-   "source": "Formel1.de",
-   "sourceId": "formel1de",
-   "lang": "de",
-   "drivers": [
-    "leclerc",
-    "hamilton"
-   ],
-   "teams": [
-    "ferrari"
-   ],
-   "team": "ferrari",
-   "category": "Transfer",
-   "firstSeen": "2026-11-26T23:01:58.283Z"
-  },
-  {
-   "title": "\"Völlig sinnlos\": Schumacher rechnet nach Fahrfehler mit George Russell ab",
-   "summary": "Ralf Schumacher übt nach dem Fahrfehler von George Russell in Las Vegas deutliche Kritik: Er vermutet, dass sogar Toto Wolff den Briten nicht mehr richtig ernst nimmt",
-   "url": "https://www.formel1.de/nc/150052",
-   "date": "2026-11-26T16:55:43.000Z",
-   "source": "Formel1.de",
-   "sourceId": "formel1de",
-   "lang": "de",
-   "drivers": [
-    "russell"
-   ],
-   "teams": [],
-   "team": "mercedes",
-   "category": "News",
-   "firstSeen": "2026-11-26T23:01:58.283Z"
   }
  ]
 }
