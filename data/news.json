@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-29T03:04:07.604Z",
+ "updatedAt": "2026-11-29T13:28:05.770Z",
  "feeds": {
   "formel1de": {
    "ok": true
@@ -9,6 +9,239 @@
   }
  },
  "items": [
+  {
+   "title": "Our final Qatar Grand Prix betting predictions",
+   "summary": "Our expert betting writers bring you their final predictions and latest odds before the Qatar Grand Prix.",
+   "url": "https://www.formula1.com/en/latest/article/our-final-qatar-grand-prix-betting-predictions-before-lights-out-at-lusail-international-circuit.2dx6X3pu7ywa7QbAuYBCf6",
+   "date": "2026-11-29T13:28:05.747Z",
+   "source": "Formula1.com",
+   "sourceId": "f1com",
+   "lang": "en",
+   "drivers": [],
+   "teams": [],
+   "team": null,
+   "category": "Rennen",
+   "firstSeen": "2026-11-29T13:28:05.747Z"
+  },
+  {
+   "title": "Our Qatar GP Bet Builder as Russell starts on pole",
+   "summary": "We have picked a five-leg Bet Builder for Qatar, including podium and top-six finish selections.",
+   "url": "https://www.formula1.com/en/latest/article/our-qatar-grand-prix-bet-builder-selections-after-george-russell-claims-pole-position.7wzHjoOmW9wT3vmNIKMDd8",
+   "date": "2026-11-29T13:27:05.747Z",
+   "source": "Formula1.com",
+   "sourceId": "f1com",
+   "lang": "en",
+   "drivers": [
+    "russell"
+   ],
+   "teams": [],
+   "team": "mercedes",
+   "category": "Rennen",
+   "firstSeen": "2026-11-29T13:28:05.747Z"
+  },
+  {
+   "title": "F1 drivers pay tribute to retiring MotoGP legend Marquez",
+   "summary": "Drivers have paid tribute to legendary motorcycle racer Marc Marquez, who recently announced his retirement after winning a record-equalling eighth MotoGP title.",
+   "url": "https://www.formula1.com/en/latest/article/it-is-unbelievable-what-he-has-achieved-f1-drivers-pay-tribute-to-retiring-motogp-legend-marc-marquez.yOhgaz9R8orc8Wf3ApXLm",
+   "date": "2026-11-29T13:26:05.747Z",
+   "source": "Formula1.com",
+   "sourceId": "f1com",
+   "lang": "en",
+   "drivers": [],
+   "teams": [],
+   "team": null,
+   "category": "News",
+   "firstSeen": "2026-11-29T13:28:05.747Z"
+  },
+  {
+   "title": "Bearman surprises Haas with 'perfect lap' to earn P11 in Qatar",
+   "summary": "Haas' Ollie Bearman executed a superb lap to qualify P11 for the Qatar Grand Prix.",
+   "url": "https://www.formula1.com/en/latest/article/i-pushed-it-to-the-absolute-limit-bearman-surprises-haas-with-perfect-lap-to-earn-p11-in-qatar.7mrKzD3EqU8aIASAyKYfWM",
+   "date": "2026-11-29T13:25:05.747Z",
+   "source": "Formula1.com",
+   "sourceId": "f1com",
+   "lang": "en",
+   "drivers": [
+    "bearman"
+   ],
+   "teams": [
+    "haas"
+   ],
+   "team": "haas",
+   "category": "Rennen",
+   "firstSeen": "2026-11-29T13:28:05.747Z"
+  },
+  {
+   "title": "Gasly identifies where Alpine are lacking in Qatar",
+   "summary": "Pierre Gasly and Franco Colapinto reflected on a challenging Qualifying for the Qatar Grand Prix as Alpine struggled to replicate their impressive Las Vegas form.",
+   "url": "https://www.formula1.com/en/latest/article/gasly-identifies-where-alpine-are-lacking-in-qatar-as-he-reflects-on-challenging-weekend-so-far.3JndYziyDQgtdw8jVuBVqA",
+   "date": "2026-11-29T13:24:05.747Z",
+   "source": "Formula1.com",
+   "sourceId": "f1com",
+   "lang": "en",
+   "drivers": [
+    "gasly",
+    "colapinto"
+   ],
+   "teams": [
+    "alpine"
+   ],
+   "team": "alpine",
+   "category": "Rennen",
+   "firstSeen": "2026-11-29T13:28:05.747Z"
+  },
+  {
+   "title": "Max Verstappen nach Red-Bull-Rückschlag: \"Manchmal ist das ganz gut\"",
+   "summary": "Nach zuletzt starken Wochenenden erlebt Red Bull in Katar einen Rückschlag - Max Verstappen sieht darin allerdings auch etwas Positives und denkt bereits an 2027",
+   "url": "https://www.formel1.de/nc/150119",
+   "date": "2026-11-29T13:23:27.000Z",
+   "source": "Formel1.de",
+   "sourceId": "formel1de",
+   "lang": "de",
+   "drivers": [
+    "max_verstappen"
+   ],
+   "teams": [
+    "red_bull"
+   ],
+   "team": "red_bull",
+   "category": "News",
+   "firstSeen": "2026-11-29T13:28:05.747Z"
+  },
+  {
+   "title": "Pirelli setzt ein Limit - doch McLaren sieht ein ganz anderes Problem",
+   "summary": "Starker Reifenverschleiss, aber kaum Zeitverlust: In Katar entsteht eine ungewöhnliche Situation - McLaren-Teamchef Stella sieht deshalb Pirelli in der Pflicht",
+   "url": "https://www.formel1.de/nc/150118",
+   "date": "2026-11-29T12:15:52.000Z",
+   "source": "Formel1.de",
+   "sourceId": "formel1de",
+   "lang": "de",
+   "drivers": [],
+   "teams": [
+    "mclaren"
+   ],
+   "team": "mclaren",
+   "category": "News",
+   "firstSeen": "2026-11-29T13:28:05.747Z"
+  },
+  {
+   "title": "Hülkenberg ratlos nach Qualifying: \"Wir haben noch Hausaufgaben zu erledigen\"",
+   "summary": "Nico Hülkenberg konnte mit Audi keinen Punktsieg gegen Haas landen und rätselt über die fehlende Pace im Qualifying zum Formel-1-Rennen in Katar",
+   "url": "https://www.formel1.de/nc/150117",
+   "date": "2026-11-29T10:00:35.000Z",
+   "source": "Formel1.de",
+   "sourceId": "formel1de",
+   "lang": "de",
+   "drivers": [
+    "hulkenberg"
+   ],
+   "teams": [
+    "haas",
+    "audi"
+   ],
+   "team": "audi",
+   "category": "Rennen",
+   "firstSeen": "2026-11-29T13:28:05.747Z"
+  },
+  {
+   "title": "Formel 1: Katar-Entscheidung kostete Domenicali mehrere schlaflose Nächte",
+   "summary": "Die Sicherheitslage im Nahen Osten stellte die Formel 1 vor schwierige Entscheidungen - Stefano Domenicali spricht nun über schlaflose Nächte und Druck",
+   "url": "https://www.formel1.de/nc/150115",
+   "date": "2026-11-29T09:35:32.000Z",
+   "source": "Formel1.de",
+   "sourceId": "formel1de",
+   "lang": "de",
+   "drivers": [],
+   "teams": [],
+   "team": null,
+   "category": "News",
+   "firstSeen": "2026-11-29T13:28:05.747Z"
+  },
+  {
+   "title": "\"Botschaft an das gesamte Fahrerlager\": Andrea Stella erklärt Mercedes-Dominanz",
+   "summary": "McLaren-Teamchef Andrea Stella erklärt die technische Ursache der Mercedes-Dominanz in Katar und warum sie für die Konkurrenz ein Warnsignal darstellt",
+   "url": "https://www.formel1.de/nc/150114",
+   "date": "2026-11-29T09:09:16.000Z",
+   "source": "Formel1.de",
+   "sourceId": "formel1de",
+   "lang": "de",
+   "drivers": [],
+   "teams": [
+    "mercedes",
+    "mclaren"
+   ],
+   "team": "mercedes",
+   "category": "News",
+   "firstSeen": "2026-11-29T13:28:05.747Z"
+  },
+  {
+   "title": "Verstappen freut Rücktritt für Marquez: \"Gibt im Leben mehr als MotoGP\"",
+   "summary": "Angesichts der Erfolge und Verletzungshistorie freut sich Max Verstappen, dass Marc Marquez nun den Absprung aus der MotoGP geschafft hat",
+   "url": "https://www.formel1.de/nc/150113",
+   "date": "2026-11-29T09:00:27.000Z",
+   "source": "Formel1.de",
+   "sourceId": "formel1de",
+   "lang": "de",
+   "drivers": [
+    "max_verstappen"
+   ],
+   "teams": [],
+   "team": "red_bull",
+   "category": "News",
+   "firstSeen": "2026-11-29T13:28:05.747Z"
+  },
+  {
+   "title": "George Russell: Haben im Rennen einen strategischen Vorteil gegenüber McLaren",
+   "summary": "George Russell sieht Mercedes dank der Reifenwahl in Katar strategisch im Vorteil gegenüber McLaren, warnt allerdings vor enormem mechanischem Reifenverschleiss",
+   "url": "https://www.formel1.de/nc/150112",
+   "date": "2026-11-29T08:06:18.000Z",
+   "source": "Formel1.de",
+   "sourceId": "formel1de",
+   "lang": "de",
+   "drivers": [
+    "russell"
+   ],
+   "teams": [
+    "mercedes",
+    "mclaren"
+   ],
+   "team": "mclaren",
+   "category": "Rennen",
+   "firstSeen": "2026-11-29T13:28:05.747Z"
+  },
+  {
+   "title": "Platz elf wie eine Pole: Oliver Bearman kommt sich für Jubelfunk \"blöd vor\"",
+   "summary": "Für Oliver Bearman war Platz elf wie eine Pole, wie er am Funk lautstark zeigte: Im Nachhinein ist ihm dieser Ausbruch allerdings ein wenig peinlich",
+   "url": "https://www.formel1.de/nc/150111",
+   "date": "2026-11-29T07:40:53.000Z",
+   "source": "Formel1.de",
+   "sourceId": "formel1de",
+   "lang": "de",
+   "drivers": [
+    "bearman"
+   ],
+   "teams": [],
+   "team": "haas",
+   "category": "Rennen",
+   "firstSeen": "2026-11-29T13:28:05.747Z"
+  },
+  {
+   "title": "Landsmann Bortoleto behindert: Gridstrafe für Rafael Camara",
+   "summary": "Rafael Camara schaffte es in seinem dritten Formel-1-Qualifying erstmals in Q2, doch da er dort Gabriel Bortoleto im Weg stand, geht es wieder drei Positionen zurück",
+   "url": "https://www.formel1.de/nc/150110",
+   "date": "2026-11-29T06:46:23.000Z",
+   "source": "Formel1.de",
+   "sourceId": "formel1de",
+   "lang": "de",
+   "drivers": [
+    "bortoleto",
+    "rafael_camara"
+   ],
+   "teams": [],
+   "team": "audi",
+   "category": "Rennen",
+   "firstSeen": "2026-11-29T13:28:05.747Z"
+  },
   {
    "title": "What are the tyre strategy options for the Qatar Grand Prix?",
    "summary": "Matt Youson takes a look at the different pit stop and tyre options that are available to the teams on race day at the Lusail International Circuit.",
@@ -198,7 +431,7 @@
    "title": "Ferrari rätselt nach Qualifying-Pleite: Liegt es am glatten Asphalt in Katar?",
    "summary": "Nach den Plätzen sieben und neun wütet Frederic Vasseur über das schlechteste Qualifying der Saison: Kommt der Ferrari SF-26 mit dem glatten Asphalt nicht klar?",
    "url": "https://www.formel1.de/nc/150103",
-   "date": "2026-11-28T21:57:31.000Z",
+   "date": "2026-11-28T21:57:00.000Z",
    "source": "Formel1.de",
    "sourceId": "formel1de",
    "lang": "de",
@@ -789,255 +1022,6 @@
    ],
    "team": "alpine",
    "category": "Rennen",
-   "firstSeen": "2026-11-27T22:44:38.321Z"
-  },
-  {
-   "title": "Norris worried by McLaren’s deficit to Mercedes in Qatar",
-   "summary": "Lando Norris believes McLaren are fighting for P3 at the Qatar Grand Prix after Mercedes led the way in both of Friday’s practice sessions.",
-   "url": "https://www.formula1.com/en/latest/article/i-dont-think-weve-been-further-off-norris-worried-by-mclarens-deficit-to-mercedes-in-qatar.6mwnUPpxnOsIv6YJ7O6Lgm",
-   "date": "2026-11-27T22:37:38.321Z",
-   "source": "Formula1.com",
-   "sourceId": "f1com",
-   "lang": "en",
-   "drivers": [
-    "norris"
-   ],
-   "teams": [
-    "mercedes",
-    "mclaren"
-   ],
-   "team": "mercedes",
-   "category": "Rennen",
-   "firstSeen": "2026-11-27T22:44:38.321Z"
-  },
-  {
-   "title": "Antonelli wary of rivals despite topping Friday in Qatar",
-   "summary": "Kimi Antonelli believes \"you can never write off Max [Verstappen] and the others\" despite the new World Champion and Mercedes dominating Friday practice ahead of the Qatar Grand Prix.",
-   "url": "https://www.formula1.com/en/latest/article/you-can-never-write-off-max-and-the-others-antonelli-wary-of-rivals-despite-topping-friday-in-qatar.2bsPJciIE8epCdw1AXd6zC",
-   "date": "2026-11-27T22:36:38.321Z",
-   "source": "Formula1.com",
-   "sourceId": "f1com",
-   "lang": "en",
-   "drivers": [
-    "antonelli",
-    "max_verstappen"
-   ],
-   "teams": [
-    "mercedes"
-   ],
-   "team": "mercedes",
-   "category": "Rennen",
-   "firstSeen": "2026-11-27T22:44:38.321Z"
-  },
-  {
-   "title": "Audi's Italian GP appeal over Tsunoda decision is dismissed",
-   "summary": "Audi's appeal has been dismissed following a hearing at the International Court of Appeal on November 25.",
-   "url": "https://www.formula1.com/en/latest/article/audis-italian-grand-prix-appeal-over-tsunoda-restart-decision-is-dismissed.53YK6RxY4GWQ0WvgCUm3xh",
-   "date": "2026-11-27T22:35:38.321Z",
-   "source": "Formula1.com",
-   "sourceId": "f1com",
-   "lang": "en",
-   "drivers": [
-    "tsunoda"
-   ],
-   "teams": [
-    "audi"
-   ],
-   "team": "audi",
-   "category": "Rennen",
-   "firstSeen": "2026-11-27T22:44:38.321Z"
-  },
-  {
-   "title": "Konkurrenz fürchtet: Mercedes \"auf einem ganz anderen Niveau\"",
-   "summary": "Mercedes versetzt die Konkurrenz in Katar in Staunen: Lando Norris erwartet eine Doppelpole, Max Verstappen und Charles Leclerc suchen Antworten",
-   "url": "https://www.formel1.de/nc/150085",
-   "date": "2026-11-27T22:19:24.000Z",
-   "source": "Formel1.de",
-   "sourceId": "formel1de",
-   "lang": "de",
-   "drivers": [
-    "norris",
-    "max_verstappen",
-    "leclerc"
-   ],
-   "teams": [
-    "mercedes"
-   ],
-   "team": "mercedes",
-   "category": "News",
-   "firstSeen": "2026-11-27T22:44:38.321Z"
-  },
-  {
-   "title": "Verstappen fühlt sich noch nicht wohl: \"Massive Limitierung\" für Red Bull",
-   "summary": "Für Max Verstappen und Red Bull lief der Formel-1-Freitag in Katar noch nicht nach Plan: Kann der viermalige Weltmeister das Blatt erneut wenden?",
-   "url": "https://www.formel1.de/nc/150084",
-   "date": "2026-11-27T21:03:35.000Z",
-   "source": "Formel1.de",
-   "sourceId": "formel1de",
-   "lang": "de",
-   "drivers": [
-    "max_verstappen"
-   ],
-   "teams": [
-    "red_bull"
-   ],
-   "team": "red_bull",
-   "category": "News",
-   "firstSeen": "2026-11-27T22:44:38.321Z"
-  },
-  {
-   "title": "Fast eine Sekunde Vorsprung: Antonelli dominiert die Katar-Longruns",
-   "summary": "Kimi Antonelli dominiert den Trainingsfreitag in Katar: Die Longrun-Daten offenbaren einen gewaltigen Vorsprung und überraschend hohen Reifenverschleiss",
-   "url": "https://www.formel1.de/nc/150083",
-   "date": "2026-11-27T20:45:00.000Z",
-   "source": "Formel1.de",
-   "sourceId": "formel1de",
-   "lang": "de",
-   "drivers": [
-    "antonelli"
-   ],
-   "teams": [],
-   "team": "mercedes",
-   "category": "News",
-   "firstSeen": "2026-11-27T22:44:38.321Z"
-  },
-  {
-   "title": "Colapinto trickst Flughafen aus: Alpine-Pilot setzt kurzerhand seinen Helm auf",
-   "summary": "Um Kosten für Übergepäck zu sparen, hat sich Franco Colapinto beim Rückflug von Las Vegas seinen Helm aufgesetzt und ihn so nicht als Gepäckstück zählen lassen",
-   "url": "https://www.formel1.de/nc/150082",
-   "date": "2026-11-27T20:10:54.000Z",
-   "source": "Formel1.de",
-   "sourceId": "formel1de",
-   "lang": "de",
-   "drivers": [
-    "colapinto"
-   ],
-   "teams": [
-    "alpine"
-   ],
-   "team": "alpine",
-   "category": "News",
-   "firstSeen": "2026-11-27T22:44:38.321Z"
-  },
-  {
-   "title": "Katar-Freitag: Erst haarige Szene mit Verstappen, dann bleibt Hamilton liegen!",
-   "summary": "Kimi Antonelli dominiert auch das zweite Freie Training in Katar - Lewis Hamilton gerät mit Max Verstappen aneinander und muss seinen Ferrari später abstellen",
-   "url": "https://www.formel1.de/nc/150079",
-   "date": "2026-11-27T19:50:44.000Z",
-   "source": "Formel1.de",
-   "sourceId": "formel1de",
-   "lang": "de",
-   "drivers": [
-    "max_verstappen",
-    "hamilton",
-    "antonelli"
-   ],
-   "teams": [
-    "ferrari"
-   ],
-   "team": "red_bull",
-   "category": "Rennen",
-   "firstSeen": "2026-11-27T22:44:38.321Z"
-  },
-  {
-   "title": "FIA und Hersteller einigen sich: F1-Motoren-Freeze ab Mitte 2028!",
-   "summary": "Die FIA hat sich mit den Motorenherstellern geeinigt, ab Mitte 2028 nicht mehr an den aktuellen Antrieben zu arbeiten - Dann auch grünes Licht für die V8-Entwicklung",
-   "url": "https://www.formel1.de/nc/150081",
-   "date": "2026-11-27T19:35:22.000Z",
-   "source": "Formel1.de",
-   "sourceId": "formel1de",
-   "lang": "de",
-   "drivers": [],
-   "teams": [],
-   "team": null,
-   "category": "Regeln",
-   "firstSeen": "2026-11-27T22:44:38.321Z"
-  },
-  {
-   "title": "Teammitglied gefährdet: Geldstrafe für Red Bull nach Boxengassen-Vorfall",
-   "summary": "Red Bull muss nach einem Vorfall rund um Isack Hadjar eine Geldstrafe bezahlen, weil ein Mitarbeiter des Rennstalls gefährdet wurde - Fuss fast überfahren",
-   "url": "https://www.formel1.de/nc/150080",
-   "date": "2026-11-27T18:37:32.000Z",
-   "source": "Formel1.de",
-   "sourceId": "formel1de",
-   "lang": "de",
-   "drivers": [
-    "hadjar"
-   ],
-   "teams": [
-    "red_bull"
-   ],
-   "team": "red_bull",
-   "category": "News",
-   "firstSeen": "2026-11-27T22:44:38.321Z"
-  },
-  {
-   "title": "Audi-Einspruch abgewiesen: Yuki Tsunoda behält Punkt aus Monza",
-   "summary": "Das Internationale Berufungsgericht der FIA hat den Einspruch von Audi aus Monza zurückgewiesen und den zehnten Platz von Yuki Tsunoda bestätigt",
-   "url": "https://www.formel1.de/nc/150078",
-   "date": "2026-11-27T17:39:31.000Z",
-   "source": "Formel1.de",
-   "sourceId": "formel1de",
-   "lang": "de",
-   "drivers": [
-    "tsunoda"
-   ],
-   "teams": [
-    "audi"
-   ],
-   "team": "audi",
-   "category": "Regeln",
-   "firstSeen": "2026-11-27T22:44:38.321Z"
-  },
-  {
-   "title": "Arvid Lindblads erstes Formel-1-Jahr: Qualifyings top, Langstreckenflüge Flop",
-   "summary": "Arvid Lindblad zieht eine positive Bilanz seiner ersten Formel-1-Saison, offenbart aber, wie sehr ihn die vielen Reisen und Langstreckenflüge belasten",
-   "url": "https://www.formel1.de/nc/150077",
-   "date": "2026-11-27T17:20:21.000Z",
-   "source": "Formel1.de",
-   "sourceId": "formel1de",
-   "lang": "de",
-   "drivers": [
-    "arvid_lindblad"
-   ],
-   "teams": [],
-   "team": "rb",
-   "category": "News",
-   "firstSeen": "2026-11-27T22:44:38.321Z"
-  },
-  {
-   "title": "F1-Kommentator: Verstappen hat die Intelligenz von Alonso - aber ist schneller",
-   "summary": "Formel-1-Kommentator David Croft sieht Max Verstappen und Fernando Alonso in Sachen Rennintelligenz auf Augenhöhe, doch in Sachen Speed punktet Verstappen",
-   "url": "https://www.formel1.de/nc/150076",
-   "date": "2026-11-27T17:03:10.000Z",
-   "source": "Formel1.de",
-   "sourceId": "formel1de",
-   "lang": "de",
-   "drivers": [
-    "max_verstappen",
-    "alonso"
-   ],
-   "teams": [],
-   "team": "red_bull",
-   "category": "News",
-   "firstSeen": "2026-11-27T22:44:38.321Z"
-  },
-  {
-   "title": "Carlos Sainz vor Katar: Reifendruck in der Formel 1 ist 2026 \"verrückt\" hoch",
-   "summary": "Williams-Pilot Carlos Sainz möchte nicht gegen die vorgegebene Stintlänge in Katar argumentieren, findet aber die hohen Reifendrücke seltsam",
-   "url": "https://www.formel1.de/nc/150075",
-   "date": "2026-11-27T16:24:50.000Z",
-   "source": "Formel1.de",
-   "sourceId": "formel1de",
-   "lang": "de",
-   "drivers": [
-    "sainz"
-   ],
-   "teams": [
-    "williams"
-   ],
-   "team": "williams",
-   "category": "News",
    "firstSeen": "2026-11-27T22:44:38.321Z"
   }
  ]
