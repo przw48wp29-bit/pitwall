@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-28T21:45:55.806Z",
+ "updatedAt": "2026-11-29T03:04:07.604Z",
  "feeds": {
   "formel1de": {
    "ok": true
@@ -9,6 +9,207 @@
   }
  },
  "items": [
+  {
+   "title": "What are the tyre strategy options for the Qatar Grand Prix?",
+   "summary": "Matt Youson takes a look at the different pit stop and tyre options that are available to the teams on race day at the Lusail International Circuit.",
+   "url": "https://www.formula1.com/en/latest/article/strategy-guide-what-are-the-tactical-options-for-the-qatar-gp.5jG6npXHmc1nInAyTc1ybT",
+   "date": "2026-11-29T03:04:07.488Z",
+   "source": "Formula1.com",
+   "sourceId": "f1com",
+   "lang": "en",
+   "drivers": [],
+   "teams": [],
+   "team": null,
+   "category": "Rennen",
+   "firstSeen": "2026-11-29T03:04:07.488Z"
+  },
+  {
+   "title": "What To Watch For in the Qatar Grand Prix",
+   "summary": "Chris Medland picks out five key things to keep an eye on when the lights go out on race day at the Lusail International Circuit,.",
+   "url": "https://www.formula1.com/en/latest/article/what-to-watch-for-in-the-qatar-grand-prix.4Y9LGig9uqFuTJv9MO8njE",
+   "date": "2026-11-29T03:03:07.488Z",
+   "source": "Formula1.com",
+   "sourceId": "f1com",
+   "lang": "en",
+   "drivers": [],
+   "teams": [],
+   "team": null,
+   "category": "Rennen",
+   "firstSeen": "2026-11-29T03:04:07.488Z"
+  },
+  {
+   "title": "Wolff explains why Antonelli was unhappy after Qatar Qualifying",
+   "summary": "Mercedes boss Toto Wolff has explained why Kimi Antonelli was left unhappy after Qualifying for the Qatar Grand Prix, and praised George Russell's pole position performance.",
+   "url": "https://www.formula1.com/en/latest/article/wolff-explains-why-antonelli-was-unhappy-after-qatar-gp-qualifying-as-russell-pole-merited.uq7afmkJsE6mxw2uAiY20",
+   "date": "2026-11-29T03:02:07.488Z",
+   "source": "Formula1.com",
+   "sourceId": "f1com",
+   "lang": "en",
+   "drivers": [
+    "antonelli",
+    "russell"
+   ],
+   "teams": [
+    "mercedes"
+   ],
+   "team": "mercedes",
+   "category": "Rennen",
+   "firstSeen": "2026-11-29T03:04:07.488Z"
+  },
+  {
+   "title": "What the teams said – Qualifying in Qatar",
+   "summary": "The drivers and teams report back on all the action from final practice and Qualifying at the Lusail International Circuit, ahead of the 2026 Qatar Grand Prix.",
+   "url": "https://www.formula1.com/en/latest/article/what-the-teams-said-qualifying-in-qatar-2026.4edXRsCozPVWBb7op3mc7S",
+   "date": "2026-11-29T03:01:07.488Z",
+   "source": "Formula1.com",
+   "sourceId": "f1com",
+   "lang": "en",
+   "drivers": [],
+   "teams": [],
+   "team": null,
+   "category": "Rennen",
+   "firstSeen": "2026-11-29T03:04:07.488Z"
+  },
+  {
+   "title": "Lindblad reacts to Qatar Qualifying after outpacing a Ferrari",
+   "summary": "It was a solid Qualifying for Racing Bulls at the Qatar Grand Prix, with Arvid Lindblad splitting the Ferrari cars in P8 while Liam Lawson followed in P10.",
+   "url": "https://www.formula1.com/en/latest/article/lindblad-explains-what-made-a-big-difference-after-outpacing-a-ferrari-in-qatar-qualifying.9OF0kZXvvc3VUjgjoT8Ji",
+   "date": "2026-11-29T03:00:07.488Z",
+   "source": "Formula1.com",
+   "sourceId": "f1com",
+   "lang": "en",
+   "drivers": [
+    "arvid_lindblad",
+    "lawson"
+   ],
+   "teams": [
+    "rb",
+    "ferrari"
+   ],
+   "team": "ferrari",
+   "category": "Rennen",
+   "firstSeen": "2026-11-29T03:04:07.488Z"
+  },
+  {
+   "title": "Kimi Antonelli: Chance auf Katar-Pole im zweiten Sektor verloren",
+   "summary": "Andrea Kimi Antonelli erklärt, warum er trotz dominanter Trainingsleistungen die Poleposition in Katar verpasste und welche Schwierigkeiten der Soft-Reifen bereitete",
+   "url": "https://www.formel1.de/nc/150109",
+   "date": "2026-11-28T23:33:20.000Z",
+   "source": "Formel1.de",
+   "sourceId": "formel1de",
+   "lang": "de",
+   "drivers": [
+    "antonelli"
+   ],
+   "teams": [],
+   "team": "mercedes",
+   "category": "Rennen",
+   "firstSeen": "2026-11-29T03:04:07.488Z"
+  },
+  {
+   "title": "Isack Hadjar vor Verstappen: Mit Katar-Qualifying trotzdem unzufrieden",
+   "summary": "Trotz seines Qualifying-Sieges gegen Max Verstappen gesteht Isack Hadjar, dass er mit seinem Q3 in Katar alles andere als zufrieden ist",
+   "url": "https://www.formel1.de/nc/150108",
+   "date": "2026-11-28T22:48:00.000Z",
+   "source": "Formel1.de",
+   "sourceId": "formel1de",
+   "lang": "de",
+   "drivers": [
+    "hadjar",
+    "max_verstappen"
+   ],
+   "teams": [],
+   "team": "red_bull",
+   "category": "Rennen",
+   "firstSeen": "2026-11-29T03:04:07.488Z"
+  },
+  {
+   "title": "Russell auf Pole: Sieht man in Katar die Stärke von Mercedes' Malaysia-Update?",
+   "summary": "Zum ersten Mal seit dem Malaysia-Update sieht George Russell die Strecke auf die Stärken von Mercedes zugeschnitten - Konkurrenz um halbe Sekunde abgehängt",
+   "url": "https://www.formel1.de/nc/150107",
+   "date": "2026-11-28T22:41:21.000Z",
+   "source": "Formel1.de",
+   "sourceId": "formel1de",
+   "lang": "de",
+   "drivers": [
+    "russell"
+   ],
+   "teams": [
+    "mercedes"
+   ],
+   "team": "mercedes",
+   "category": "Technik",
+   "firstSeen": "2026-11-29T03:04:07.488Z"
+  },
+  {
+   "title": "Verstappen über Mercedes-Stärke: \"Da würde ich mich sofort drehen!\"",
+   "summary": "Max Verstappen erklärt, warum Mercedes in Katars schnellen Kurven derart überlegen ist und welche Schwächen Red Bull für 2027 beheben muss",
+   "url": "https://www.formel1.de/nc/150106",
+   "date": "2026-11-28T22:14:55.000Z",
+   "source": "Formel1.de",
+   "sourceId": "formel1de",
+   "lang": "de",
+   "drivers": [
+    "max_verstappen"
+   ],
+   "teams": [
+    "mercedes",
+    "red_bull"
+   ],
+   "team": "mercedes",
+   "category": "News",
+   "firstSeen": "2026-11-29T03:04:07.488Z"
+  },
+  {
+   "title": "Lawson über Motorprobleme in Katar: \"So etwas habe ich noch nie erlebt\"",
+   "summary": "Liam Lawson kämpfte am Formel-1-Wochenende in Katar mit ungewöhnlichen Motorproblemen - Warum er nach Platz 10 im Qualifying trotzdem erleichtert war",
+   "url": "https://www.formel1.de/nc/150105",
+   "date": "2026-11-28T22:09:45.000Z",
+   "source": "Formel1.de",
+   "sourceId": "formel1de",
+   "lang": "de",
+   "drivers": [
+    "lawson"
+   ],
+   "teams": [],
+   "team": "rb",
+   "category": "Rennen",
+   "firstSeen": "2026-11-29T03:04:07.488Z"
+  },
+  {
+   "title": "Lando Norris Dritter im Katar-Q3, aber: Mercedes \"in einer anderen Liga\"",
+   "summary": "Im Qualifying von Katar konnte Lando Norris sich die beste Position hinter den Silberpfeilen sichern, doch hält sich sein Optimismus für das Rennen in Grenzen",
+   "url": "https://www.formel1.de/nc/150104",
+   "date": "2026-11-28T22:02:00.000Z",
+   "source": "Formel1.de",
+   "sourceId": "formel1de",
+   "lang": "de",
+   "drivers": [
+    "norris"
+   ],
+   "teams": [
+    "mercedes"
+   ],
+   "team": "mercedes",
+   "category": "Rennen",
+   "firstSeen": "2026-11-29T03:04:07.488Z"
+  },
+  {
+   "title": "Ferrari rätselt nach Qualifying-Pleite: Liegt es am glatten Asphalt in Katar?",
+   "summary": "Nach den Plätzen sieben und neun wütet Frederic Vasseur über das schlechteste Qualifying der Saison: Kommt der Ferrari SF-26 mit dem glatten Asphalt nicht klar?",
+   "url": "https://www.formel1.de/nc/150103",
+   "date": "2026-11-28T21:57:31.000Z",
+   "source": "Formel1.de",
+   "sourceId": "formel1de",
+   "lang": "de",
+   "drivers": [],
+   "teams": [
+    "ferrari"
+   ],
+   "team": "ferrari",
+   "category": "Rennen",
+   "firstSeen": "2026-11-29T03:04:07.488Z"
+  },
   {
    "title": "Antonelli questions Mercedes’ Qualifying run plan in Qatar",
    "summary": "Kimi Antonelli has called for a review of Mercedes’ Qualifying run plan after missing out on pole position to team mate George Russell in Qatar.",
@@ -244,7 +445,7 @@
    "title": "Katar-Qualifying: Russell auf Pole, aber bei Mercedes gibt's Redebedarf",
    "summary": "Mercedes dominiert das Qualifying zum Grand Prix von Katar letztendlich klar, doch teamintern gibt es nach der Pole von George Russell Redebedarf",
    "url": "https://www.formel1.de/nc/150099",
-   "date": "2026-11-28T19:45:26.000Z",
+   "date": "2026-11-28T19:45:00.000Z",
    "source": "Formel1.de",
    "sourceId": "formel1de",
    "lang": "de",
@@ -838,194 +1039,6 @@
    "team": "williams",
    "category": "News",
    "firstSeen": "2026-11-27T22:44:38.321Z"
-  },
-  {
-   "title": "\"Was zur Hölle wollen sie?\" Fahrer genervt von Überholkritik",
-   "summary": "Gabriel Bortoleto verteidigt das Überholspektakel von Las Vegas gegen Kritik seiner Fahrerkollegen, während Carlos Sainz konkrete Vorschläge für 2030 macht",
-   "url": "https://www.formel1.de/nc/150074",
-   "date": "2026-11-27T16:01:25.000Z",
-   "source": "Formel1.de",
-   "sourceId": "formel1de",
-   "lang": "de",
-   "drivers": [
-    "bortoleto",
-    "sainz"
-   ],
-   "teams": [],
-   "team": "audi",
-   "category": "News",
-   "firstSeen": "2026-11-27T22:44:38.321Z"
-  },
-  {
-   "title": "Die Freitagsfahrer der Formel 1 2026 in der Übersicht",
-   "summary": "Jeder Formel-1-Fahrer muss in der Saison 2026 Nachwuchspiloten für zwei Trainings sein Cockpit überlassen - Wer hat schon ausgesetzt und wer muss noch?",
-   "url": "https://www.formel1.de/nc/146408",
-   "date": "2026-11-27T15:46:13.000Z",
-   "source": "Formel1.de",
-   "sourceId": "formel1de",
-   "lang": "de",
-   "drivers": [],
-   "teams": [],
-   "team": null,
-   "category": "Transfer",
-   "firstSeen": "2026-11-27T22:44:38.321Z"
-  },
-  {
-   "title": "Einziger Fahrer mit härteren Reifen: Antonelli Schnellster im Katar-FT1",
-   "summary": "So lief das erste Freie Training der Formel 1 in Doha 2026: Mercedes am schnellsten, Reifen im Fokus, kurze Schrecksekunde an der Red-Bull-Box",
-   "url": "https://www.formel1.de/nc/150073",
-   "date": "2026-11-27T14:32:00.000Z",
-   "source": "Formel1.de",
-   "sourceId": "formel1de",
-   "lang": "de",
-   "drivers": [
-    "antonelli"
-   ],
-   "teams": [
-    "mercedes",
-    "red_bull"
-   ],
-   "team": "mercedes",
-   "category": "Rennen",
-   "firstSeen": "2026-11-27T22:44:38.321Z"
-  },
-  {
-   "title": "LIVE COVERAGE: First practice for the Qatar GP",
-   "summary": "Live coverage of Friday's first practice session for the 2026 Qatar Grand Prix.",
-   "url": "https://www.formula1.com/en/latest/article/live-coverage-first-practice-in-qatar-2026.4b9OJ86R4u41lS38JHHCuO",
-   "date": "2026-11-27T13:56:12.236Z",
-   "source": "Formula1.com",
-   "sourceId": "f1com",
-   "lang": "en",
-   "drivers": [],
-   "teams": [],
-   "team": null,
-   "category": "Rennen",
-   "firstSeen": "2026-11-27T13:56:12.236Z"
-  },
-  {
-   "title": "All the stories that got the Qatar paddock talking",
-   "summary": "F1.com's Mike Seymour looks back on the stories that got the paddock talking ahead of the 2026 Qatar Grand Prix.",
-   "url": "https://www.formula1.com/en/latest/article/all-the-stories-that-got-the-qatar-paddock-talking.7oePpDkNxzG1j0359UuyOo",
-   "date": "2026-11-27T13:55:12.236Z",
-   "source": "Formula1.com",
-   "sourceId": "f1com",
-   "lang": "en",
-   "drivers": [],
-   "teams": [],
-   "team": null,
-   "category": "Rennen",
-   "firstSeen": "2026-11-27T13:56:12.236Z"
-  },
-  {
-   "title": "Formel 1 im Free-TV: So teilen sich ServusTV und ORF die Saison 2027 auf",
-   "summary": "Alle 24 Grands Prix und zehn Sprintrennen der Formel-1-Saison 2027 im österreichischen Free-TV: Die komplette Aufteilung zwischen ServusTV und ORF",
-   "url": "https://www.formel1.de/nc/150072",
-   "date": "2026-11-27T13:41:10.000Z",
-   "source": "Formel1.de",
-   "sourceId": "formel1de",
-   "lang": "de",
-   "drivers": [],
-   "teams": [],
-   "team": null,
-   "category": "Business",
-   "firstSeen": "2026-11-27T13:56:12.236Z"
-  },
-  {
-   "title": "Alexander Albon: Was ein Kommissar in der Formel 1 heute können muss",
-   "summary": "Alexander Albon hält sich in Formel-1-Zweikämpfen bewusst zurück: Welche Probleme er bei der Regelauslegung sieht und was er sich von der FIA erhofft",
-   "url": "https://www.formel1.de/nc/150071",
-   "date": "2026-11-27T12:44:20.000Z",
-   "source": "Formel1.de",
-   "sourceId": "formel1de",
-   "lang": "de",
-   "drivers": [
-    "albon"
-   ],
-   "teams": [],
-   "team": "williams",
-   "category": "Regeln",
-   "firstSeen": "2026-11-27T13:56:12.236Z"
-  },
-  {
-   "title": "Quiznacht rund um Regeldebatte: Wird das Kommissarproblem so gelöst?",
-   "summary": "Die Formel-1-Fahrer durften in Katar über strittige Rennszenen diskutieren, wobei eine geheime Abstimmung rund um das Strafmass stattfand",
-   "url": "https://www.formel1.de/nc/150070",
-   "date": "2026-11-27T11:27:29.000Z",
-   "source": "Formel1.de",
-   "sourceId": "formel1de",
-   "lang": "de",
-   "drivers": [],
-   "teams": [],
-   "team": null,
-   "category": "Regeln",
-   "firstSeen": "2026-11-27T13:56:12.236Z"
-  },
-  {
-   "title": "Honda findet kein Problem am Motor: \"Fragen Sie bitte Fernando ...\"",
-   "summary": "Fernando Alonso stellte sein Auto in Las Vegas mit einem vermeintlichen Motorenproblem vor der Ziellinie ab, doch Honda erkennt keinen Defekt",
-   "url": "https://www.formel1.de/nc/150069",
-   "date": "2026-11-27T10:25:24.000Z",
-   "source": "Formel1.de",
-   "sourceId": "formel1de",
-   "lang": "de",
-   "drivers": [
-    "alonso"
-   ],
-   "teams": [],
-   "team": "aston_martin",
-   "category": "News",
-   "firstSeen": "2026-11-27T13:56:12.236Z"
-  },
-  {
-   "title": "Carlos Sainz hat eine Idee, wie die Formel 1 das Überholen verbessern kann",
-   "summary": "Carlos Sainz würde den zusätzlichen Leistungsschub in der Formel 1 an einer anderen Stelle einsetzen - und damit die Voraussetzungen für Zweikämpfe verändern",
-   "url": "https://www.formel1.de/nc/150068",
-   "date": "2026-11-27T10:01:00.000Z",
-   "source": "Formel1.de",
-   "sourceId": "formel1de",
-   "lang": "de",
-   "drivers": [
-    "sainz"
-   ],
-   "teams": [],
-   "team": "williams",
-   "category": "News",
-   "firstSeen": "2026-11-27T13:56:12.236Z"
-  },
-  {
-   "title": "Zurückrunden hinter dem Safety-Car: Diese Änderung wünscht sich Lawson",
-   "summary": "Liam Lawson wünscht sich eine neue Regel beim Zurückrunden hinter dem Safety-Car, nachdem er in Las Vegas den Anschluss an das Feld nicht herstellen konnte",
-   "url": "https://www.formel1.de/nc/150067",
-   "date": "2026-11-27T09:32:43.000Z",
-   "source": "Formel1.de",
-   "sourceId": "formel1de",
-   "lang": "de",
-   "drivers": [
-    "lawson"
-   ],
-   "teams": [],
-   "team": "rb",
-   "category": "Regeln",
-   "firstSeen": "2026-11-27T13:56:12.236Z"
-  },
-  {
-   "title": "Verstappen gegen Russell: Warum Lando Norris einen Unterschied sieht",
-   "summary": "Lando Norris äussert sich zum neuerlichen Streit zwischen Max Verstappen und George Russell - und erklärt, was die beiden Formel-1-Fahrer unterscheidet",
-   "url": "https://www.formel1.de/nc/150065",
-   "date": "2026-11-27T08:43:05.000Z",
-   "source": "Formel1.de",
-   "sourceId": "formel1de",
-   "lang": "de",
-   "drivers": [
-    "max_verstappen",
-    "russell",
-    "norris"
-   ],
-   "teams": [],
-   "team": "red_bull",
-   "category": "News",
-   "firstSeen": "2026-11-27T13:56:12.236Z"
   }
  ]
 }
