@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-30T15:35:21.475Z",
+ "updatedAt": "2026-12-01T06:56:24.307Z",
  "feeds": {
   "formel1de": {
    "ok": true
@@ -9,6 +9,123 @@
   }
  },
  "items": [
+  {
+   "title": "4 Winners and 5 Losers from Qatar",
+   "summary": "Mike Seymour selects his winners and losers from the Qatar Grand Prix at the Lusail International Circuit.",
+   "url": "https://www.formula1.com/en/latest/article/4-winners-and-5-losers-from-qatar.4SeGaRlUY7Hm9vlTLb00rZ",
+   "date": "2026-12-01T06:56:24.290Z",
+   "source": "Formula1.com",
+   "sourceId": "f1com",
+   "lang": "en",
+   "drivers": [],
+   "teams": [],
+   "team": null,
+   "category": "Rennen",
+   "firstSeen": "2026-12-01T06:56:24.290Z"
+  },
+  {
+   "title": "Abu Dhabi Grand Prix betting guide and latest odds",
+   "summary": "Our experts bring you all the important betting information you need before making your predictions for Yas Marina.",
+   "url": "https://www.formula1.com/en/latest/article/abu-dhabi-grand-prix-race-betting-guide-and-what-the-markets-expect-to-happen.5cVqfn5u9fwY0XfTKhOkAR",
+   "date": "2026-12-01T06:55:24.290Z",
+   "source": "Formula1.com",
+   "sourceId": "f1com",
+   "lang": "en",
+   "drivers": [],
+   "teams": [],
+   "team": null,
+   "category": "Rennen",
+   "firstSeen": "2026-12-01T06:56:24.290Z"
+  },
+  {
+   "title": "\"Das war fürchterlich\": Pierre Gasly verzweifelt in Katar an der Alpine-Misere",
+   "summary": "Nach dem Grossen Preis von Katar kann Pierre Gasly kaum begreifen, wieso Alpine sich auf dem Kurs von Lusail nicht mit der Mittelfeld-Konkurrenz messen konnte",
+   "url": "https://www.formel1.de/nc/150142",
+   "date": "2026-12-01T06:23:04.000Z",
+   "source": "Formel1.de",
+   "sourceId": "formel1de",
+   "lang": "de",
+   "drivers": [
+    "gasly"
+   ],
+   "teams": [
+    "alpine"
+   ],
+   "team": "alpine",
+   "category": "News",
+   "firstSeen": "2026-12-01T06:56:24.290Z"
+  },
+  {
+   "title": "Wie Barcelona 2016? Piastri scherzt im Cooldown-Room über das Mercedes-Duell",
+   "summary": "Im Cooldown-Room nach dem Grossen Preis von Katar beweist McLaren-Pilot Oscar Piastri einmal mehr seinen Humor und spielt auf die Mercedes-Geschichte an",
+   "url": "https://www.formel1.de/nc/150141",
+   "date": "2026-12-01T05:30:04.000Z",
+   "source": "Formel1.de",
+   "sourceId": "formel1de",
+   "lang": "de",
+   "drivers": [
+    "piastri"
+   ],
+   "teams": [
+    "mercedes",
+    "mclaren"
+   ],
+   "team": "mercedes",
+   "category": "News",
+   "firstSeen": "2026-12-01T06:56:24.290Z"
+  },
+  {
+   "title": "Frust wie in Monaco? Audi zwischen Top-10-Jubel und Verzweiflung im Verkehr",
+   "summary": "Trotz eines wichtigen WM-Zählers stellt man sich bei Audi die Frage, ob beim Grand Prix von Katar vielleicht nicht so gar ein wenig mehr möglich gewesen wäre",
+   "url": "https://www.formel1.de/nc/150140",
+   "date": "2026-11-30T19:11:04.000Z",
+   "source": "Formel1.de",
+   "sourceId": "formel1de",
+   "lang": "de",
+   "drivers": [],
+   "teams": [
+    "audi"
+   ],
+   "team": "audi",
+   "category": "Rennen",
+   "firstSeen": "2026-12-01T06:56:24.290Z"
+  },
+  {
+   "title": "Fahrernoten Katar: Leserwertung entscheidet sich beim F1-Finale",
+   "summary": "Kimi Antonelli meldet sich mit seinem Sieg in Katar zurück im Rennen um den Titel \"Fahrer des Jahres\", doch hinter den Top 3 überrascht ein Audi-Fahrer",
+   "url": "https://www.formel1.de/nc/150139",
+   "date": "2026-11-30T17:24:04.000Z",
+   "source": "Formel1.de",
+   "sourceId": "formel1de",
+   "lang": "de",
+   "drivers": [
+    "antonelli"
+   ],
+   "teams": [
+    "audi"
+   ],
+   "team": "mercedes",
+   "category": "Rennen",
+   "firstSeen": "2026-12-01T06:56:24.290Z"
+  },
+  {
+   "title": "Sogar Lewis Hamilton sagt nach Katar: \"Mercedes hat alle zerstört\"",
+   "summary": "Lewis Hamilton zieht nach der Mercedes-Demonstration in Katar den Hut, während selbst Toto Wolff die Gründe für die Überlegenheit analysieren möchte",
+   "url": "https://www.formel1.de/nc/150138",
+   "date": "2026-11-30T16:09:51.000Z",
+   "source": "Formel1.de",
+   "sourceId": "formel1de",
+   "lang": "de",
+   "drivers": [
+    "hamilton"
+   ],
+   "teams": [
+    "mercedes"
+   ],
+   "team": "mercedes",
+   "category": "News",
+   "firstSeen": "2026-12-01T06:56:24.290Z"
+  },
   {
    "title": "The head-to-head battles to watch closely in Abu Dhabi",
    "summary": "The World Championship titles may have already been handed out, but there is still plenty to race for heading to the Yas Marina Circuit.",
@@ -192,7 +309,7 @@
    "firstSeen": "2026-11-30T15:35:21.462Z"
   },
   {
-   "title": "\"Das war etwas unhöflich\": Lindblad nach Racing-Bulls-Kollision frustriert",
+   "title": "Drama bei Racing Bulls? Lindblad bezeichnet Lawson als \"unhöflich\"",
    "summary": "Nach der kleinen Racing-Bulls-Kollision beim Grossen Preis von Katar in Lusail zeigt sich Rookie Arvid Lindblad durchaus angefressen",
    "url": "https://www.formel1.de/nc/150137",
    "date": "2026-11-30T14:09:04.000Z",
@@ -200,7 +317,8 @@
    "sourceId": "formel1de",
    "lang": "de",
    "drivers": [
-    "arvid_lindblad"
+    "arvid_lindblad",
+    "lawson"
    ],
    "teams": [
     "rb"
@@ -916,120 +1034,6 @@
    "team": "mclaren",
    "category": "Rennen",
    "firstSeen": "2026-11-29T13:28:05.747Z"
-  },
-  {
-   "title": "Platz elf wie eine Pole: Oliver Bearman kommt sich für Jubelfunk \"blöd vor\"",
-   "summary": "Für Oliver Bearman war Platz elf wie eine Pole, wie er am Funk lautstark zeigte: Im Nachhinein ist ihm dieser Ausbruch allerdings ein wenig peinlich",
-   "url": "https://www.formel1.de/nc/150111",
-   "date": "2026-11-29T07:40:53.000Z",
-   "source": "Formel1.de",
-   "sourceId": "formel1de",
-   "lang": "de",
-   "drivers": [
-    "bearman"
-   ],
-   "teams": [],
-   "team": "haas",
-   "category": "Rennen",
-   "firstSeen": "2026-11-29T13:28:05.747Z"
-  },
-  {
-   "title": "Landsmann Bortoleto behindert: Gridstrafe für Rafael Camara",
-   "summary": "Rafael Camara schaffte es in seinem dritten Formel-1-Qualifying erstmals in Q2, doch da er dort Gabriel Bortoleto im Weg stand, geht es wieder drei Positionen zurück",
-   "url": "https://www.formel1.de/nc/150110",
-   "date": "2026-11-29T06:46:23.000Z",
-   "source": "Formel1.de",
-   "sourceId": "formel1de",
-   "lang": "de",
-   "drivers": [
-    "bortoleto",
-    "rafael_camara"
-   ],
-   "teams": [],
-   "team": "audi",
-   "category": "Rennen",
-   "firstSeen": "2026-11-29T13:28:05.747Z"
-  },
-  {
-   "title": "What are the tyre strategy options for the Qatar Grand Prix?",
-   "summary": "Matt Youson takes a look at the different pit stop and tyre options that are available to the teams on race day at the Lusail International Circuit.",
-   "url": "https://www.formula1.com/en/latest/article/strategy-guide-what-are-the-tactical-options-for-the-qatar-gp.5jG6npXHmc1nInAyTc1ybT",
-   "date": "2026-11-29T03:04:07.488Z",
-   "source": "Formula1.com",
-   "sourceId": "f1com",
-   "lang": "en",
-   "drivers": [],
-   "teams": [],
-   "team": null,
-   "category": "Rennen",
-   "firstSeen": "2026-11-29T03:04:07.488Z"
-  },
-  {
-   "title": "What To Watch For in the Qatar Grand Prix",
-   "summary": "Chris Medland picks out five key things to keep an eye on when the lights go out on race day at the Lusail International Circuit,.",
-   "url": "https://www.formula1.com/en/latest/article/what-to-watch-for-in-the-qatar-grand-prix.4Y9LGig9uqFuTJv9MO8njE",
-   "date": "2026-11-29T03:03:07.488Z",
-   "source": "Formula1.com",
-   "sourceId": "f1com",
-   "lang": "en",
-   "drivers": [],
-   "teams": [],
-   "team": null,
-   "category": "Rennen",
-   "firstSeen": "2026-11-29T03:04:07.488Z"
-  },
-  {
-   "title": "Wolff explains why Antonelli was unhappy after Qatar Qualifying",
-   "summary": "Mercedes boss Toto Wolff has explained why Kimi Antonelli was left unhappy after Qualifying for the Qatar Grand Prix, and praised George Russell's pole position performance.",
-   "url": "https://www.formula1.com/en/latest/article/wolff-explains-why-antonelli-was-unhappy-after-qatar-gp-qualifying-as-russell-pole-merited.uq7afmkJsE6mxw2uAiY20",
-   "date": "2026-11-29T03:02:07.488Z",
-   "source": "Formula1.com",
-   "sourceId": "f1com",
-   "lang": "en",
-   "drivers": [
-    "antonelli",
-    "russell"
-   ],
-   "teams": [
-    "mercedes"
-   ],
-   "team": "mercedes",
-   "category": "Rennen",
-   "firstSeen": "2026-11-29T03:04:07.488Z"
-  },
-  {
-   "title": "What the teams said – Qualifying in Qatar",
-   "summary": "The drivers and teams report back on all the action from final practice and Qualifying at the Lusail International Circuit, ahead of the 2026 Qatar Grand Prix.",
-   "url": "https://www.formula1.com/en/latest/article/what-the-teams-said-qualifying-in-qatar-2026.4edXRsCozPVWBb7op3mc7S",
-   "date": "2026-11-29T03:01:07.488Z",
-   "source": "Formula1.com",
-   "sourceId": "f1com",
-   "lang": "en",
-   "drivers": [],
-   "teams": [],
-   "team": null,
-   "category": "Rennen",
-   "firstSeen": "2026-11-29T03:04:07.488Z"
-  },
-  {
-   "title": "Lindblad reacts to Qatar Qualifying after outpacing a Ferrari",
-   "summary": "It was a solid Qualifying for Racing Bulls at the Qatar Grand Prix, with Arvid Lindblad splitting the Ferrari cars in P8 while Liam Lawson followed in P10.",
-   "url": "https://www.formula1.com/en/latest/article/lindblad-explains-what-made-a-big-difference-after-outpacing-a-ferrari-in-qatar-qualifying.9OF0kZXvvc3VUjgjoT8Ji",
-   "date": "2026-11-29T03:00:07.488Z",
-   "source": "Formula1.com",
-   "sourceId": "f1com",
-   "lang": "en",
-   "drivers": [
-    "arvid_lindblad",
-    "lawson"
-   ],
-   "teams": [
-    "rb",
-    "ferrari"
-   ],
-   "team": "ferrari",
-   "category": "Rennen",
-   "firstSeen": "2026-11-29T03:04:07.488Z"
   }
  ]
 }
