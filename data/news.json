@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-04T05:41:14.511Z",
+ "updatedAt": "2026-12-04T06:51:27.019Z",
  "feeds": {
   "formel1de": {
    "ok": true
@@ -9,6 +9,22 @@
   }
  },
  "items": [
+  {
+   "title": "NASCAR-Legende schwärmt von Verstappen: So reagiert der Weltmeister",
+   "summary": "NASCAR-Legende Dale Earnhardt junior schwärmt von Max Verstappens Daytona-Teilnahme: Der Niederländer reagiert bescheiden",
+   "url": "https://www.formel1.de/nc/150188",
+   "date": "2026-12-04T06:12:04.000Z",
+   "source": "Formel1.de",
+   "sourceId": "formel1de",
+   "lang": "de",
+   "drivers": [
+    "max_verstappen"
+   ],
+   "teams": [],
+   "team": "red_bull",
+   "category": "News",
+   "firstSeen": "2026-12-04T06:51:26.816Z"
+  },
   {
    "title": "\"Toto hat uns angeschrien!\": Rosberg verrät Folgen nach Hamilton-Crash 2016",
    "summary": "Nico Rosberg verrät: Nach dem Crash mit Teamkollege Lewis Hamilton in Barcelona 2016 platzte Teamchef Toto Wolff der Kragen - So viel musste Rosberg dafür bezahlen",
@@ -981,22 +997,6 @@
    "teams": [],
    "team": null,
    "category": "Rennen",
-   "firstSeen": "2026-12-02T05:51:13.350Z"
-  },
-  {
-   "title": "How Mercedes mastered the extreme variety of track conditions",
-   "summary": "Mark Hughes and Giorgio Piola assess how Mercedes have adapted to different track environments in recent rounds.",
-   "url": "https://www.formula1.com/en/latest/article/tech-weekly-how-mercedes-have-mastered-the-extreme-variety-of-track-conditions.75Hr1Yzy3BqV2oWxtPDBCi",
-   "date": "2026-12-02T05:45:13.350Z",
-   "source": "Formula1.com",
-   "sourceId": "f1com",
-   "lang": "en",
-   "drivers": [],
-   "teams": [
-    "mercedes"
-   ],
-   "team": "mercedes",
-   "category": "News",
    "firstSeen": "2026-12-02T05:51:13.350Z"
   }
  ]
