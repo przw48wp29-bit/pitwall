@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-04T05:06:51.206Z",
+ "updatedAt": "2026-12-04T05:41:14.511Z",
  "feeds": {
   "formel1de": {
    "ok": true
@@ -9,6 +9,22 @@
   }
  },
  "items": [
+  {
+   "title": "\"Toto hat uns angeschrien!\": Rosberg verrät Folgen nach Hamilton-Crash 2016",
+   "summary": "Nico Rosberg verrät: Nach dem Crash mit Teamkollege Lewis Hamilton in Barcelona 2016 platzte Teamchef Toto Wolff der Kragen - So viel musste Rosberg dafür bezahlen",
+   "url": "https://www.formel1.de/nc/150187",
+   "date": "2026-12-04T05:23:04.000Z",
+   "source": "Formel1.de",
+   "sourceId": "formel1de",
+   "lang": "de",
+   "drivers": [
+    "hamilton"
+   ],
+   "teams": [],
+   "team": "ferrari",
+   "category": "News",
+   "firstSeen": "2026-12-04T05:41:14.509Z"
+  },
   {
    "title": "The state of play in F2 as title-deciding weekend awaits",
    "summary": "Find out all you need to know about the close battle between Alexander Dunne and Nikola Tsolov for the Formula 2 crown.",
@@ -981,22 +997,6 @@
    ],
    "team": "mercedes",
    "category": "News",
-   "firstSeen": "2026-12-02T05:51:13.350Z"
-  },
-  {
-   "title": "F1 drivers who won at least 10 Grands Prix in a single season",
-   "summary": "Kimi Antonelli's victory last weekend in the Qatar Grand Prix was the latest success in a season where the young Italian has broken records and joined exclusive clubs.",
-   "url": "https://www.formula1.com/en/latest/article/f1-drivers-who-won-at-least-10-grands-prix-in-a-single-season-as-antonelli-joins-the-club.3pRFG9ZpkyY5sesihu9XEc",
-   "date": "2026-12-02T05:44:13.350Z",
-   "source": "Formula1.com",
-   "sourceId": "f1com",
-   "lang": "en",
-   "drivers": [
-    "antonelli"
-   ],
-   "teams": [],
-   "team": "mercedes",
-   "category": "Rennen",
    "firstSeen": "2026-12-02T05:51:13.350Z"
   }
  ]
