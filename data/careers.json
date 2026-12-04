@@ -1,70 +1,52 @@
 {
  "antonelli": {
   "seasons": 2,
-  "starts": 44,
-  "wins": 9,
-  "podiums": 19,
-  "poles": 10,
+  "starts": 46,
+  "wins": 10,
+  "podiums": 20,
+  "poles": 11,
   "titles": 0,
   "first": "2025"
  },
  "max_verstappen": {
   "seasons": 12,
-  "starts": 253,
-  "wins": 74,
-  "podiums": 139,
-  "poles": 67,
+  "starts": 255,
+  "wins": 75,
+  "podiums": 140,
+  "poles": 68,
   "titles": 4,
   "first": "2015"
  },
  "russell": {
   "seasons": 8,
-  "starts": 172,
+  "starts": 174,
   "wins": 8,
-  "podiums": 32,
-  "poles": 19,
+  "podiums": 33,
+  "poles": 21,
   "titles": 0,
   "first": "2019"
  },
  "hamilton": {
   "seasons": 20,
-  "starts": 400,
+  "starts": 402,
   "wins": 106,
   "podiums": 209,
   "poles": 120,
   "titles": 7,
   "first": "2007"
  },
- "leclerc": {
-  "seasons": 9,
-  "starts": 193,
-  "wins": 9,
-  "podiums": 56,
-  "poles": 35,
-  "titles": 0,
-  "first": "2018"
- },
  "norris": {
   "seasons": 8,
-  "starts": 172,
+  "starts": 174,
   "wins": 14,
-  "podiums": 50,
+  "podiums": 51,
   "poles": 36,
   "titles": 1,
   "first": "2019"
  },
- "piastri": {
-  "seasons": 4,
-  "starts": 90,
-  "wins": 9,
-  "podiums": 28,
-  "poles": 15,
-  "titles": 0,
-  "first": "2023"
- },
  "hadjar": {
   "seasons": 2,
-  "starts": 41,
+  "starts": 43,
   "wins": 0,
   "podiums": 4,
   "poles": 3,
@@ -73,7 +55,7 @@
  },
  "lawson": {
   "seasons": 4,
-  "starts": 55,
+  "starts": 57,
   "wins": 0,
   "podiums": 0,
   "poles": 0,
@@ -82,7 +64,7 @@
  },
  "gasly": {
   "seasons": 10,
-  "starts": 198,
+  "starts": 200,
   "wins": 1,
   "podiums": 5,
   "poles": 1,
@@ -91,7 +73,7 @@
  },
  "arvid_lindblad": {
   "seasons": 1,
-  "starts": 20,
+  "starts": 22,
   "wins": 0,
   "podiums": 0,
   "poles": 0,
@@ -100,7 +82,7 @@
  },
  "colapinto": {
   "seasons": 3,
-  "starts": 47,
+  "starts": 49,
   "wins": 0,
   "podiums": 0,
   "poles": 0,
@@ -109,7 +91,7 @@
  },
  "bearman": {
   "seasons": 3,
-  "starts": 47,
+  "starts": 49,
   "wins": 0,
   "podiums": 0,
   "poles": 0,
@@ -118,7 +100,7 @@
  },
  "bortoleto": {
   "seasons": 2,
-  "starts": 44,
+  "starts": 46,
   "wins": 0,
   "podiums": 0,
   "poles": 0,
@@ -127,43 +109,25 @@
  },
  "hulkenberg": {
   "seasons": 15,
-  "starts": 274,
+  "starts": 276,
   "wins": 0,
   "podiums": 1,
   "poles": 1,
   "titles": 0,
   "first": "2010"
  },
- "ocon": {
-  "seasons": 10,
-  "starts": 198,
-  "wins": 1,
-  "podiums": 4,
-  "poles": 0,
-  "titles": 0,
-  "first": "2016"
- },
  "alonso": {
   "seasons": 23,
-  "starts": 448,
+  "starts": 450,
   "wins": 32,
   "podiums": 106,
   "poles": 23,
   "titles": 2,
   "first": "2001"
  },
- "sainz": {
-  "seasons": 12,
-  "starts": 252,
-  "wins": 4,
-  "podiums": 29,
-  "poles": 11,
-  "titles": 0,
-  "first": "2015"
- },
  "albon": {
   "seasons": 7,
-  "starts": 149,
+  "starts": 151,
   "wins": 0,
   "podiums": 2,
   "poles": 1,
@@ -190,34 +154,16 @@
  },
  "stroll": {
   "seasons": 10,
-  "starts": 211,
+  "starts": 213,
   "wins": 0,
   "podiums": 3,
   "poles": 1,
   "titles": 0,
   "first": "2017"
  },
- "bottas": {
-  "seasons": 13,
-  "starts": 267,
-  "wins": 10,
-  "podiums": 67,
-  "poles": 19,
-  "titles": 0,
-  "first": "2013"
- },
- "perez": {
-  "seasons": 15,
-  "starts": 303,
-  "wins": 6,
-  "podiums": 39,
-  "poles": 4,
-  "titles": 0,
-  "first": "2011"
- },
  "rafael_camara": {
   "seasons": 1,
-  "starts": 1,
+  "starts": 3,
   "wins": 0,
   "podiums": 0,
   "poles": 0,
