@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-04T17:03:47.291Z",
+ "updatedAt": "2026-12-05T01:01:17.576Z",
  "feeds": {
   "formel1de": {
    "ok": true
@@ -9,6 +9,142 @@
   }
  },
  "items": [
+  {
+   "title": "Best Qualifying bets for the Abu Dhabi Grand Prix",
+   "summary": "Our expert betting writers share their top picks for Qualifying at the Yas Marina Circuit.",
+   "url": "https://www.formula1.com/en/latest/article/best-qualifying-bets-available-on-the-market-for-the-abu-dhabi-grand-prix.cwOABksl9vn7x1tyBCFPP",
+   "date": "2026-12-05T01:01:17.560Z",
+   "source": "Formula1.com",
+   "sourceId": "f1com",
+   "lang": "en",
+   "drivers": [],
+   "teams": [],
+   "team": null,
+   "category": "Rennen",
+   "firstSeen": "2026-12-05T01:01:17.560Z"
+  },
+  {
+   "title": "Permane explains Racing Bulls’ ‘toughest Friday of the year’",
+   "summary": "Team Principal Alan Permane has shared details about the problems Racing Bulls endured throughout FP1 and FP2 in Abu Dhabi.",
+   "url": "https://www.formula1.com/en/latest/article/permane-explains-racing-bulls-issues-on-toughest-friday-of-the-year-by-far-in-abu-dhabi.6sVgsj4oVi3hHCOrJI1Nzd",
+   "date": "2026-12-05T01:00:17.560Z",
+   "source": "Formula1.com",
+   "sourceId": "f1com",
+   "lang": "en",
+   "drivers": [],
+   "teams": [
+    "rb"
+   ],
+   "team": "rb",
+   "category": "Rennen",
+   "firstSeen": "2026-12-05T01:01:17.560Z"
+  },
+  {
+   "title": "What the teams said – Friday in Abu Dhabi",
+   "summary": "The drivers and teams report back on all the action from the final Friday of the season at the Yas Marina Circuit, ahead of the Abu Dhabi Grand Prix.",
+   "url": "https://www.formula1.com/en/latest/article/what-the-teams-said-friday-in-abu-dhabi-2026.3EdrjRE3VUBzfMz7XoLzsR",
+   "date": "2026-12-05T00:59:17.560Z",
+   "source": "Formula1.com",
+   "sourceId": "f1com",
+   "lang": "en",
+   "drivers": [],
+   "teams": [],
+   "team": null,
+   "category": "Rennen",
+   "firstSeen": "2026-12-05T01:01:17.560Z"
+  },
+  {
+   "title": "Are we set for a McLaren vs Red Bull shootout in Abu Dhabi?",
+   "summary": "F1.com takes a closer look at the data after Friday's track action at the Abu Dhabi Grand Prix.",
+   "url": "https://www.formula1.com/en/latest/article/are-we-set-for-a-mclaren-vs-red-bull-shootout-in-abu-dhabi.1rrRJdgboEw0URChQSjjRt",
+   "date": "2026-12-05T00:58:17.560Z",
+   "source": "Formula1.com",
+   "sourceId": "f1com",
+   "lang": "en",
+   "drivers": [],
+   "teams": [
+    "red_bull",
+    "mclaren"
+   ],
+   "team": "red_bull",
+   "category": "Rennen",
+   "firstSeen": "2026-12-05T01:01:17.560Z"
+  },
+  {
+   "title": "Ferrari in Abu Dhabi abgeschlagen: Hamilton fehlen die Antworten",
+   "summary": "Lewis Hamilton erlebt einen ernüchternden Trainingsfreitag in Abu Dhabi, während Ferrari-Sportdirektor Diego Ioverno vor voreiligen Schlüssen warnt",
+   "url": "https://www.formel1.de/nc/150209",
+   "date": "2026-12-04T18:38:36.000Z",
+   "source": "Formel1.de",
+   "sourceId": "formel1de",
+   "lang": "de",
+   "drivers": [
+    "hamilton"
+   ],
+   "teams": [
+    "ferrari"
+   ],
+   "team": "ferrari",
+   "category": "News",
+   "firstSeen": "2026-12-05T01:01:17.560Z"
+  },
+  {
+   "title": "Trotz solidem Training: Audi darf sich laut Hülkenberg nicht zu früh freuen",
+   "summary": "Vor dem Grossen Preis von Abu Dhabi warnt Nico Hülkenberg davor, sich bei Audi trotz zwei solider Sessions am Freitag im Duell mit Haas zu früh zu freuen",
+   "url": "https://www.formel1.de/nc/150208",
+   "date": "2026-12-04T18:01:48.000Z",
+   "source": "Formel1.de",
+   "sourceId": "formel1de",
+   "lang": "de",
+   "drivers": [
+    "hulkenberg"
+   ],
+   "teams": [
+    "haas",
+    "audi"
+   ],
+   "team": "audi",
+   "category": "Rennen",
+   "firstSeen": "2026-12-05T01:01:17.560Z"
+  },
+  {
+   "title": "\"Müssen noch etwas finden\": Red Bull von McLaren in Abu Dhabi überrascht",
+   "summary": "Red Bull präsentiert sich in Abu Dhabi deutlich stärker als noch in Katar und liefert sich ein Duell mit McLaren: Isack Hadjar kämpft allerdings noch mit seinem RB22",
+   "url": "https://www.formel1.de/nc/150207",
+   "date": "2026-12-04T17:41:12.000Z",
+   "source": "Formel1.de",
+   "sourceId": "formel1de",
+   "lang": "de",
+   "drivers": [
+    "hadjar"
+   ],
+   "teams": [
+    "red_bull",
+    "mclaren"
+   ],
+   "team": "red_bull",
+   "category": "News",
+   "firstSeen": "2026-12-05T01:01:17.560Z"
+  },
+  {
+   "title": "Blackout bei Stroll? Kollision mit Oscar Piastri im Training nur knapp verhindert",
+   "summary": "Im Freien Training zum Grand Prix von Abu Dhabi hat Oscar Piastri knapp eine Kollision mit dem Aston Martin von Lance Stroll verhindern können",
+   "url": "https://www.formel1.de/nc/150206",
+   "date": "2026-12-04T17:18:07.000Z",
+   "source": "Formel1.de",
+   "sourceId": "formel1de",
+   "lang": "de",
+   "drivers": [
+    "stroll",
+    "piastri"
+   ],
+   "teams": [
+    "aston_martin"
+   ],
+   "team": "aston_martin",
+   "category": "Rennen",
+   "firstSeen": "2026-12-05T01:01:17.560Z"
+  },
   {
    "title": "Hamilton reflects on difficult day for Ferrari in Abu Dhabi",
    "summary": "Lewis Hamilton reflected on a difficult Friday for Ferrari in Abu Dhabi as the team looks to find more performance ahead of Saturday’s Qualifying.",
@@ -886,150 +1022,6 @@
    ],
    "team": "cadillac",
    "category": "News",
-   "firstSeen": "2026-12-04T05:06:51.205Z"
-  },
-  {
-   "title": "Ende einer Ära: Verstappen verrät, was ihn mit Gianpiero Lambiase verbindet",
-   "summary": "Max Verstappen und sein Renningenieur Gianpiero Lambiase gehen nach zehn Jahren getrennte Wege: Vor dem letzten Rennen findet der Red-Bull-Pilot noch schöne Worte",
-   "url": "https://www.formel1.de/nc/150174",
-   "date": "2026-12-03T13:25:28.000Z",
-   "source": "Formel1.de",
-   "sourceId": "formel1de",
-   "lang": "de",
-   "drivers": [
-    "max_verstappen"
-   ],
-   "teams": [
-    "red_bull"
-   ],
-   "team": "red_bull",
-   "category": "Rennen",
-   "firstSeen": "2026-12-04T05:06:51.205Z"
-  },
-  {
-   "title": "Nach hitzigen Duellen: Hamilton spricht über Plan für besseres Racing bei Ferrari",
-   "summary": "Nach dem Rennen in Italien hat Lewis Hamilton seinem Team einen Plan vorgelegt, wie man die Duelle zwischen ihm und Charles Leclerc managen könnte",
-   "url": "https://www.formel1.de/nc/150173",
-   "date": "2026-12-03T13:16:43.000Z",
-   "source": "Formel1.de",
-   "sourceId": "formel1de",
-   "lang": "de",
-   "drivers": [
-    "hamilton",
-    "leclerc"
-   ],
-   "teams": [
-    "ferrari"
-   ],
-   "team": "ferrari",
-   "category": "Rennen",
-   "firstSeen": "2026-12-04T05:06:51.205Z"
-  },
-  {
-   "title": "Trotz Rückenschmerzen: Lance Stroll will beim Finale in Abu Dhabi fahren, aber …",
-   "summary": "Der Einsatz von Lance Stroll beim Grossen Preis von Abu Dhabi 2026 stand nach dem Rennen in Katar auf der Kippe: Der Kanadier stellt klar, dass er fahren will, aber …",
-   "url": "https://www.formel1.de/nc/150172",
-   "date": "2026-12-03T12:50:27.000Z",
-   "source": "Formel1.de",
-   "sourceId": "formel1de",
-   "lang": "de",
-   "drivers": [
-    "stroll"
-   ],
-   "teams": [],
-   "team": "aston_martin",
-   "category": "Rennen",
-   "firstSeen": "2026-12-04T05:06:51.205Z"
-  },
-  {
-   "title": "Daytona, Dakar, Le Mans: Verstappen und Alonso mischen den Rennsport auf",
-   "summary": "Max Verstappen und Fernando Alonso sorgen mit ihren Auftritten in Daytona und Dakar für genau die Schlagzeilen, die man im Motorsport jahrelang vermisst hat",
-   "url": "https://www.formel1.de/nc/150171",
-   "date": "2026-12-03T12:27:58.000Z",
-   "source": "Formel1.de",
-   "sourceId": "formel1de",
-   "lang": "de",
-   "drivers": [
-    "max_verstappen",
-    "alonso"
-   ],
-   "teams": [],
-   "team": "red_bull",
-   "category": "News",
-   "firstSeen": "2026-12-04T05:06:51.205Z"
-  },
-  {
-   "title": "Max Verstappen und Kelly Piquet erwarten ihr zweites gemeinsames Kind",
-   "summary": "Max Verstappen und Kelly Piquet erwarten erneut Nachwuchs: Wie schon vor zwei Jahren verkündet das Paar die Schwangerschaft vor dem Saisonfinale",
-   "url": "https://www.formel1.de/nc/150170",
-   "date": "2026-12-03T12:21:03.000Z",
-   "source": "Formel1.de",
-   "sourceId": "formel1de",
-   "lang": "de",
-   "drivers": [
-    "max_verstappen"
-   ],
-   "teams": [],
-   "team": "red_bull",
-   "category": "News",
-   "firstSeen": "2026-12-04T05:06:51.205Z"
-  },
-  {
-   "title": "Mercedes-Rekord wackelt: Kann Antonelli in Abu Dhabi mit Hamilton gleichziehen?",
-   "summary": "Kimi Antonelli fehlt nur noch ein Sieg, um einen historischen Mercedes-Rekord von Lewis Hamilton zu erreichen: Einen Bestwert hat der Italiener sogar schon geknackt",
-   "url": "https://www.formel1.de/nc/150169",
-   "date": "2026-12-03T12:03:04.000Z",
-   "source": "Formel1.de",
-   "sourceId": "formel1de",
-   "lang": "de",
-   "drivers": [
-    "antonelli",
-    "hamilton"
-   ],
-   "teams": [
-    "mercedes"
-   ],
-   "team": "mercedes",
-   "category": "Rennen",
-   "firstSeen": "2026-12-04T05:06:51.205Z"
-  },
-  {
-   "title": "Mercedes-Stallkrieg in Katar: Wolff fühlte sich an Hamilton vs. Rosberg erinnert",
-   "summary": "Der Zweikampf zwischen Kimi Antonelli und George Russell in Katar weckte bei Toto Wolff Erinnerungen an die explosive Mercedes-Rivalität 2016",
-   "url": "https://www.formel1.de/nc/150168",
-   "date": "2026-12-03T11:17:50.000Z",
-   "source": "Formel1.de",
-   "sourceId": "formel1de",
-   "lang": "de",
-   "drivers": [
-    "hamilton",
-    "antonelli",
-    "russell"
-   ],
-   "teams": [
-    "mercedes"
-   ],
-   "team": "mercedes",
-   "category": "News",
-   "firstSeen": "2026-12-04T05:06:51.205Z"
-  },
-  {
-   "title": "Sepang-Update im Fokus: Mercedes fährt mit unterschiedlichen Spezifikationen",
-   "summary": "George Russell und Kimi Antonelli werden in Abu Dhabi mit unterschiedlichen Konfigurationen fahren: Mercedes will offene Fragen zum Sepang-Upgrade klären",
-   "url": "https://www.formel1.de/nc/150167",
-   "date": "2026-12-03T11:13:04.000Z",
-   "source": "Formel1.de",
-   "sourceId": "formel1de",
-   "lang": "de",
-   "drivers": [
-    "russell",
-    "antonelli"
-   ],
-   "teams": [
-    "mercedes"
-   ],
-   "team": "mercedes",
-   "category": "Technik",
    "firstSeen": "2026-12-04T05:06:51.205Z"
   }
  ]
