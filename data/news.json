@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-05T01:01:17.576Z",
+ "updatedAt": "2026-12-05T13:26:16.776Z",
  "feeds": {
   "formel1de": {
    "ok": true
@@ -9,6 +9,248 @@
   }
  },
  "items": [
+  {
+   "title": "Norris beats Russell and Piastri in Abu Dhabi FP3",
+   "summary": "Lando Norris finished fastest in Free Practice 3 ahead of the Abu Dhabi Grand Prix, the McLaren driver beating George Russell and team mate Oscar Piastri.",
+   "url": "https://www.formula1.com/en/latest/article/fp3-norris-beats-russell-and-piastri-in-final-practice-session-of-2026-in-abu-dhabi.110C4RNqACNPpZEesXaNPc",
+   "date": "2026-12-05T13:26:16.764Z",
+   "source": "Formula1.com",
+   "sourceId": "f1com",
+   "lang": "en",
+   "drivers": [
+    "norris",
+    "russell",
+    "piastri"
+   ],
+   "teams": [
+    "mclaren"
+   ],
+   "team": "mclaren",
+   "category": "Rennen",
+   "firstSeen": "2026-12-05T13:26:16.764Z"
+  },
+  {
+   "title": "AS IT HAPPENED: Final practice for the Abu Dhabi Grand Prix",
+   "summary": "Live coverage of Saturday's third practice session for the 2026 Abu Dhabi Grand Prix.",
+   "url": "https://www.formula1.com/en/latest/article/live-coverage-third-practice-in-abu-dhabi-2026.1wT9Co4SID1mimcUqSS662",
+   "date": "2026-12-05T13:25:16.764Z",
+   "source": "Formula1.com",
+   "sourceId": "f1com",
+   "lang": "en",
+   "drivers": [],
+   "teams": [],
+   "team": null,
+   "category": "Rennen",
+   "firstSeen": "2026-12-05T13:26:16.764Z"
+  },
+  {
+   "title": "Why Vasseur won't change Ferrari's approach",
+   "summary": "Fred Vasseur believes Ferrari are on the right path despite missing out on the 2026 constructors' title, with the team focused on continued improvement.",
+   "url": "https://www.formula1.com/en/latest/article/vasseur-insists-ferrari-wont-change-approach-despite-missing-out-on-2026-title.3YZOX5KvS4zIHzBnopmZl4",
+   "date": "2026-12-05T13:24:16.764Z",
+   "source": "Formula1.com",
+   "sourceId": "f1com",
+   "lang": "en",
+   "drivers": [],
+   "teams": [
+    "ferrari"
+   ],
+   "team": "ferrari",
+   "category": "News",
+   "firstSeen": "2026-12-05T13:26:16.764Z"
+  },
+  {
+   "title": "Neue Rolle für Guanyu Zhou: Ex-Formel-1-Pilot moderiert FIA-Gala",
+   "summary": "Ex-Formel-1-Fahrer Guanyu Zhou übernimmt gemeinsam mit Sandy Heribert die Moderation der diesjährigen FIA-Weltmeistergala in seiner Heimatstadt Shanghai",
+   "url": "https://www.formel1.de/nc/150221",
+   "date": "2026-12-05T13:11:44.000Z",
+   "source": "Formel1.de",
+   "sourceId": "formel1de",
+   "lang": "de",
+   "drivers": [],
+   "teams": [],
+   "team": null,
+   "category": "Regeln",
+   "firstSeen": "2026-12-05T13:26:16.764Z"
+  },
+  {
+   "title": "\"Hamilton, der Heuchler\": Elon Musk attackiert Hamilton - aus diesem Grund",
+   "summary": "Lewis Hamilton spricht über sein Engagement für Kinder in Gaza und kritisiert die weltweite Ungleichheit: Elon Musk bezeichnet den Ferrari-Piloten als \"Heuchler\"",
+   "url": "https://www.formel1.de/nc/150220",
+   "date": "2026-12-05T12:33:05.000Z",
+   "source": "Formel1.de",
+   "sourceId": "formel1de",
+   "lang": "de",
+   "drivers": [
+    "hamilton"
+   ],
+   "teams": [
+    "ferrari"
+   ],
+   "team": "ferrari",
+   "category": "News",
+   "firstSeen": "2026-12-05T13:26:16.764Z"
+  },
+  {
+   "title": "Vasseur: Formel-2-Fahrer schwieriger zu managen als Hamilton und Leclerc",
+   "summary": "Ferrari-Teamchef Frederic Vasseur erklärt, warum Rivalitäten zwischen Teamkollegen in Nachwuchsserien noch schwieriger zu handhaben sein können als in der Formel 1",
+   "url": "https://www.formel1.de/nc/150219",
+   "date": "2026-12-05T11:47:35.000Z",
+   "source": "Formel1.de",
+   "sourceId": "formel1de",
+   "lang": "de",
+   "drivers": [
+    "hamilton",
+    "leclerc"
+   ],
+   "teams": [
+    "ferrari"
+   ],
+   "team": "ferrari",
+   "category": "News",
+   "firstSeen": "2026-12-05T13:26:16.764Z"
+  },
+  {
+   "title": "FT3 Abu Dhabi: Norris setzt Duftmarke, Verstappen schlägt Alarm",
+   "summary": "Lando Norris sichert sich auch im Abschlusstraining in Abu Dhabi die Bestzeit, Max Verstappen kämpft mit der Balance und Lewis Hamilton rätselt über den Rückstand",
+   "url": "https://www.formel1.de/nc/150218",
+   "date": "2026-12-05T11:38:00.000Z",
+   "source": "Formel1.de",
+   "sourceId": "formel1de",
+   "lang": "de",
+   "drivers": [
+    "norris",
+    "max_verstappen",
+    "hamilton"
+   ],
+   "teams": [],
+   "team": "mclaren",
+   "category": "News",
+   "firstSeen": "2026-12-05T13:26:16.764Z"
+  },
+  {
+   "title": "Warum Ferrari-Teamchef Vasseur den Hamilton-Plan nicht einfach umsetzen will",
+   "summary": "Ferrari sucht bei den Duellen zwischen Lewis Hamilton und Charles Leclerc weiterhin nach der richtigen Balance: Teamchef Vasseur ist vom Hamilton-Plan nicht überzeugt",
+   "url": "https://www.formel1.de/nc/150217",
+   "date": "2026-12-05T11:07:04.000Z",
+   "source": "Formel1.de",
+   "sourceId": "formel1de",
+   "lang": "de",
+   "drivers": [
+    "hamilton",
+    "leclerc"
+   ],
+   "teams": [
+    "ferrari"
+   ],
+   "team": "ferrari",
+   "category": "News",
+   "firstSeen": "2026-12-05T13:26:16.764Z"
+  },
+  {
+   "title": "Pirelli präsentiert Reifen für 2027: Neue Mischung soll Strategien erweitern",
+   "summary": "Reifenlieferant Pirelli hat die Reifen für die Saison 2027 vorgestellt: Die C6-Mischung kehrt zurück, um die Strategien zu erweitern - Auch die Regenreifen überarbeitet",
+   "url": "https://www.formel1.de/nc/150216",
+   "date": "2026-12-05T09:11:17.000Z",
+   "source": "Formel1.de",
+   "sourceId": "formel1de",
+   "lang": "de",
+   "drivers": [],
+   "teams": [],
+   "team": null,
+   "category": "News",
+   "firstSeen": "2026-12-05T13:26:16.764Z"
+  },
+  {
+   "title": "Lewis Hamilton lobt: Ferrari hat 2026 \"bemerkenswerte\" Fortschritte gemacht",
+   "summary": "Lewis Hamilton zieht trotz verfehlter Ferrari-Ziele ein positives Saisonfazit: Der Rekordweltmeister sieht \"deutliche Fortschritte\" und glaubt an den nächsten Schritt",
+   "url": "https://www.formel1.de/nc/150215",
+   "date": "2026-12-05T08:54:05.000Z",
+   "source": "Formel1.de",
+   "sourceId": "formel1de",
+   "lang": "de",
+   "drivers": [
+    "hamilton"
+   ],
+   "teams": [
+    "ferrari"
+   ],
+   "team": "ferrari",
+   "category": "News",
+   "firstSeen": "2026-12-05T13:26:16.764Z"
+  },
+  {
+   "title": "Noch keine Punkte, aber \"enormes Potenzial\": Wie Haas Camara bewertet",
+   "summary": "Die Ergebnisse von Rafael Camara sind bisher überschaubar, doch Haas-Teamchef Ayao Komatsu ist beeindruckt: Was für den brasilianischen Formel-1-Rookie spricht",
+   "url": "https://www.formel1.de/nc/150213",
+   "date": "2026-12-05T07:18:05.000Z",
+   "source": "Formel1.de",
+   "sourceId": "formel1de",
+   "lang": "de",
+   "drivers": [
+    "rafael_camara"
+   ],
+   "teams": [
+    "haas"
+   ],
+   "team": "haas",
+   "category": "Transfer",
+   "firstSeen": "2026-12-05T13:26:16.764Z"
+  },
+  {
+   "title": "Alpine: Wechsel auf Mercedes-Powerunits hat eine Schwäche eliminiert",
+   "summary": "Laut Geschäftsführer Steve Nielsen konnte Alpine durch den Einsatz von Mercedes-Motoren eine der grössten Schwachstellen des Teams beheben",
+   "url": "https://www.formel1.de/nc/150212",
+   "date": "2026-12-05T06:42:04.000Z",
+   "source": "Formel1.de",
+   "sourceId": "formel1de",
+   "lang": "de",
+   "drivers": [],
+   "teams": [
+    "mercedes",
+    "alpine"
+   ],
+   "team": "mercedes",
+   "category": "News",
+   "firstSeen": "2026-12-05T13:26:16.764Z"
+  },
+  {
+   "title": "Was Lewis Hamilton mit \"besser machen\" im Duell mit Leclerc meinen könnte …",
+   "summary": "Die Ferrari-Teamorder in Katar sorgte bei Lewis Hamilton als auch Charles Leclerc für Unmut - und es gibt unterschiedliche Vorstellungen davon, wie es weitergehen soll",
+   "url": "https://www.formel1.de/nc/150211",
+   "date": "2026-12-05T06:07:04.000Z",
+   "source": "Formel1.de",
+   "sourceId": "formel1de",
+   "lang": "de",
+   "drivers": [
+    "hamilton",
+    "leclerc"
+   ],
+   "teams": [
+    "ferrari"
+   ],
+   "team": "ferrari",
+   "category": "News",
+   "firstSeen": "2026-12-05T13:26:16.764Z"
+  },
+  {
+   "title": "Perfekt für den Zweikampf? Hadjar schwärmt von seinem Red Bull",
+   "summary": "Trotz einiger Schwachstellen betont Isack Hadjar vor dem Saisonfinale, von welcher Stärke sein RB22 seit einigen Monaten immens profitiert",
+   "url": "https://www.formel1.de/nc/150210",
+   "date": "2026-12-05T05:21:05.000Z",
+   "source": "Formel1.de",
+   "sourceId": "formel1de",
+   "lang": "de",
+   "drivers": [
+    "hadjar"
+   ],
+   "teams": [
+    "red_bull"
+   ],
+   "team": "red_bull",
+   "category": "News",
+   "firstSeen": "2026-12-05T13:26:16.764Z"
+  },
   {
    "title": "Best Qualifying bets for the Abu Dhabi Grand Prix",
    "summary": "Our expert betting writers share their top picks for Qualifying at the Yas Marina Circuit.",
@@ -789,239 +1031,6 @@
    ],
    "team": "mclaren",
    "category": "Rennen",
-   "firstSeen": "2026-12-04T05:06:51.205Z"
-  },
-  {
-   "title": "'Hope we can be more in the fight' in Abu Dhabi – Verstappen",
-   "summary": "Max Verstappen is hopeful that he and Red Bull \"can be more in the fight\" for victory during the season finale at the Abu Dhabi Grand Prix this weekend.",
-   "url": "https://www.formula1.com/en/latest/article/hope-that-we-can-be-more-in-the-fight-verstappen-previews-red-bulls-chances-in-abu-dhabi.4ZF12U7EqCAWXdh7aCESna",
-   "date": "2026-12-04T04:58:51.205Z",
-   "source": "Formula1.com",
-   "sourceId": "f1com",
-   "lang": "en",
-   "drivers": [
-    "max_verstappen"
-   ],
-   "teams": [
-    "red_bull"
-   ],
-   "team": "red_bull",
-   "category": "Rennen",
-   "firstSeen": "2026-12-04T05:06:51.205Z"
-  },
-  {
-   "title": "Hamilton explains Ferrari stance on team orders after Qatar",
-   "summary": "Lewis Hamilton has reflected back on Ferrari's use of team orders for himself and Charles Leclerc last time out in Qatar – and whether he expects this to become a regular occurrence going forward.",
-   "url": "https://www.formula1.com/en/latest/article/it-was-a-good-decision-hamilton-explains-ferrari-stance-on-team-orders-after-qatar-situation-with-leclerc.4LrdBSQCgUYsoBAaI4LjvT",
-   "date": "2026-12-04T04:57:51.205Z",
-   "source": "Formula1.com",
-   "sourceId": "f1com",
-   "lang": "en",
-   "drivers": [
-    "hamilton",
-    "leclerc"
-   ],
-   "teams": [
-    "ferrari"
-   ],
-   "team": "ferrari",
-   "category": "News",
-   "firstSeen": "2026-12-04T05:06:51.205Z"
-  },
-  {
-   "title": "\"Ich hasse Batterien\": Lando Norris nimmt kein Blatt vor den Mund",
-   "summary": "In Abu Dhabi spricht Lando Norris über das aktuelle Formel-1-Reglement und erklärt, wieso er sich sehnlichst auf Zeiten ohne Batterie im Auto freut",
-   "url": "https://www.formel1.de/nc/150186",
-   "date": "2026-12-03T17:33:04.000Z",
-   "source": "Formel1.de",
-   "sourceId": "formel1de",
-   "lang": "de",
-   "drivers": [
-    "norris"
-   ],
-   "teams": [],
-   "team": "mclaren",
-   "category": "Regeln",
-   "firstSeen": "2026-12-04T05:06:51.205Z"
-  },
-  {
-   "title": "Motorsport-Zukunft unter Druck: Verbände fordern mehr Unterstützung",
-   "summary": "DMSB, ADAC, AvD und DMV schlagen Alarm: der deutsche Motorsport ist trotz F1-Boom & DTM-Erfolgen weitgehend auf sich allein gestellt - es gibt drei Forderungen",
-   "url": "https://www.formel1.de/nc/150185",
-   "date": "2026-12-03T17:22:16.000Z",
-   "source": "Formel1.de",
-   "sourceId": "formel1de",
-   "lang": "de",
-   "drivers": [],
-   "teams": [],
-   "team": null,
-   "category": "News",
-   "firstSeen": "2026-12-04T05:06:51.205Z"
-  },
-  {
-   "title": "Nico Hülkenberg: Bin kein Fan von neun Rennen in elf Wochen",
-   "summary": "Nico Hülkenberg kritisiert das extrem dicht gedrängte Saisonende der Formel 1 und befürchtet einen Sättigungseffekt bei den Fans der Königsklasse",
-   "url": "https://www.formel1.de/nc/150184",
-   "date": "2026-12-03T17:05:14.000Z",
-   "source": "Formel1.de",
-   "sourceId": "formel1de",
-   "lang": "de",
-   "drivers": [
-    "hulkenberg"
-   ],
-   "teams": [],
-   "team": "audi",
-   "category": "Rennen",
-   "firstSeen": "2026-12-04T05:06:51.205Z"
-  },
-  {
-   "title": "Nach Kollision in Katar: Lawson spricht über Verhältnis zu Teamkollege Lindblad",
-   "summary": "Liam Lawson und Arvid Lindblad sind beim Grossen Preis von Katar kollidiert: Warum die Beziehung zwischen den Racing-Bulls-Piloten aber trotzdem nicht angespannt ist",
-   "url": "https://www.formel1.de/nc/150183",
-   "date": "2026-12-03T17:03:21.000Z",
-   "source": "Formel1.de",
-   "sourceId": "formel1de",
-   "lang": "de",
-   "drivers": [
-    "lawson",
-    "arvid_lindblad"
-   ],
-   "teams": [
-    "rb"
-   ],
-   "team": "rb",
-   "category": "News",
-   "firstSeen": "2026-12-04T05:06:51.205Z"
-  },
-  {
-   "title": "George Russell spricht Klartext: Was ihm die enttäuschende Saison gezeigt hat",
-   "summary": "George Russell erlebt 2026 eine enttäuschende Formel-1-Saison und muss Antonelli den WM-Titel überlassen: Er erklärt, was er daraus auch für seine Zukunft mitnimmt",
-   "url": "https://www.formel1.de/nc/150182",
-   "date": "2026-12-03T15:53:05.000Z",
-   "source": "Formel1.de",
-   "sourceId": "formel1de",
-   "lang": "de",
-   "drivers": [
-    "russell",
-    "antonelli"
-   ],
-   "teams": [],
-   "team": "mercedes",
-   "category": "News",
-   "firstSeen": "2026-12-04T05:06:51.205Z"
-  },
-  {
-   "title": "Max Verstappen: Das ist die grösste Umstellung bei seinem Daytona-Debüt",
-   "summary": "Max Verstappen erklärt, welche Herausforderungen ihn bei seinem Daytona-Debüt erwarten: Simracing-Erfahrung als Vorteil?",
-   "url": "https://www.formel1.de/nc/150181",
-   "date": "2026-12-03T15:42:19.000Z",
-   "source": "Formel1.de",
-   "sourceId": "formel1de",
-   "lang": "de",
-   "drivers": [
-    "max_verstappen"
-   ],
-   "teams": [],
-   "team": "red_bull",
-   "category": "News",
-   "firstSeen": "2026-12-04T05:06:51.205Z"
-  },
-  {
-   "title": "Alexander Albon verrät: So knapp scheiterte sein Start in Daytona",
-   "summary": "Nicht nur Max Verstappen interessiert sich für die 24 Stunden von Daytona: Auch Alex Albon würde gerne auf der Langstrecke fahren - wie schon vor Jahren",
-   "url": "https://www.formel1.de/nc/150180",
-   "date": "2026-12-03T15:24:57.000Z",
-   "source": "Formel1.de",
-   "sourceId": "formel1de",
-   "lang": "de",
-   "drivers": [
-    "albon",
-    "max_verstappen"
-   ],
-   "teams": [],
-   "team": "williams",
-   "category": "News",
-   "firstSeen": "2026-12-04T05:06:51.205Z"
-  },
-  {
-   "title": "\"Von aussen liebe ich das\": Rosberg spricht über Teamduell bei Ferrari",
-   "summary": "Nico Rosberg spricht in der Sky Sports F1 Show über das Teamduell bei Ferrari und kritisiert offensiv seinen alten Teamchef Frederic Vasseur",
-   "url": "https://www.formel1.de/nc/150179",
-   "date": "2026-12-03T15:18:46.000Z",
-   "source": "Formel1.de",
-   "sourceId": "formel1de",
-   "lang": "de",
-   "drivers": [],
-   "teams": [
-    "ferrari"
-   ],
-   "team": "ferrari",
-   "category": "News",
-   "firstSeen": "2026-12-04T05:06:51.205Z"
-  },
-  {
-   "title": "Max Verstappen bietet Kimi Antonelli einen Platz im GT3-Auto an, aber …",
-   "summary": "Weltmeister Kimi Antonelli träumt vom gemeinsamen Rennen mit Max Verstappen auf der Nordschleife: Die \"Chancen stehen gut, dass es tatsächlich passiert\", aber …",
-   "url": "https://www.formel1.de/nc/150178",
-   "date": "2026-12-03T14:58:19.000Z",
-   "source": "Formel1.de",
-   "sourceId": "formel1de",
-   "lang": "de",
-   "drivers": [
-    "max_verstappen",
-    "antonelli"
-   ],
-   "teams": [],
-   "team": "red_bull",
-   "category": "Rennen",
-   "firstSeen": "2026-12-04T05:06:51.205Z"
-  },
-  {
-   "title": "Ferrari-Teamchef räumt ein: Wir hätten die Entwicklung früher stoppen sollen",
-   "summary": "Ferrari steht als WM-Zweiter der Formel-1-Saison 2026 fest: Warum Teamchef Frederic Vasseur trotzdem die eigene Entwicklungsstrategie kritisch hinterfragt",
-   "url": "https://www.formel1.de/nc/150177",
-   "date": "2026-12-03T14:01:25.000Z",
-   "source": "Formel1.de",
-   "sourceId": "formel1de",
-   "lang": "de",
-   "drivers": [],
-   "teams": [
-    "ferrari"
-   ],
-   "team": "ferrari",
-   "category": "News",
-   "firstSeen": "2026-12-04T05:06:51.205Z"
-  },
-  {
-   "title": "Keine Rolle als Ersatzfahrer: Colton Herta nicht mehr im Cadillac-Aufgebot für 2027",
-   "summary": "Colton Herta wird in der Formel-1-Saison 2027 nicht als Ersatzfahrer für Cadillac fungieren: Wie es für den 26-jährigen US-Amerikaner weitergeht, ist aber noch offen",
-   "url": "https://www.formel1.de/nc/150176",
-   "date": "2026-12-03T13:59:26.000Z",
-   "source": "Formel1.de",
-   "sourceId": "formel1de",
-   "lang": "de",
-   "drivers": [],
-   "teams": [
-    "cadillac"
-   ],
-   "team": "cadillac",
-   "category": "News",
-   "firstSeen": "2026-12-04T05:06:51.205Z"
-  },
-  {
-   "title": "\"Alles Show, keine Substanz\": Cadillac wehrt sich gegen Wolff-Kritik",
-   "summary": "Cadillac-Teamchef Marcin Budkowski weist Toto Wolffs Kritik an einem möglichen Anteilsverkauf zurück und betont, dass die Vorbereitungen für 2027 laufen",
-   "url": "https://www.formel1.de/nc/150175",
-   "date": "2026-12-03T13:28:50.000Z",
-   "source": "Formel1.de",
-   "sourceId": "formel1de",
-   "lang": "de",
-   "drivers": [],
-   "teams": [
-    "cadillac"
-   ],
-   "team": "cadillac",
-   "category": "News",
    "firstSeen": "2026-12-04T05:06:51.205Z"
   }
  ]
