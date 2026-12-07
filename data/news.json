@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-06T21:55:08.649Z",
+ "updatedAt": "2026-12-07T15:32:32.838Z",
  "feeds": {
   "formel1de": {
    "ok": true
@@ -9,6 +9,391 @@
   }
  },
  "items": [
+  {
+   "title": "Lindblad assesses ‘sad ending’ to rookie season in Abu Dhabi",
+   "summary": "Arvid Lindblad suffered his fourth retirement in five races after colliding with Alpine’s Pierre Gasly during the Abu Dhabi Grand Prix.",
+   "url": "https://www.formula1.com/en/latest/article/just-a-shame-lindblad-assesses-sad-ending-to-rookie-season-after-abu-dhabi-dnf.67XVMEP1VhxtLKsn3Vmwcq",
+   "date": "2026-12-07T15:32:32.612Z",
+   "source": "Formula1.com",
+   "sourceId": "f1com",
+   "lang": "en",
+   "drivers": [
+    "arvid_lindblad",
+    "gasly"
+   ],
+   "teams": [
+    "alpine"
+   ],
+   "team": "rb",
+   "category": "Transfer",
+   "firstSeen": "2026-12-07T15:32:32.612Z"
+  },
+  {
+   "title": "Komatsu praises Haas for beating Audi to teams’ P7",
+   "summary": "Ollie Bearman finished P10 at the Abu Dhabi Grand Prix, ensuring that Haas secured P7 in the Teams' Championship over Audi.",
+   "url": "https://www.formula1.com/en/latest/article/no-better-way-to-finish-the-season-komatsu-praises-haas-for-beating-audi-to-teams-p7-in-abu-dhabi.7AGZnvRKqCd4jC5P3gAYX1",
+   "date": "2026-12-07T15:31:32.612Z",
+   "source": "Formula1.com",
+   "sourceId": "f1com",
+   "lang": "en",
+   "drivers": [
+    "bearman"
+   ],
+   "teams": [
+    "haas",
+    "audi"
+   ],
+   "team": "haas",
+   "category": "Rennen",
+   "firstSeen": "2026-12-07T15:32:32.612Z"
+  },
+  {
+   "title": "Why Krack has stepped away after five years at Aston Martin",
+   "summary": "Lawrence Barretto examines Mike Krack's departure from his role as Chief Trackside Officer at Aston Martin.",
+   "url": "https://www.formula1.com/en/latest/article/analysis-why-krack-has-chosen-to-step-away-after-five-years-at-aston-martin.6Jt6u9YjNxelAIpxi0aUIp",
+   "date": "2026-12-07T15:30:32.612Z",
+   "source": "Formula1.com",
+   "sourceId": "f1com",
+   "lang": "en",
+   "drivers": [],
+   "teams": [
+    "aston_martin"
+   ],
+   "team": "aston_martin",
+   "category": "News",
+   "firstSeen": "2026-12-07T15:32:32.612Z"
+  },
+  {
+   "title": "Krack confirms departure from Aston Martin ahead of 2027",
+   "summary": "Mike Krack has left his role as Chief Trackside Officer at Aston Martin, having previously acted as Team Principal.",
+   "url": "https://www.formula1.com/en/latest/article/krack-confirms-departure-from-aston-martin-ahead-of-2027.5rqSfD73TUARjk6nlUFepT",
+   "date": "2026-12-07T15:29:32.612Z",
+   "source": "Formula1.com",
+   "sourceId": "f1com",
+   "lang": "en",
+   "drivers": [],
+   "teams": [
+    "aston_martin"
+   ],
+   "team": "aston_martin",
+   "category": "News",
+   "firstSeen": "2026-12-07T15:32:32.612Z"
+  },
+  {
+   "title": "'One that got away' – Mercedes reflect on Abu Dhabi GP",
+   "summary": "Mercedes have reflected on missing out on victory in the Abu Dhabi Grand Prix, with Kimi Antonelli only able to finish third at the season finale.",
+   "url": "https://www.formula1.com/en/latest/article/one-that-got-away-mercedes-reflect-on-missing-out-on-victory-in-abu-dhabi-grand-prix.MFcIS1ua9SmysbrD63h5W",
+   "date": "2026-12-07T15:28:32.612Z",
+   "source": "Formula1.com",
+   "sourceId": "f1com",
+   "lang": "en",
+   "drivers": [
+    "antonelli"
+   ],
+   "teams": [
+    "mercedes"
+   ],
+   "team": "mercedes",
+   "category": "Rennen",
+   "firstSeen": "2026-12-07T15:32:32.612Z"
+  },
+  {
+   "title": "Vasseur reflects on Ferrari's 2026 campaign after Abu Dhabi",
+   "summary": "Ferrari boss Fred Vasseur claims that \"it would be a huge mistake as a team to be focused on what's happened in Abu Dhabi\", after a difficult end to the 2026 season with drivers Lewis Hamilton and Charles Leclerc.",
+   "url": "https://www.formula1.com/en/latest/article/you-need-to-have-a-review-on-the-season-vasseur-reflects-on-ferraris-2026-campaign-after-abu-dhabi-gp.4pnaYOwaTvSkXBFbBzG2vn",
+   "date": "2026-12-07T15:27:32.612Z",
+   "source": "Formula1.com",
+   "sourceId": "f1com",
+   "lang": "en",
+   "drivers": [
+    "hamilton",
+    "leclerc"
+   ],
+   "teams": [
+    "ferrari"
+   ],
+   "team": "ferrari",
+   "category": "News",
+   "firstSeen": "2026-12-07T15:32:32.612Z"
+  },
+  {
+   "title": "Did McLaren throw away a shot at victory in Abu Dhabi?",
+   "summary": "Michael Lamonato dissects how McLaren went from a confident 1-2 lead to an agonising loss at the Abu Dhabi Grand Prix.",
+   "url": "https://www.formula1.com/en/latest/article/did-mclaren-throw-away-a-shot-at-victory-in-abu-dhabi.6ib7FaqaHJUvQpmab96U0C",
+   "date": "2026-12-07T15:26:32.612Z",
+   "source": "Formula1.com",
+   "sourceId": "f1com",
+   "lang": "en",
+   "drivers": [],
+   "teams": [
+    "mclaren"
+   ],
+   "team": "mclaren",
+   "category": "Rennen",
+   "firstSeen": "2026-12-07T15:32:32.612Z"
+  },
+  {
+   "title": "The 2026 Qualifying and race head-to-heads",
+   "summary": "This is how each team mate pairing has stacked up against each other during the 2026 F1 season.",
+   "url": "https://www.formula1.com/en/latest/article/in-numbers-the-qualifying-and-race-head-to-heads-between-team-mates-so-far-in-2026.D8AYcVEPGOs8OjIiVisZw",
+   "date": "2026-12-07T15:25:32.612Z",
+   "source": "Formula1.com",
+   "sourceId": "f1com",
+   "lang": "en",
+   "drivers": [],
+   "teams": [],
+   "team": null,
+   "category": "Rennen",
+   "firstSeen": "2026-12-07T15:32:32.612Z"
+  },
+  {
+   "title": "\"Max fackelt nicht rum\": Der mentale Vorteil, der Abu Dhabi entschieden hat",
+   "summary": "Die Analyse eines grossen Sieges: Warum manche Gegner von Max Verstappen eine Position mental schon verloren haben, bevor er überhaupt zum Überholen ansetzt",
+   "url": "https://www.formel1.de/nc/150264",
+   "date": "2026-12-07T14:45:17.000Z",
+   "source": "Formel1.de",
+   "sourceId": "formel1de",
+   "lang": "de",
+   "drivers": [
+    "max_verstappen"
+   ],
+   "teams": [],
+   "team": "red_bull",
+   "category": "News",
+   "firstSeen": "2026-12-07T15:32:32.612Z"
+  },
+  {
+   "title": "Welche Fahrer an den Formel-1-Tests in Abu Dhabi teilnehmen",
+   "summary": "Am Dienstag nach dem Formel-1-Finale 2026 in Abu Dhabi darf der Nachwuchs ran: Welche Fahrer die elf Teams für den Young-Driver-Test nominieren",
+   "url": "https://www.formel1.de/nc/150162",
+   "date": "2026-12-07T14:23:15.000Z",
+   "source": "Formel1.de",
+   "sourceId": "formel1de",
+   "lang": "de",
+   "drivers": [],
+   "teams": [],
+   "team": null,
+   "category": "News",
+   "firstSeen": "2026-12-07T15:32:32.612Z"
+  },
+  {
+   "title": "Fahrernoten Abu Dhabi: Sechster Titel in Folge für Max Verstappen!",
+   "summary": "Red-Bull-Fahrer Max Verstappen krönt sich mit seinem Erfolg beim Formel-1-Finale 2026 in Abu Dhabi erneut zum Gesamtsieger der Leserwertung",
+   "url": "https://www.formel1.de/nc/150263",
+   "date": "2026-12-07T13:47:47.000Z",
+   "source": "Formel1.de",
+   "sourceId": "formel1de",
+   "lang": "de",
+   "drivers": [
+    "max_verstappen"
+   ],
+   "teams": [
+    "red_bull"
+   ],
+   "team": "red_bull",
+   "category": "News",
+   "firstSeen": "2026-12-07T15:32:32.612Z"
+  },
+  {
+   "title": "Liam Lawson: \"Es liegt einfach daran, dass ich dumm bin\"",
+   "summary": "Liam Lawson verliert beim Saisonfinale in Abu Dhabi durch eine Tracklimit-Strafe seinen zehnten Platz und geht mit sich hart ins Gericht",
+   "url": "https://www.formel1.de/nc/150262",
+   "date": "2026-12-07T12:27:01.000Z",
+   "source": "Formel1.de",
+   "sourceId": "formel1de",
+   "lang": "de",
+   "drivers": [
+    "lawson"
+   ],
+   "teams": [],
+   "team": "rb",
+   "category": "Regeln",
+   "firstSeen": "2026-12-07T15:32:32.612Z"
+  },
+  {
+   "title": "Mike Krack verlässt Aston Martin: Nächster Führungswechsel steht bevor",
+   "summary": "Der Umbau bei Aston Martin geht weiter: Mike Krack hat in Abu Dhabi sein letztes Rennen als Chief Trackside Officer des Formel-1-Teams absolviert",
+   "url": "https://www.formel1.de/nc/150261",
+   "date": "2026-12-07T11:32:33.000Z",
+   "source": "Formel1.de",
+   "sourceId": "formel1de",
+   "lang": "de",
+   "drivers": [],
+   "teams": [
+    "aston_martin"
+   ],
+   "team": "aston_martin",
+   "category": "Rennen",
+   "firstSeen": "2026-12-07T15:32:32.612Z"
+  },
+  {
+   "title": "Hat Isack Hadjar Antonelli den Sieg in Abu Dhabi gekostet?",
+   "summary": "Kimi Antonelli verliert in Abu Dhabi durch einen verzögerten Boxenstopp die Führung: Doch hat ihn ausgerechnet Isack Hadjar den Sieg gekostet?",
+   "url": "https://www.formel1.de/nc/150260",
+   "date": "2026-12-07T11:00:06.000Z",
+   "source": "Formel1.de",
+   "sourceId": "formel1de",
+   "lang": "de",
+   "drivers": [
+    "hadjar",
+    "antonelli"
+   ],
+   "teams": [],
+   "team": "red_bull",
+   "category": "Rennen",
+   "firstSeen": "2026-12-07T15:32:32.612Z"
+  },
+  {
+   "title": "Alle hielten Sergio Perez für wütend: Was er für Geroge Russell wirklich tat",
+   "summary": "Im TV sah es nach Ärger zwischen Sergio Perez und George Russell aus: Eine Onboard-Aufnahme aus dem Mercedes des Briten zeichnet ein anderes Bild",
+   "url": "https://www.formel1.de/nc/150259",
+   "date": "2026-12-07T10:46:11.000Z",
+   "source": "Formel1.de",
+   "sourceId": "formel1de",
+   "lang": "de",
+   "drivers": [
+    "perez",
+    "russell"
+   ],
+   "teams": [
+    "mercedes"
+   ],
+   "team": "cadillac",
+   "category": "Business",
+   "firstSeen": "2026-12-07T15:32:32.612Z"
+  },
+  {
+   "title": "Gasly gegen Lindblad: Warum beide die Schuld beim anderen sehen",
+   "summary": "Pierre Gasly holt trotz einer Zeitstrafe noch WM-Punkte, Arvid Lindblad scheidet zum dritten Mal in Folge aus: Über die Schuldfrage sind sich beide Fahrer uneinig",
+   "url": "https://www.formel1.de/nc/150258",
+   "date": "2026-12-07T10:32:06.000Z",
+   "source": "Formel1.de",
+   "sourceId": "formel1de",
+   "lang": "de",
+   "drivers": [
+    "gasly",
+    "arvid_lindblad"
+   ],
+   "teams": [],
+   "team": "alpine",
+   "category": "News",
+   "firstSeen": "2026-12-07T15:32:32.612Z"
+  },
+  {
+   "title": "Hamilton hatte Spass, Leclerc nicht: Was der Ferrari-Boxenfunk enthüllt",
+   "summary": "Was das Ferrari-Protokoll nach Abu Dhabi verrät: Lewis Hamilton spricht von einem gelungenen Experiment, doch Charles Leclerc wollte sogar den Funk ausstecken",
+   "url": "https://www.formel1.de/nc/150257",
+   "date": "2026-12-07T08:58:53.000Z",
+   "source": "Formel1.de",
+   "sourceId": "formel1de",
+   "lang": "de",
+   "drivers": [
+    "hamilton",
+    "leclerc"
+   ],
+   "teams": [
+    "ferrari"
+   ],
+   "team": "ferrari",
+   "category": "News",
+   "firstSeen": "2026-12-07T15:32:32.612Z"
+  },
+  {
+   "title": "McLarens Strategie-Coup in Abu Dhabi: Warum es nicht zum Sieg reichte",
+   "summary": "McLaren kämpfte dank einer cleveren Einstoppstrategie in Abu Dhabi um den Sieg: Warum letztlich die Reifenmischung den Unterschied ausmachte",
+   "url": "https://www.formel1.de/nc/150256",
+   "date": "2026-12-07T08:29:54.000Z",
+   "source": "Formel1.de",
+   "sourceId": "formel1de",
+   "lang": "de",
+   "drivers": [],
+   "teams": [
+    "mclaren"
+   ],
+   "team": "mclaren",
+   "category": "Rennen",
+   "firstSeen": "2026-12-07T15:32:32.612Z"
+  },
+  {
+   "title": "Max Verstappen: \"Ich fasse dieses Auto nie wieder an\"",
+   "summary": "Max Verstappen verabschiedet sich mit einem Sieg vom Red Bull RB22, aber ohne Wehmut: Was ihn am Auto stört und warum er mit Blick auf 2027 vorsichtig bleibt",
+   "url": "https://www.formel1.de/nc/150254",
+   "date": "2026-12-07T07:04:49.000Z",
+   "source": "Formel1.de",
+   "sourceId": "formel1de",
+   "lang": "de",
+   "drivers": [
+    "max_verstappen"
+   ],
+   "teams": [
+    "red_bull"
+   ],
+   "team": "red_bull",
+   "category": "Rennen",
+   "firstSeen": "2026-12-07T15:32:32.612Z"
+  },
+  {
+   "title": "Die aktuelle Wetterprognose für den Formel-1-Test in Abu Dhabi",
+   "summary": "Die aktuelle Wettervorschau für die Formel-1-Testfahrten am 8. Dezember 2026 auf dem Yas Marina Circuit in Abu Dhabi",
+   "url": "https://www.formel1.de/nc/123255",
+   "date": "2026-12-07T06:26:04.000Z",
+   "source": "Formel1.de",
+   "sourceId": "formel1de",
+   "lang": "de",
+   "drivers": [],
+   "teams": [],
+   "team": null,
+   "category": "News",
+   "firstSeen": "2026-12-07T15:32:32.612Z"
+  },
+  {
+   "title": "Formel-1-Zuschauer: Was der Rekord in Abu Dhabi wirklich bedeutet",
+   "summary": "Wie viele Zuschauer das Formel-1-Finale 2026 in Abu Dhabi gesehen haben und was die Rekordzahlen wirklich über den Grand Prix aussagen",
+   "url": "https://www.formel1.de/nc/146482",
+   "date": "2026-12-07T05:52:45.000Z",
+   "source": "Formel1.de",
+   "sourceId": "formel1de",
+   "lang": "de",
+   "drivers": [],
+   "teams": [],
+   "team": null,
+   "category": "Rennen",
+   "firstSeen": "2026-12-07T15:32:32.612Z"
+  },
+  {
+   "title": "Wer letzte Nacht am besten geschlafen hat: Gianpiero Lambiase",
+   "summary": "Legendäre Funksprüche, hitzige Wortwechsel und aussergewöhnliche Erfolge: Was Max Verstappen und Gianpiero Lambiase zu einem nahezu idealen Duo machte",
+   "url": "https://www.formel1.de/nc/150253",
+   "date": "2026-12-07T05:31:30.000Z",
+   "source": "Formel1.de",
+   "sourceId": "formel1de",
+   "lang": "de",
+   "drivers": [
+    "max_verstappen"
+   ],
+   "teams": [],
+   "team": "red_bull",
+   "category": "News",
+   "firstSeen": "2026-12-07T15:32:32.612Z"
+  },
+  {
+   "title": "Wer letzte Nacht am schlechtesten geschlafen hat: Lawrence Stroll",
+   "summary": "Geld kann die besten Köpfe und modernste Infrastruktur kaufen, aber keinen Erfolg: Christian Nimmervoll über Lawrence Strolls kriselndes Aston-Martin-Imperium",
+   "url": "https://www.formel1.de/nc/150252",
+   "date": "2026-12-07T04:02:04.000Z",
+   "source": "Formel1.de",
+   "sourceId": "formel1de",
+   "lang": "de",
+   "drivers": [
+    "stroll"
+   ],
+   "teams": [
+    "aston_martin"
+   ],
+   "team": "aston_martin",
+   "category": "News",
+   "firstSeen": "2026-12-07T15:32:32.612Z"
+  },
   {
    "title": "Mekies evaluates Abu Dhabi win as Red Bull seize teams’ P3",
    "summary": "Laurent Mekies reacts after Max Verstappen's brilliant win in Abu Dhabi, which – combined with Isack Hadjar's P8 – was enough to secure Red Bull P3 in the Teams' Championship.",
@@ -640,404 +1025,6 @@
    "team": "alpine",
    "category": "Rennen",
    "firstSeen": "2026-12-06T13:36:19.360Z"
-  },
-  {
-   "title": "Lewis Hamilton ärgert sich: Simulationen von Ferrari liegen \"meilenweit daneben\"",
-   "summary": "Lewis Hamilton übt deutliche Kritik an den Simulationen von Ferrari: Der Brite sieht darin den Grund, warum die Fahrzeugbalance am Freitag regelmässig nicht stimmt",
-   "url": "https://www.formel1.de/nc/150232",
-   "date": "2026-12-06T06:27:04.000Z",
-   "source": "Formel1.de",
-   "sourceId": "formel1de",
-   "lang": "de",
-   "drivers": [
-    "hamilton"
-   ],
-   "teams": [
-    "ferrari"
-   ],
-   "team": "ferrari",
-   "category": "Regeln",
-   "firstSeen": "2026-12-06T13:36:19.360Z"
-  },
-  {
-   "title": "\"Ich bin ein wenig nervös\": George Russell spricht über Albons Hochzeit",
-   "summary": "Auf der in Thailand geplanten Hochzeitsfeier von Alexander Albon wird George Russell, so die Schilderung des Mercedes-Piloten, eine Rede halten müssen",
-   "url": "https://www.formel1.de/nc/150231",
-   "date": "2026-12-06T06:01:04.000Z",
-   "source": "Formel1.de",
-   "sourceId": "formel1de",
-   "lang": "de",
-   "drivers": [
-    "russell",
-    "albon"
-   ],
-   "teams": [
-    "mercedes"
-   ],
-   "team": "mercedes",
-   "category": "News",
-   "firstSeen": "2026-12-06T13:36:19.360Z"
-  },
-  {
-   "title": "Zwei Sekunden langsamer mit Honda-Motor? Alonso träumt von Bestzeiten",
-   "summary": "In Abu Dhabi erklärt Fernando Alonso, wo Aston Martin angeblich stehen könne, wenn die Honda Power-Unit wie ein \"normaler\" Motor funktionieren würde",
-   "url": "https://www.formel1.de/nc/150230",
-   "date": "2026-12-06T05:23:04.000Z",
-   "source": "Formel1.de",
-   "sourceId": "formel1de",
-   "lang": "de",
-   "drivers": [
-    "alonso"
-   ],
-   "teams": [
-    "aston_martin"
-   ],
-   "team": "aston_martin",
-   "category": "News",
-   "firstSeen": "2026-12-06T13:36:19.360Z"
-  },
-  {
-   "title": "Our final Abu Dhabi Grand Prix betting predictions",
-   "summary": "Our expert betting writers bring you their final predictions and latest odds before the Abu Dhabi Grand Prix.",
-   "url": "https://www.formula1.com/en/latest/article/our-final-abu-dhabi-grand-prix-betting-predictions-before-lights-out.7rpaFBHwsBpkHZgMjaMmHQ",
-   "date": "2026-12-05T21:55:33.496Z",
-   "source": "Formula1.com",
-   "sourceId": "f1com",
-   "lang": "en",
-   "drivers": [],
-   "teams": [],
-   "team": null,
-   "category": "Rennen",
-   "firstSeen": "2026-12-05T21:55:33.496Z"
-  },
-  {
-   "title": "Our Abu Dhabi GP Bet Builder after Hadjar takes pole",
-   "summary": "We have picked a four-leg Bet Builder for Sunday's race at the Yas Marina Circuit, including podium and points-finish selections.",
-   "url": "https://www.formula1.com/en/latest/article/our-abu-dhabi-grand-prix-bet-builder-selections-after-isack-hadjar-secures-his-first-ever-f1-pole.4CIne9lM4RDIwjfoz8AzSV",
-   "date": "2026-12-05T21:54:33.496Z",
-   "source": "Formula1.com",
-   "sourceId": "f1com",
-   "lang": "en",
-   "drivers": [
-    "hadjar"
-   ],
-   "teams": [],
-   "team": "red_bull",
-   "category": "Rennen",
-   "firstSeen": "2026-12-05T21:55:33.496Z"
-  },
-  {
-   "title": "What are the tyre strategy options for the Abu Dhabi Grand Prix?",
-   "summary": "Matt Youson takes a look at the different pit stop and tyre options that are available to the teams on race day at the Yas Marina Circuit.",
-   "url": "https://www.formula1.com/en/latest/article/strategy-guide-what-are-the-tactical-options-for-the-abu-dhabi-gp.2zBOXUfMHyjCX9UQi4APg6",
-   "date": "2026-12-05T21:53:33.496Z",
-   "source": "Formula1.com",
-   "sourceId": "f1com",
-   "lang": "en",
-   "drivers": [],
-   "teams": [],
-   "team": null,
-   "category": "Rennen",
-   "firstSeen": "2026-12-05T21:55:33.496Z"
-  },
-  {
-   "title": "What the teams said – Qualifying in Abu Dhabi",
-   "summary": "The drivers and teams report back on all the action from the final practice session and last Qualifying of the season at the Yas Marina Circuit, ahead of the Abu Dhabi Grand Prix.",
-   "url": "https://www.formula1.com/en/latest/article/what-the-teams-said-qualifying-in-abu-dhabi-2026.4FeP73yCK59mVyOBrsGLmX",
-   "date": "2026-12-05T21:52:33.496Z",
-   "source": "Formula1.com",
-   "sourceId": "f1com",
-   "lang": "en",
-   "drivers": [],
-   "teams": [],
-   "team": null,
-   "category": "Rennen",
-   "firstSeen": "2026-12-05T21:55:33.496Z"
-  },
-  {
-   "title": "F1 rivals applaud Hadjar’s maiden pole position in Abu Dhabi",
-   "summary": "Isack Hadjar’s charge to his maiden pole position ahead of the Abu Dhabi Grand Prix was received with enthusiasm across the Formula 1 paddock, not least by his fellow drivers.",
-   "url": "https://www.formula1.com/en/latest/article/a-great-reward-for-him-f1-rivals-applaud-hadjars-maiden-pole-position-in-abu-dhabi.ccK1Wciu5vL49ySMmoZu0",
-   "date": "2026-12-05T21:51:33.496Z",
-   "source": "Formula1.com",
-   "sourceId": "f1com",
-   "lang": "en",
-   "drivers": [
-    "hadjar"
-   ],
-   "teams": [],
-   "team": "red_bull",
-   "category": "Rennen",
-   "firstSeen": "2026-12-05T21:55:33.496Z"
-  },
-  {
-   "title": "Bortoleto reacts to ‘frustrating’ Abu Dhabi Qualifying issue",
-   "summary": "There was disappointment for Gabriel Bortoleto during Qualifying at the Abu Dhabi Grand Prix, with the Audi driver experiencing an issue on his car in Q2.",
-   "url": "https://www.formula1.com/en/latest/article/its-very-frustrating-bortoleto-reacts-to-qualifying-issue-amid-audis-battle-with-haas-in-abu-dhabi.2LmPjIsk3kWuWYEd4x3IjN",
-   "date": "2026-12-05T21:50:33.496Z",
-   "source": "Formula1.com",
-   "sourceId": "f1com",
-   "lang": "en",
-   "drivers": [
-    "bortoleto"
-   ],
-   "teams": [
-    "audi"
-   ],
-   "team": "audi",
-   "category": "Rennen",
-   "firstSeen": "2026-12-05T21:55:33.496Z"
-  },
-  {
-   "title": "What To Watch For in the Abu Dhabi Grand Prix",
-   "summary": "Chris Medland picks out five key things to keep an eye on when the lights go out on race day at the Yas Marina Circuit.",
-   "url": "https://www.formula1.com/en/latest/article/what-to-watch-for-in-the-abu-dhabi-grand-prix.2vxmhQHVPoK8Y86OCqux4D",
-   "date": "2026-12-05T21:49:33.496Z",
-   "source": "Formula1.com",
-   "sourceId": "f1com",
-   "lang": "en",
-   "drivers": [],
-   "teams": [],
-   "team": null,
-   "category": "Rennen",
-   "firstSeen": "2026-12-05T21:55:33.496Z"
-  },
-  {
-   "title": "Ferrari drivers offer contrasting Abu Dhabi Qualifying views",
-   "summary": "Lewis Hamilton and Charles Leclerc had vastly different experiences of Qualifying in Abu Dhabi as they took P6 and P8 respectively.",
-   "url": "https://www.formula1.com/en/latest/article/it-just-couldnt-go-any-quicker-ferrari-drivers-offer-contrasting-abu-dhabi-qualifying-views.27s1fECsk0lRhScMDrp1Zj",
-   "date": "2026-12-05T21:48:33.496Z",
-   "source": "Formula1.com",
-   "sourceId": "f1com",
-   "lang": "en",
-   "drivers": [
-    "hamilton",
-    "leclerc"
-   ],
-   "teams": [
-    "ferrari"
-   ],
-   "team": "ferrari",
-   "category": "Rennen",
-   "firstSeen": "2026-12-05T21:55:33.496Z"
-  },
-  {
-   "title": "McLaren 'just not quick enough' in Abu Dhabi – Norris",
-   "summary": "Lando Norris believes that McLaren were \"just not quick enough\" in Qualifying ahead of the Abu Dhabi Grand Prix, as he and team mate Oscar Piastri are set to start from outside the front two rows.",
-   "url": "https://www.formula1.com/en/latest/article/just-not-quick-enough-norris-and-piastri-rue-mclarens-qualifying-performance-in-abu-dhabi.EPR3O1Qiv8gD9bXBmcjeU",
-   "date": "2026-12-05T21:47:33.496Z",
-   "source": "Formula1.com",
-   "sourceId": "f1com",
-   "lang": "en",
-   "drivers": [
-    "norris",
-    "piastri"
-   ],
-   "teams": [
-    "mclaren"
-   ],
-   "team": "mclaren",
-   "category": "Rennen",
-   "firstSeen": "2026-12-05T21:55:33.496Z"
-  },
-  {
-   "title": "Hadjar 'was on fire' to grab pole in Abu Dhabi – Verstappen",
-   "summary": "Max Verstappen admits that Red Bull team mate Isack Hadjar \"was on fire in Qualifying\", as the Frenchman claimed his maiden pole position ahead of the Abu Dhabi Grand Prix.",
-   "url": "https://www.formula1.com/en/latest/article/he-was-on-fire-verstappen-praises-hadjar-after-maiden-pole-position-ahead-of-abu-dhabi-grand-prix.2f9uYYg4ZtvvrFJuRzo7hu",
-   "date": "2026-12-05T21:46:33.496Z",
-   "source": "Formula1.com",
-   "sourceId": "f1com",
-   "lang": "en",
-   "drivers": [
-    "hadjar",
-    "max_verstappen"
-   ],
-   "teams": [
-    "red_bull"
-   ],
-   "team": "red_bull",
-   "category": "Rennen",
-   "firstSeen": "2026-12-05T21:55:33.496Z"
-  },
-  {
-   "title": "Analyse: So hat Isack Hadjar die Poleposition gegen Antonelli geholt",
-   "summary": "Isack Hadjar erklärt seine erste Formel-1-Poleposition in Abu Dhabi, während die Telemetriedaten zeigen, wo Kimi Antonelli seinen entscheidenden Vorsprung verlor",
-   "url": "https://www.formel1.de/nc/150229",
-   "date": "2026-12-05T20:43:40.000Z",
-   "source": "Formel1.de",
-   "sourceId": "formel1de",
-   "lang": "de",
-   "drivers": [
-    "hadjar",
-    "antonelli"
-   ],
-   "teams": [],
-   "team": "red_bull",
-   "category": "News",
-   "firstSeen": "2026-12-05T21:55:33.496Z"
-  },
-  {
-   "title": "Norris nach Qualifying-Enttäuschung: \"Sind dort, wo wir hingehören\"",
-   "summary": "McLaren erklärt die enttäuschende Qualifying-Performance in Abu Dhabi mit grösseren Steigerungen der Konkurrenz und verrät, was die GPS-Daten andeuteten",
-   "url": "https://www.formel1.de/nc/150228",
-   "date": "2026-12-05T19:05:25.000Z",
-   "source": "Formel1.de",
-   "sourceId": "formel1de",
-   "lang": "de",
-   "drivers": [
-    "norris"
-   ],
-   "teams": [
-    "mclaren"
-   ],
-   "team": "mclaren",
-   "category": "Rennen",
-   "firstSeen": "2026-12-05T21:55:33.496Z"
-  },
-  {
-   "title": "\"Das beschreibt meine Saison\": Gabriel Bortoleto schimpft über Qualifying-Aus",
-   "summary": "Gabriel Bortoleto ärgert sich über den technischen Defekt an seinem Audi, der ihm den Q3-Einzug ruinierte: Was das Problem war und warum der Druck jetzt hoch ist",
-   "url": "https://www.formel1.de/nc/150227",
-   "date": "2026-12-05T18:10:45.000Z",
-   "source": "Formel1.de",
-   "sourceId": "formel1de",
-   "lang": "de",
-   "drivers": [
-    "bortoleto"
-   ],
-   "teams": [
-    "audi"
-   ],
-   "team": "audi",
-   "category": "Rennen",
-   "firstSeen": "2026-12-05T21:55:33.496Z"
-  },
-  {
-   "title": "Verstappen rätselt über Balanceprobleme: \"Wieder hat es bei mir nicht funktioniert\"",
-   "summary": "Während Isack Hadjar in Abu Dhabi seine erste Formel-1-Poleposition feiert, kämpft Max Verstappen erneut mit hartnäckigen Balanceproblemen an seinem Red Bull",
-   "url": "https://www.formel1.de/nc/150226",
-   "date": "2026-12-05T18:02:33.000Z",
-   "source": "Formel1.de",
-   "sourceId": "formel1de",
-   "lang": "de",
-   "drivers": [
-    "max_verstappen",
-    "hadjar"
-   ],
-   "teams": [
-    "red_bull"
-   ],
-   "team": "red_bull",
-   "category": "News",
-   "firstSeen": "2026-12-05T21:55:33.496Z"
-  },
-  {
-   "title": "Hamilton stichelt gegen Helmut Marko: \"... seit sie den alten Mann los sind\"",
-   "summary": "Lewis Hamilton stichelt nach der Hadjar-Pole gegen Ex-Red-Bull-Berater Helmut Marko: Es habe \"positive Veränderungen gegeben, seit sie den alten Mann los sind\"",
-   "url": "https://www.formel1.de/nc/150225",
-   "date": "2026-12-05T17:28:40.000Z",
-   "source": "Formel1.de",
-   "sourceId": "formel1de",
-   "lang": "de",
-   "drivers": [
-    "hamilton",
-    "hadjar"
-   ],
-   "teams": [
-    "red_bull"
-   ],
-   "team": "ferrari",
-   "category": "Rennen",
-   "firstSeen": "2026-12-05T21:55:33.496Z"
-  },
-  {
-   "title": "Mercedes auf P2 und P3: Was hinter den unterschiedlichen Autos steckt",
-   "summary": "Mercedes setzt beim Saisonfinale in Abu Dhabi auf unterschiedliche Konfigurationen bei Andrea Kimi Antonelli und George Russell: Das Fazit nach dem Qualifying",
-   "url": "https://www.formel1.de/nc/150224",
-   "date": "2026-12-05T17:04:00.000Z",
-   "source": "Formel1.de",
-   "sourceId": "formel1de",
-   "lang": "de",
-   "drivers": [
-    "antonelli",
-    "russell"
-   ],
-   "teams": [
-    "mercedes"
-   ],
-   "team": "mercedes",
-   "category": "Rennen",
-   "firstSeen": "2026-12-05T21:55:33.496Z"
-  },
-  {
-   "title": "\"Selbst überrascht\": Isack Hadjar jubelt über seine Debütpole in der Formel 1",
-   "summary": "Isack Hadjar holt in Abu Dhabi seine erste Poleposition in der Formel 1: Warum der Red-Bull-Pilot davon \"selbst überrascht\" ist und wie seine Erklärung dafür aussieht",
-   "url": "https://www.formel1.de/nc/150223",
-   "date": "2026-12-05T16:46:12.000Z",
-   "source": "Formel1.de",
-   "sourceId": "formel1de",
-   "lang": "de",
-   "drivers": [
-    "hadjar"
-   ],
-   "teams": [
-    "red_bull"
-   ],
-   "team": "red_bull",
-   "category": "News",
-   "firstSeen": "2026-12-05T21:55:33.496Z"
-  },
-  {
-   "title": "Qualifying Abu Dhabi: Hadjar schlägt Mercedes, holt erste Karriere-Pole!",
-   "summary": "Isack Hadjar schlägt beim letzten Qualifying des Jahres die versammelte Formel-1-Elite - und das, obwohl er mit einer Entscheidung seines Teams nicht glücklich war",
-   "url": "https://www.formel1.de/nc/150222",
-   "date": "2026-12-05T16:13:45.000Z",
-   "source": "Formel1.de",
-   "sourceId": "formel1de",
-   "lang": "de",
-   "drivers": [
-    "hadjar"
-   ],
-   "teams": [
-    "mercedes"
-   ],
-   "team": "mercedes",
-   "category": "Rennen",
-   "firstSeen": "2026-12-05T21:55:33.496Z"
-  },
-  {
-   "title": "Norris beats Russell and Piastri in Abu Dhabi FP3",
-   "summary": "Lando Norris finished fastest in Free Practice 3 ahead of the Abu Dhabi Grand Prix, the McLaren driver beating George Russell and team mate Oscar Piastri.",
-   "url": "https://www.formula1.com/en/latest/article/fp3-norris-beats-russell-and-piastri-in-final-practice-session-of-2026-in-abu-dhabi.110C4RNqACNPpZEesXaNPc",
-   "date": "2026-12-05T13:26:16.764Z",
-   "source": "Formula1.com",
-   "sourceId": "f1com",
-   "lang": "en",
-   "drivers": [
-    "norris",
-    "russell",
-    "piastri"
-   ],
-   "teams": [
-    "mclaren"
-   ],
-   "team": "mclaren",
-   "category": "Rennen",
-   "firstSeen": "2026-12-05T13:26:16.764Z"
-  },
-  {
-   "title": "AS IT HAPPENED: Final practice for the Abu Dhabi Grand Prix",
-   "summary": "Live coverage of Saturday's third practice session for the 2026 Abu Dhabi Grand Prix.",
-   "url": "https://www.formula1.com/en/latest/article/live-coverage-third-practice-in-abu-dhabi-2026.1wT9Co4SID1mimcUqSS662",
-   "date": "2026-12-05T13:25:16.764Z",
-   "source": "Formula1.com",
-   "sourceId": "f1com",
-   "lang": "en",
-   "drivers": [],
-   "teams": [],
-   "team": null,
-   "category": "Rennen",
-   "firstSeen": "2026-12-05T13:26:16.764Z"
   }
  ]
 }
