@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-07T15:32:32.838Z",
+ "updatedAt": "2026-12-08T05:06:10.312Z",
  "feeds": {
   "formel1de": {
    "ok": true
@@ -9,6 +9,118 @@
   }
  },
  "items": [
+  {
+   "title": "Gasly keen to make ‘big jump forward’ with Alpine",
+   "summary": "Pierre Gasly finished 2026 how he started, by coming home in the points for Alpine. The Frenchman was celebrating his 200th Grand Prix start in Abu Dhabi and marked what he called a “special” weekend with a P9 finish.",
+   "url": "https://www.formula1.com/en/latest/article/gasly-keen-to-make-big-jump-forward-with-alpine-after-special-200th-race.1k10Sp5EeGSwXmxTW4D4Fy",
+   "date": "2026-12-08T05:06:10.184Z",
+   "source": "Formula1.com",
+   "sourceId": "f1com",
+   "lang": "en",
+   "drivers": [
+    "gasly"
+   ],
+   "teams": [
+    "alpine"
+   ],
+   "team": "alpine",
+   "category": "Rennen",
+   "firstSeen": "2026-12-08T05:06:10.184Z"
+  },
+  {
+   "title": "4 Winners and 5 Losers from Abu Dhabi",
+   "summary": "Mike Seymour selects his winners and losers from the final race of the season, the Abu Dhabi Grand Prix at the Yas Marina Circuit.",
+   "url": "https://www.formula1.com/en/latest/article/4-winners-and-5-losers-from-abu-dhabi-2026.3hgjJ5oyrTmvvMz4qJqZRK",
+   "date": "2026-12-08T05:05:10.184Z",
+   "source": "Formula1.com",
+   "sourceId": "f1com",
+   "lang": "en",
+   "drivers": [],
+   "teams": [],
+   "team": null,
+   "category": "Rennen",
+   "firstSeen": "2026-12-08T05:06:10.184Z"
+  },
+  {
+   "title": "'Too many issues at the end' – Audi drivers review season",
+   "summary": "Gabriel Bortoleto believes that there were \"too many issues at the end\" of Audi's first season in Formula 1, as the German manufacturer missed out on P7 in the Constructors' Championship.",
+   "url": "https://www.formula1.com/en/latest/article/too-many-issues-at-the-end-bortoleto-and-hulkenberg-review-first-season-with-audi.2tlgWuse3iiBxNGM0y2gw8",
+   "date": "2026-12-08T05:04:10.184Z",
+   "source": "Formula1.com",
+   "sourceId": "f1com",
+   "lang": "en",
+   "drivers": [
+    "bortoleto"
+   ],
+   "teams": [
+    "audi"
+   ],
+   "team": "audi",
+   "category": "News",
+   "firstSeen": "2026-12-08T05:06:10.184Z"
+  },
+  {
+   "title": "Kommentar: Yas Marina abreissen? Wie das Abu-Dhabi-Dilemma zu lösen wäre",
+   "summary": "Die Welt braucht keine weitere Dekade mit diesem sündhaft teuren Mittelmass von einer Rennstrecke in Abu Dhabi, findet Redakteur Stuart Codling",
+   "url": "https://www.formel1.de/nc/150267",
+   "date": "2026-12-07T17:21:04.000Z",
+   "source": "Formel1.de",
+   "sourceId": "formel1de",
+   "lang": "de",
+   "drivers": [],
+   "teams": [],
+   "team": null,
+   "category": "News",
+   "firstSeen": "2026-12-08T05:06:10.184Z"
+  },
+  {
+   "title": "Kim Kardashian im Ferrari: Was vor dem Formel-1-Finale passierte",
+   "summary": "Kim Kardashian sorgte beim Saisonfinale in Abu Dhabi für Aufsehen - Seit der Trennung von Nicole Scherzinger hat sich Lewis Hamilton nicht mehr so gezeigt",
+   "url": "https://www.formel1.de/nc/150266",
+   "date": "2026-12-07T16:46:51.000Z",
+   "source": "Formel1.de",
+   "sourceId": "formel1de",
+   "lang": "de",
+   "drivers": [
+    "hamilton"
+   ],
+   "teams": [
+    "ferrari"
+   ],
+   "team": "ferrari",
+   "category": "News",
+   "firstSeen": "2026-12-08T05:06:10.184Z"
+  },
+  {
+   "title": "Lambiase-Wechsel zu McLaren: Warum es schneller gehen könnte als gedacht",
+   "summary": "Der Wechsel von Gianpiero Lambiase zu McLaren könnte früher erfolgen als zunächst erwartet: Zak Brown bestätigt, dass beide Teams bereits einen Plan vereinbart haben",
+   "url": "https://www.formel1.de/nc/150265",
+   "date": "2026-12-07T16:17:04.000Z",
+   "source": "Formel1.de",
+   "sourceId": "formel1de",
+   "lang": "de",
+   "drivers": [],
+   "teams": [
+    "mclaren"
+   ],
+   "team": "mclaren",
+   "category": "News",
+   "firstSeen": "2026-12-08T05:06:10.184Z"
+  },
+  {
+   "title": "Formel-1-Strafpunkte 2026: Die aktuelle Übersicht der Strafen",
+   "summary": "In unserer Übersicht der Formel-1-Strafpunkte zeigen wir dir den aktuellen Stand und wer eine Weisse Weste hat oder kurz vor einer Rennsperre steht",
+   "url": "https://www.formel1.de/nc/146577",
+   "date": "2026-12-07T16:17:00.000Z",
+   "source": "Formel1.de",
+   "sourceId": "formel1de",
+   "lang": "de",
+   "drivers": [],
+   "teams": [],
+   "team": null,
+   "category": "Regeln",
+   "firstSeen": "2026-12-08T05:06:10.184Z"
+  },
   {
    "title": "Lindblad assesses ‘sad ending’ to rookie season in Abu Dhabi",
    "summary": "Arvid Lindblad suffered his fourth retirement in five races after colliding with Alpine’s Pierre Gasly during the Abu Dhabi Grand Prix.",
@@ -147,7 +259,7 @@
    "firstSeen": "2026-12-07T15:32:32.612Z"
   },
   {
-   "title": "\"Max fackelt nicht rum\": Der mentale Vorteil, der Abu Dhabi entschieden hat",
+   "title": "Das Phänomen Max Verstappen: Warum er Dinge schafft, die andere nicht können",
    "summary": "Die Analyse eines grossen Sieges: Warum manche Gegner von Max Verstappen eine Position mental schon verloren haben, bevor er überhaupt zum Überholen ansetzt",
    "url": "https://www.formel1.de/nc/150264",
    "date": "2026-12-07T14:45:17.000Z",
@@ -177,7 +289,7 @@
    "firstSeen": "2026-12-07T15:32:32.612Z"
   },
   {
-   "title": "Fahrernoten Abu Dhabi: Sechster Titel in Folge für Max Verstappen!",
+   "title": "Fahrernoten Abu Dhabi: Sechster Titel in Folge für Max Verstappen",
    "summary": "Red-Bull-Fahrer Max Verstappen krönt sich mit seinem Erfolg beim Formel-1-Finale 2026 in Abu Dhabi erneut zum Gesamtsieger der Leserwertung",
    "url": "https://www.formel1.de/nc/150263",
    "date": "2026-12-07T13:47:47.000Z",
@@ -903,127 +1015,6 @@
    ],
    "team": "cadillac",
    "category": "News",
-   "firstSeen": "2026-12-06T13:36:19.360Z"
-  },
-  {
-   "title": "Italien statt Abu Dhabi: So winterlich wäre das Saisonfinale in Imola geworden",
-   "summary": "Das Saisonfinale 2026 hätte beinahe in Italien stattgefunden: So wäre das Wetter gewesen, wenn die Formel 1 heute nicht in Abu Dhabi sondern Imola gefahren wäre",
-   "url": "https://www.formel1.de/nc/150241",
-   "date": "2026-12-06T11:18:04.000Z",
-   "source": "Formel1.de",
-   "sourceId": "formel1de",
-   "lang": "de",
-   "drivers": [],
-   "teams": [],
-   "team": null,
-   "category": "News",
-   "firstSeen": "2026-12-06T13:36:19.360Z"
-  },
-  {
-   "title": "Hadjar erklärt seinen Durchbruch: Was sich auf der Couch verändert hat",
-   "summary": "Isack Hadjar hat sich bei Red Bull im Laufe der Saison deutlich gesteigert - Welche zwei Schlüsselmomente ihm dabei geholfen haben und welche Rolle seine Emotionen spielen",
-   "url": "https://www.formel1.de/nc/150240",
-   "date": "2026-12-06T11:04:50.000Z",
-   "source": "Formel1.de",
-   "sourceId": "formel1de",
-   "lang": "de",
-   "drivers": [
-    "hadjar"
-   ],
-   "teams": [
-    "red_bull"
-   ],
-   "team": "red_bull",
-   "category": "News",
-   "firstSeen": "2026-12-06T13:36:19.360Z"
-  },
-  {
-   "title": "McLaren-Teamchef glaubt nicht an taktische Spielchen von Max Verstappen",
-   "summary": "Red Bull und McLaren kämpfen in Abu Dhabi um Platz 3 in der Konstrukteurs-WM - Warum Andrea Stella trotzdem keine taktischen Spielchen von Verstappen erwartet",
-   "url": "https://www.formel1.de/nc/150239",
-   "date": "2026-12-06T10:57:42.000Z",
-   "source": "Formel1.de",
-   "sourceId": "formel1de",
-   "lang": "de",
-   "drivers": [
-    "max_verstappen"
-   ],
-   "teams": [
-    "red_bull",
-    "mclaren"
-   ],
-   "team": "mclaren",
-   "category": "News",
-   "firstSeen": "2026-12-06T13:36:19.360Z"
-  },
-  {
-   "title": "Verstappen als Edelhelfer? Was Red Bull beim Saisonfinale wirklich wichtig ist!",
-   "summary": "Isack Hadjar steht in Abu Dhabi vor der Chance auf seinen ersten Formel-1-Sieg, doch die Longrun-Daten sprechen für Verstappen, der eine klare Priorität hat",
-   "url": "https://www.formel1.de/nc/150238",
-   "date": "2026-12-06T10:50:36.000Z",
-   "source": "Formel1.de",
-   "sourceId": "formel1de",
-   "lang": "de",
-   "drivers": [
-    "max_verstappen",
-    "hadjar"
-   ],
-   "teams": [
-    "red_bull"
-   ],
-   "team": "red_bull",
-   "category": "Rennen",
-   "firstSeen": "2026-12-06T13:36:19.360Z"
-  },
-  {
-   "title": "Formel 1 verlängert Vertrag: Abu Dhabi bleibt mindestens bis 2040 im Kalender",
-   "summary": "Der Grosse Preis von Abu Dhabi auf dem Yas Marina Circuit bleibt langfristig im Rennkalender der Formel 1: Der Vertrag wurde bis einschliesslich 2040 verlängert",
-   "url": "https://www.formel1.de/nc/150237",
-   "date": "2026-12-06T10:35:05.000Z",
-   "source": "Formel1.de",
-   "sourceId": "formel1de",
-   "lang": "de",
-   "drivers": [],
-   "teams": [],
-   "team": null,
-   "category": "Transfer",
-   "firstSeen": "2026-12-06T13:36:19.360Z"
-  },
-  {
-   "title": "Geldstrafe für Haas: Bearman ärgert sich über Zwischenfall mit Max Verstappen",
-   "summary": "Oliver Bearman kommt nach einem Zwischenfall mit Max Verstappen glimpflich davon: Sein Haas-Team muss 5.000 Euro zahlen und der Brite findet deutliche Worte",
-   "url": "https://www.formel1.de/nc/150235",
-   "date": "2026-12-06T09:23:05.000Z",
-   "source": "Formel1.de",
-   "sourceId": "formel1de",
-   "lang": "de",
-   "drivers": [
-    "bearman",
-    "max_verstappen"
-   ],
-   "teams": [
-    "haas"
-   ],
-   "team": "haas",
-   "category": "News",
-   "firstSeen": "2026-12-06T13:36:19.360Z"
-  },
-  {
-   "title": "Abschied von Pink: Warum Pierre Gasly das Alpine-Design vermissen wird",
-   "summary": "Pierre Gasly verabschiedet sich in Abu Dhabi von Alpines rosaroter Lackierung und würdigt bei seinem 200. Grand Prix Alain Prost",
-   "url": "https://www.formel1.de/nc/150234",
-   "date": "2026-12-06T08:08:04.000Z",
-   "source": "Formel1.de",
-   "sourceId": "formel1de",
-   "lang": "de",
-   "drivers": [
-    "gasly"
-   ],
-   "teams": [
-    "alpine"
-   ],
-   "team": "alpine",
-   "category": "Rennen",
    "firstSeen": "2026-12-06T13:36:19.360Z"
   }
  ]
