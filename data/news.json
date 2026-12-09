@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-09T04:49:57.128Z",
+ "updatedAt": "2026-12-09T21:12:59.599Z",
  "feeds": {
   "formel1de": {
    "ok": true
@@ -9,6 +9,208 @@
   }
  },
  "items": [
+  {
+   "title": "The 5 drivers who could win the 2027 F1 title",
+   "summary": "We take a look at the Red Bull, Mercedes, McLaren and Ferrari stars who are most likely to take home the 2027 World Championship title.",
+   "url": "https://www.formula1.com/en/latest/article/the-5-drivers-who-are-most-likely-to-win-the-2027-drivers-championship-title.BBvUisfb8HFKFWhVIDk20",
+   "date": "2026-12-09T21:12:59.588Z",
+   "source": "Formula1.com",
+   "sourceId": "f1com",
+   "lang": "en",
+   "drivers": [],
+   "teams": [
+    "mercedes",
+    "red_bull",
+    "ferrari",
+    "mclaren"
+   ],
+   "team": "mercedes",
+   "category": "Rennen",
+   "firstSeen": "2026-12-09T21:12:59.588Z"
+  },
+  {
+   "title": "Lawson ‘didn’t like’ that contract delay was ‘dragged out’",
+   "summary": "In the latest episode of F1's Beyond The Grid podcast, Liam Lawson has reflected on the delay in his future being confirmed at Racing Bulls for 2027 and why he experienced such a strong 2026 season.",
+   "url": "https://www.formula1.com/en/latest/article/i-didnt-like-that-it-was-dragged-out-lawson-questioned-whether-they-were-waiting-for-me-to-fail-amid-contract-delay.T6MsllHnxPkWRFAVlxQjL",
+   "date": "2026-12-09T21:11:59.588Z",
+   "source": "Formula1.com",
+   "sourceId": "f1com",
+   "lang": "en",
+   "drivers": [
+    "lawson"
+   ],
+   "teams": [
+    "rb"
+   ],
+   "team": "rb",
+   "category": "Transfer",
+   "firstSeen": "2026-12-09T21:12:59.588Z"
+  },
+  {
+   "title": "Official race start times for 2027 F1 season confirmed",
+   "summary": "Formula 1 has announced its race start times for the 2027 season.",
+   "url": "https://www.formula1.com/en/latest/article/official-grand-prix-start-times-for-2027-f1-season-confirmed.1rQfmyNMmlfKoSXqRXuP6G",
+   "date": "2026-12-09T21:10:59.588Z",
+   "source": "Formula1.com",
+   "sourceId": "f1com",
+   "lang": "en",
+   "drivers": [],
+   "teams": [],
+   "team": null,
+   "category": "Rennen",
+   "firstSeen": "2026-12-09T21:12:59.588Z"
+  },
+  {
+   "title": "Perez and Bottas reflect on Cadillac ‘journey’ in first year",
+   "summary": "At the end of Cadillac's maiden season in Formula 1, Sergio Perez and Valtteri Bottas have given their take on how the campaign unfolded.",
+   "url": "https://www.formula1.com/en/latest/article/its-been-a-journey-perez-and-bottas-reflect-on-first-season-for-cadillac-and-the-big-step-expected-in-2027.5WTJlgIWNkzg2h5kNFzMqf",
+   "date": "2026-12-09T21:09:59.588Z",
+   "source": "Formula1.com",
+   "sourceId": "f1com",
+   "lang": "en",
+   "drivers": [
+    "perez",
+    "bottas"
+   ],
+   "teams": [
+    "cadillac"
+   ],
+   "team": "cadillac",
+   "category": "News",
+   "firstSeen": "2026-12-09T21:12:59.588Z"
+  },
+  {
+   "title": "Antonelli gegen Verstappen: Wer würde das direkte Duell gewinnen?",
+   "summary": "Jolyon Palmer und Helmut Marko sind sich einig, dass Max Verstappen in einem Duell um den WM-Titel mit Kimi Antonelli im kommenden Jahr der Favorit wäre",
+   "url": "https://www.formel1.de/nc/150287",
+   "date": "2026-12-09T18:03:04.000Z",
+   "source": "Formel1.de",
+   "sourceId": "formel1de",
+   "lang": "de",
+   "drivers": [
+    "antonelli",
+    "max_verstappen"
+   ],
+   "teams": [],
+   "team": "mercedes",
+   "category": "News",
+   "firstSeen": "2026-12-09T21:12:59.588Z"
+  },
+  {
+   "title": "McLaren-Boss sicher: In Zukunft können mehr als vier F1-Teams gewinnen",
+   "summary": "Zak Brown glaubt, dass in Zukunft deutlich mehr Teams in der Formel 1 siegfähig sein werden - Daher sei es unnötig, über ein drittes Auto für die Topteams nachzudenken",
+   "url": "https://www.formel1.de/nc/150286",
+   "date": "2026-12-09T16:21:04.000Z",
+   "source": "Formel1.de",
+   "sourceId": "formel1de",
+   "lang": "de",
+   "drivers": [],
+   "teams": [
+    "mclaren"
+   ],
+   "team": "mclaren",
+   "category": "News",
+   "firstSeen": "2026-12-09T21:12:59.588Z"
+  },
+  {
+   "title": "George Russell \"zufriedener\": Bin jetzt viel näher an Kimi Antonelli dran",
+   "summary": "George Russell erkennt Ende der Saison 2026 einen positiven Trend und erklärt, warum er nach den letzten Rennen etwas \"zufriedener\" in die Winterpause geht",
+   "url": "https://www.formel1.de/nc/150285",
+   "date": "2026-12-09T14:56:04.000Z",
+   "source": "Formel1.de",
+   "sourceId": "formel1de",
+   "lang": "de",
+   "drivers": [
+    "russell",
+    "antonelli"
+   ],
+   "teams": [],
+   "team": "mercedes",
+   "category": "Rennen",
+   "firstSeen": "2026-12-09T21:12:59.588Z"
+  },
+  {
+   "title": "Red Bull: Isack Hadjar hat die Erwartungen \"bei weitem übertroffen\"",
+   "summary": "Isack Hadjar war in der Weltmeisterschaft zwar chancenlos gegen Max Verstappen, bei Red Bull ist man mit der ersten Saison des Franzosen aber trotzdem zufrieden",
+   "url": "https://www.formel1.de/nc/150284",
+   "date": "2026-12-09T13:09:04.000Z",
+   "source": "Formel1.de",
+   "sourceId": "formel1de",
+   "lang": "de",
+   "drivers": [
+    "hadjar",
+    "max_verstappen"
+   ],
+   "teams": [
+    "red_bull"
+   ],
+   "team": "red_bull",
+   "category": "News",
+   "firstSeen": "2026-12-09T21:12:59.588Z"
+  },
+  {
+   "title": "Neue Startzeiten in der Formel 1: Das ändert sich 2027",
+   "summary": "Die FIA hat die offiziellen Startzeiten für die Formel-1-Saison 2027 veröffentlicht: Welche Änderungen sich bei den Grands Prix und den Sprintrennen ergeben",
+   "url": "https://www.formel1.de/nc/150283",
+   "date": "2026-12-09T11:36:22.000Z",
+   "source": "Formel1.de",
+   "sourceId": "formel1de",
+   "lang": "de",
+   "drivers": [],
+   "teams": [],
+   "team": null,
+   "category": "Regeln",
+   "firstSeen": "2026-12-09T21:12:59.588Z"
+  },
+  {
+   "title": "So begründet Audi, dass Red Bull einen besseren Motor gebaut hat",
+   "summary": "Audi-Teamchef Mattia Binotto vergleicht die Formel-1-Motorenprojekte von Audi und Red Bull und erklärt, warum der eigene Ansatz \"nachhaltiger\" sein soll",
+   "url": "https://www.formel1.de/nc/150282",
+   "date": "2026-12-09T10:22:04.000Z",
+   "source": "Formel1.de",
+   "sourceId": "formel1de",
+   "lang": "de",
+   "drivers": [],
+   "teams": [
+    "red_bull",
+    "audi"
+   ],
+   "team": "red_bull",
+   "category": "News",
+   "firstSeen": "2026-12-09T21:12:59.588Z"
+  },
+  {
+   "title": "Experte rechnet mit Lance Stroll ab: \"Der hat gar keine Lust mehr\"",
+   "summary": "Ralf Schumacher rechnet mit Aston Martin ab - Warum Lawrence Stroll die Führung abgeben und Sohn Lance in Zukunft am besten ganz zu Hause bleiben sollte",
+   "url": "https://www.formel1.de/nc/150281",
+   "date": "2026-12-09T08:39:37.000Z",
+   "source": "Formel1.de",
+   "sourceId": "formel1de",
+   "lang": "de",
+   "drivers": [
+    "stroll"
+   ],
+   "teams": [
+    "aston_martin"
+   ],
+   "team": "aston_martin",
+   "category": "News",
+   "firstSeen": "2026-12-09T21:12:59.588Z"
+  },
+  {
+   "title": "Formel 1 in Miami: Dieser Grand Prix soll wie der Super Bowl werden",
+   "summary": "Der Grand Prix von Miami soll weit über das eigentliche Rennen hinauswachsen: Für 2027 wird unter anderem der Beach Club um 55 Prozent vergrössert",
+   "url": "https://www.formel1.de/nc/150280",
+   "date": "2026-12-09T06:03:04.000Z",
+   "source": "Formel1.de",
+   "sourceId": "formel1de",
+   "lang": "de",
+   "drivers": [],
+   "teams": [],
+   "team": null,
+   "category": "Rennen",
+   "firstSeen": "2026-12-09T21:12:59.588Z"
+  },
   {
    "title": "McLaren lodge petition against Norris’ Abu Dhabi penalty",
    "summary": "",
@@ -184,8 +386,8 @@
    "firstSeen": "2026-12-08T18:39:04.605Z"
   },
   {
-   "title": "Wählen Sie jetzt ihren Motorsport-Moment des Jahres 2026",
-   "summary": "Ab sofort können Sie beim Fan-Voting der Autosport Awards Ihren Sieger für den \"Moment of the Year Award\" wählen - präsentiert vom Bahrain International Circuit",
+   "title": "Wähle jetzt Deinen Motorsport-Moment des Jahres 2026",
+   "summary": "Ab sofort kannst Du beim Fan-Voting der Autosport Awards Deinen Sieger für den \"Moment of the Year Award\" wählen - präsentiert vom Bahrain International Circuit",
    "url": "https://www.formel1.de/nc/150277",
    "date": "2026-12-08T15:00:00.000Z",
    "source": "Formel1.de",
@@ -793,210 +995,6 @@
    "team": null,
    "category": "Rennen",
    "firstSeen": "2026-12-07T15:32:32.612Z"
-  },
-  {
-   "title": "Wer letzte Nacht am besten geschlafen hat: Gianpiero Lambiase",
-   "summary": "Legendäre Funksprüche, hitzige Wortwechsel und aussergewöhnliche Erfolge: Was Max Verstappen und Gianpiero Lambiase zu einem nahezu idealen Duo machte",
-   "url": "https://www.formel1.de/nc/150253",
-   "date": "2026-12-07T05:31:30.000Z",
-   "source": "Formel1.de",
-   "sourceId": "formel1de",
-   "lang": "de",
-   "drivers": [
-    "max_verstappen"
-   ],
-   "teams": [],
-   "team": "red_bull",
-   "category": "News",
-   "firstSeen": "2026-12-07T15:32:32.612Z"
-  },
-  {
-   "title": "Wer letzte Nacht am schlechtesten geschlafen hat: Lawrence Stroll",
-   "summary": "Geld kann die besten Köpfe und modernste Infrastruktur kaufen, aber keinen Erfolg: Christian Nimmervoll über Lawrence Strolls kriselndes Aston-Martin-Imperium",
-   "url": "https://www.formel1.de/nc/150252",
-   "date": "2026-12-07T04:02:04.000Z",
-   "source": "Formel1.de",
-   "sourceId": "formel1de",
-   "lang": "de",
-   "drivers": [
-    "stroll"
-   ],
-   "teams": [
-    "aston_martin"
-   ],
-   "team": "aston_martin",
-   "category": "News",
-   "firstSeen": "2026-12-07T15:32:32.612Z"
-  },
-  {
-   "title": "Mekies evaluates Abu Dhabi win as Red Bull seize teams’ P3",
-   "summary": "Laurent Mekies reacts after Max Verstappen's brilliant win in Abu Dhabi, which – combined with Isack Hadjar's P8 – was enough to secure Red Bull P3 in the Teams' Championship.",
-   "url": "https://www.formula1.com/en/latest/article/a-win-is-a-win-mekies-evaluates-verstappens-abu-dhabi-triumph-as-red-bull-seize-p3-in-teams-standings.5U2Y6EEm5xP1U5PdqAVNPK",
-   "date": "2026-12-06T21:55:08.535Z",
-   "source": "Formula1.com",
-   "sourceId": "f1com",
-   "lang": "en",
-   "drivers": [
-    "max_verstappen",
-    "hadjar"
-   ],
-   "teams": [
-    "red_bull"
-   ],
-   "team": "red_bull",
-   "category": "Rennen",
-   "firstSeen": "2026-12-06T21:55:08.535Z"
-  },
-  {
-   "title": "McLaren 'disagrees with the decision' – Stella on penalty",
-   "summary": "Andrea Stella states that \"the team disagrees with the decision\" made by the stewards, after a post-race time penalty for Lando Norris in the Abu Dhabi Grand Prix cost McLaren third in the Constructors' Championship.",
-   "url": "https://www.formula1.com/en/latest/article/the-team-disagrees-with-the-decision-stella-reflects-on-mclaren-losing-p3-in-standings-after-norris-penalty.5W4cW45o9Gw652o9WYmRyE",
-   "date": "2026-12-06T21:54:08.535Z",
-   "source": "Formula1.com",
-   "sourceId": "f1com",
-   "lang": "en",
-   "drivers": [
-    "norris"
-   ],
-   "teams": [
-    "mclaren"
-   ],
-   "team": "mclaren",
-   "category": "Regeln",
-   "firstSeen": "2026-12-06T21:55:08.535Z"
-  },
-  {
-   "title": "What Abu Dhabi tells us about 2027 team odds",
-   "summary": "Now the 2026 season is finished, bettors are already asking questions about what they can expect from the team battle next season.",
-   "url": "https://www.formula1.com/en/latest/article/what-the-abu-dhabi-grand-prix-tells-us-about-the-2027-constructors-championship-odds.3AdSB2XCgHzVnTFWlhID1Z",
-   "date": "2026-12-06T21:53:08.535Z",
-   "source": "Formula1.com",
-   "sourceId": "f1com",
-   "lang": "en",
-   "drivers": [],
-   "teams": [],
-   "team": null,
-   "category": "News",
-   "firstSeen": "2026-12-06T21:55:08.535Z"
-  },
-  {
-   "title": "What the teams said – Race day in Abu Dhabi",
-   "summary": "The drivers and teams report back on all the action from the final race of the season at the Yas Marina Circuit, the Abu Dhabi Grand Prix.",
-   "url": "https://www.formula1.com/en/latest/article/what-the-teams-said-race-day-in-abu-dhabi-2026.5eoImw0Keg2swcK80RduQ8",
-   "date": "2026-12-06T21:52:08.535Z",
-   "source": "Formula1.com",
-   "sourceId": "f1com",
-   "lang": "en",
-   "drivers": [],
-   "teams": [],
-   "team": null,
-   "category": "Rennen",
-   "firstSeen": "2026-12-06T21:55:08.535Z"
-  },
-  {
-   "title": "All the key moments from the 2026 Abu Dhabi Grand Prix",
-   "summary": "The Abu Dhabi Grand Prix marked an exhilarating end to the 2026 season, as Max Verstappen secured a late win and McLaren lost P3 in the Teams’ Championship.",
-   "url": "https://www.formula1.com/en/latest/article/abu-dhabi-lowdown-all-the-key-moments-as-verstappen-seals-sublime-victory-and-mclaren-lose-teams-p3.7CvenqkACoQ1P8XXZoxWhE",
-   "date": "2026-12-06T21:51:08.535Z",
-   "source": "Formula1.com",
-   "sourceId": "f1com",
-   "lang": "en",
-   "drivers": [
-    "max_verstappen"
-   ],
-   "teams": [
-    "mclaren"
-   ],
-   "team": "red_bull",
-   "category": "Rennen",
-   "firstSeen": "2026-12-06T21:55:08.535Z"
-  },
-  {
-   "title": "5 betting lessons after Verstappen wins in Abu Dhabi",
-   "summary": "The 2026 season is over, but what can bettors learn from the season finale at the Yas Marina Circuit.",
-   "url": "https://www.formula1.com/en/latest/article/5-key-betting-lessons-after-max-verstappen-wins-the-2026-season-finale-in-abu-dhabi.6t0ZO5q3GlgtRx4cUnoy7f",
-   "date": "2026-12-06T21:50:08.535Z",
-   "source": "Formula1.com",
-   "sourceId": "f1com",
-   "lang": "en",
-   "drivers": [
-    "max_verstappen"
-   ],
-   "teams": [],
-   "team": "red_bull",
-   "category": "Rennen",
-   "firstSeen": "2026-12-06T21:55:08.535Z"
-  },
-  {
-   "title": "Norris handed post-race penalty at Abu Dhabi Grand Prix",
-   "summary": "The outcome of the Abu Dhabi Grand Prix has changed after McLaren's Lando Norris was hit with a post-race penalty.",
-   "url": "https://www.formula1.com/en/latest/article/norris-handed-post-race-penalty-at-abu-dhabi-gp-as-mclaren-lose-p3-in-constructors-championship.44zdcszmuvGWjc0At8N9SP",
-   "date": "2026-12-06T21:49:08.535Z",
-   "source": "Formula1.com",
-   "sourceId": "f1com",
-   "lang": "en",
-   "drivers": [
-    "norris"
-   ],
-   "teams": [
-    "mclaren"
-   ],
-   "team": "mclaren",
-   "category": "Regeln",
-   "firstSeen": "2026-12-06T21:55:08.535Z"
-  },
-  {
-   "title": "P7 in standings 'best possible way to sign off' – Bearman",
-   "summary": "Ollie Bearman states he is \"so proud of everybody\" at Haas, after the American team claimed P7 in the Constructors' Championship at the Abu Dhabi Grand Prix season finale.",
-   "url": "https://www.formula1.com/en/latest/article/best-possible-way-to-sign-off-bearman-proud-of-haas-after-finishing-p7-in-teams-standings.30e1iIol41luGgXZoEtmEQ",
-   "date": "2026-12-06T21:48:08.535Z",
-   "source": "Formula1.com",
-   "sourceId": "f1com",
-   "lang": "en",
-   "drivers": [
-    "bearman"
-   ],
-   "teams": [
-    "haas"
-   ],
-   "team": "haas",
-   "category": "Transfer",
-   "firstSeen": "2026-12-06T21:55:08.535Z"
-  },
-  {
-   "title": "Leclerc explains position swap with Hamilton in Abu Dhabi",
-   "summary": "Charles Leclerc has shared why he was willing to let Lewis Hamilton pass him for P6 during the Abu Dhabi Grand Prix.",
-   "url": "https://www.formula1.com/en/latest/article/leclerc-explains-late-position-swap-with-hamilton-as-ferrari-gave-it-everything-in-abu-dhabi-grand-prix.74n3v5ZGFC9ADNIt9bg3Ns",
-   "date": "2026-12-06T21:47:08.535Z",
-   "source": "Formula1.com",
-   "sourceId": "f1com",
-   "lang": "en",
-   "drivers": [
-    "leclerc",
-    "hamilton"
-   ],
-   "teams": [],
-   "team": "ferrari",
-   "category": "Rennen",
-   "firstSeen": "2026-12-06T21:55:08.535Z"
-  },
-  {
-   "title": "Abu Dhabi GP result 'a bittersweet end' to 2026 – Antonelli",
-   "summary": "World Champion Kimi Antonelli has described the Abu Dhabi Grand Prix as \"a bittersweet end\" to the season, as the Mercedes driver just missed out on claiming another victory.",
-   "url": "https://www.formula1.com/en/latest/article/a-bittersweet-end-antonelli-disappointed-to-miss-out-on-victory-in-abu-dhabi-grand-prix-season-finale.2JprZgzzlgQzGYLqa6d2A4",
-   "date": "2026-12-06T21:46:08.535Z",
-   "source": "Formula1.com",
-   "sourceId": "f1com",
-   "lang": "en",
-   "drivers": [
-    "antonelli"
-   ],
-   "teams": [
-    "mercedes"
-   ],
-   "team": "mercedes",
-   "category": "Rennen",
-   "firstSeen": "2026-12-06T21:55:08.535Z"
   }
  ]
 }
