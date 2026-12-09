@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-08T18:39:04.627Z",
+ "updatedAt": "2026-12-09T04:49:57.128Z",
  "feeds": {
   "formel1de": {
    "ok": true
@@ -9,6 +9,42 @@
   }
  },
  "items": [
+  {
+   "title": "McLaren lodge petition against Norris’ Abu Dhabi penalty",
+   "summary": "",
+   "url": "https://www.formula1.com/en/latest/article/mclaren-lodge-petition-against-norris-abu-dhabi-penalty.3aV6ewbzlCR1oqwJTaPZOK",
+   "date": "2026-12-09T04:49:57.110Z",
+   "source": "Formula1.com",
+   "sourceId": "f1com",
+   "lang": "en",
+   "drivers": [
+    "norris"
+   ],
+   "teams": [
+    "mclaren"
+   ],
+   "team": "mclaren",
+   "category": "Regeln",
+   "firstSeen": "2026-12-09T04:49:57.110Z"
+  },
+  {
+   "title": "Kampf um P3: McLaren beantragt Überprüfung der Norris-Strafe!",
+   "summary": "McLaren hat einen offiziellen Antrag bei der FIA gestellt und lässt die Strafe gegen Lando Norris in Abu Dhabi überprüfen - Es geht um den dritten Platz in der WM",
+   "url": "https://www.formel1.de/nc/150279",
+   "date": "2026-12-08T20:25:16.000Z",
+   "source": "Formel1.de",
+   "sourceId": "formel1de",
+   "lang": "de",
+   "drivers": [
+    "norris"
+   ],
+   "teams": [
+    "mclaren"
+   ],
+   "team": "mclaren",
+   "category": "Regeln",
+   "firstSeen": "2026-12-09T04:49:57.110Z"
+  },
   {
    "title": "Who impressed our Power Rankings judges in Abu Dhabi?",
    "summary": "Max Verstappen delivered one of the drives of his glittering F1 career by charging to victory at the Abu Dhabi Grand Prix, ending his working relationship with long-time race engineer Gianpiero Lambiase in style. But who else impressed our Power Rankings judges? Check out the latest scores and overall leaderboard below",
@@ -959,43 +995,6 @@
     "mercedes"
    ],
    "team": "mercedes",
-   "category": "Rennen",
-   "firstSeen": "2026-12-06T21:55:08.535Z"
-  },
-  {
-   "title": "Zehn Millionen Dollar weg: McLaren prüft rechtliche Schritte gegen Rennergebnis",
-   "summary": "McLaren widerspricht der Entscheidung der Sportkommissare und prüft einen Antrag auf Überprüfung der Norris-Strafe: Diese Voraussetzungen müssen erfüllt sein",
-   "url": "https://www.formel1.de/nc/150251",
-   "date": "2026-12-06T20:37:09.000Z",
-   "source": "Formel1.de",
-   "sourceId": "formel1de",
-   "lang": "de",
-   "drivers": [
-    "norris"
-   ],
-   "teams": [
-    "mclaren"
-   ],
-   "team": "mclaren",
-   "category": "Regeln",
-   "firstSeen": "2026-12-06T21:55:08.535Z"
-  },
-  {
-   "title": "Stallorder und VSC-Problem: Ferraris Rennen in Abu Dhabi erklärt",
-   "summary": "Ferrari erklärt die Platzwechsel zwischen Lewis Hamilton und Charles Leclerc in Abu Dhabi und rätselt erneut über Zeitverluste unter VSC",
-   "url": "https://www.formel1.de/nc/150250",
-   "date": "2026-12-06T19:50:29.000Z",
-   "source": "Formel1.de",
-   "sourceId": "formel1de",
-   "lang": "de",
-   "drivers": [
-    "hamilton",
-    "leclerc"
-   ],
-   "teams": [
-    "ferrari"
-   ],
-   "team": "ferrari",
    "category": "Rennen",
    "firstSeen": "2026-12-06T21:55:08.535Z"
   }
