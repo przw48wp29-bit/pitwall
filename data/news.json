@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-09T21:12:59.599Z",
+ "updatedAt": "2026-12-10T10:27:39.620Z",
  "feeds": {
   "formel1de": {
    "ok": true
@@ -9,6 +9,88 @@
   }
  },
  "items": [
+  {
+   "title": "Why Mercedes tested their own ‘Macarena’ wing in Abu Dhabi",
+   "summary": "In Abu Dhabi last week, Mercedes tried out their own version of the ‘Macarena’ rear wing in FP1. It wasn’t raced and there was a never a plan to do so. Rather it was a proof-of-concept part on which to gather data, ready for use on the 2027 car. Third driver Fred Vesti ran the wing and reported it worked well.",
+   "url": "https://www.formula1.com/en/latest/article/tech-weekly-why-mercedes-tested-but-didnt-race-their-own-macarena-rear-wing-in-abu-dhabi.18Z7M8MXpSmhDqRLaGKFtn",
+   "date": "2026-12-10T10:27:39.583Z",
+   "source": "Formula1.com",
+   "sourceId": "f1com",
+   "lang": "en",
+   "drivers": [],
+   "teams": [
+    "mercedes"
+   ],
+   "team": "mercedes",
+   "category": "Technik",
+   "firstSeen": "2026-12-10T10:27:39.583Z"
+  },
+  {
+   "title": "Warum Audi \"zum Glück\" noch keine Kundenteams in der Formel 1 hat",
+   "summary": "Mattia Binotto hätte mittelfristig gerne ein Kundenteam in der Formel 1, gesteht allerdings auch, dass Audi dazu aktuell noch gar nicht in der Lage wäre",
+   "url": "https://www.formel1.de/nc/150290",
+   "date": "2026-12-10T09:13:49.000Z",
+   "source": "Formel1.de",
+   "sourceId": "formel1de",
+   "lang": "de",
+   "drivers": [],
+   "teams": [
+    "audi"
+   ],
+   "team": "audi",
+   "category": "News",
+   "firstSeen": "2026-12-10T10:27:39.583Z"
+  },
+  {
+   "title": "Lewis Hamilton: Nur eine Sache fehlte Ferrari zum WM-Titel 2026",
+   "summary": "Lewis Hamilton nennt den Motor als Hauptgrund für den verpassten WM-Titel, betont jedoch die Fortschritte, die man in den vergangenen zwölf Monaten gemacht habe",
+   "url": "https://www.formel1.de/nc/150289",
+   "date": "2026-12-10T07:24:15.000Z",
+   "source": "Formel1.de",
+   "sourceId": "formel1de",
+   "lang": "de",
+   "drivers": [
+    "hamilton"
+   ],
+   "teams": [
+    "ferrari"
+   ],
+   "team": "ferrari",
+   "category": "News",
+   "firstSeen": "2026-12-10T10:27:39.583Z"
+  },
+  {
+   "title": "\"Right of Review\": FIA verhandelt bereits am Freitag über McLaren-Antrag",
+   "summary": "McLarens Antrag auf Überprüfung der teuren Strafe gegen Lando Norris beim Formel-1-Saisonfinale 2026 in Abu Dhabi findet an diesem Freitag statt",
+   "url": "https://www.formel1.de/nc/150288",
+   "date": "2026-12-10T06:17:04.000Z",
+   "source": "Formel1.de",
+   "sourceId": "formel1de",
+   "lang": "de",
+   "drivers": [
+    "norris"
+   ],
+   "teams": [
+    "mclaren"
+   ],
+   "team": "mclaren",
+   "category": "Regeln",
+   "firstSeen": "2026-12-10T10:27:39.583Z"
+  },
+  {
+   "title": "Warum die WM-Pokale nicht beim Formel-1-Finalrennen vergeben werden",
+   "summary": "Weshalb in der Formel 1 die Weltmeister nicht direkt nach dem Saisonfinale mit den WM-Pokalen geehrt werden und wann die Pokalübergabe stattdessen erfolgt",
+   "url": "https://www.formel1.de/nc/128413",
+   "date": "2026-12-10T05:12:04.000Z",
+   "source": "Formel1.de",
+   "sourceId": "formel1de",
+   "lang": "de",
+   "drivers": [],
+   "teams": [],
+   "team": null,
+   "category": "News",
+   "firstSeen": "2026-12-10T10:27:39.583Z"
+  },
   {
    "title": "The 5 drivers who could win the 2027 F1 title",
    "summary": "We take a look at the Red Bull, Mercedes, McLaren and Ferrari stars who are most likely to take home the 2027 World Championship title.",
@@ -913,87 +995,6 @@
    "teams": [],
    "team": "alpine",
    "category": "News",
-   "firstSeen": "2026-12-07T15:32:32.612Z"
-  },
-  {
-   "title": "Hamilton hatte Spass, Leclerc nicht: Was der Ferrari-Boxenfunk enthüllt",
-   "summary": "Was das Ferrari-Protokoll nach Abu Dhabi verrät: Lewis Hamilton spricht von einem gelungenen Experiment, doch Charles Leclerc wollte sogar den Funk ausstecken",
-   "url": "https://www.formel1.de/nc/150257",
-   "date": "2026-12-07T08:58:53.000Z",
-   "source": "Formel1.de",
-   "sourceId": "formel1de",
-   "lang": "de",
-   "drivers": [
-    "hamilton",
-    "leclerc"
-   ],
-   "teams": [
-    "ferrari"
-   ],
-   "team": "ferrari",
-   "category": "News",
-   "firstSeen": "2026-12-07T15:32:32.612Z"
-  },
-  {
-   "title": "McLarens Strategie-Coup in Abu Dhabi: Warum es nicht zum Sieg reichte",
-   "summary": "McLaren kämpfte dank einer cleveren Einstoppstrategie in Abu Dhabi um den Sieg: Warum letztlich die Reifenmischung den Unterschied ausmachte",
-   "url": "https://www.formel1.de/nc/150256",
-   "date": "2026-12-07T08:29:54.000Z",
-   "source": "Formel1.de",
-   "sourceId": "formel1de",
-   "lang": "de",
-   "drivers": [],
-   "teams": [
-    "mclaren"
-   ],
-   "team": "mclaren",
-   "category": "Rennen",
-   "firstSeen": "2026-12-07T15:32:32.612Z"
-  },
-  {
-   "title": "Max Verstappen: \"Ich fasse dieses Auto nie wieder an\"",
-   "summary": "Max Verstappen verabschiedet sich mit einem Sieg vom Red Bull RB22, aber ohne Wehmut: Was ihn am Auto stört und warum er mit Blick auf 2027 vorsichtig bleibt",
-   "url": "https://www.formel1.de/nc/150254",
-   "date": "2026-12-07T07:04:49.000Z",
-   "source": "Formel1.de",
-   "sourceId": "formel1de",
-   "lang": "de",
-   "drivers": [
-    "max_verstappen"
-   ],
-   "teams": [
-    "red_bull"
-   ],
-   "team": "red_bull",
-   "category": "Rennen",
-   "firstSeen": "2026-12-07T15:32:32.612Z"
-  },
-  {
-   "title": "Die aktuelle Wetterprognose für den Formel-1-Test in Abu Dhabi",
-   "summary": "Die aktuelle Wettervorschau für die Formel-1-Testfahrten am 8. Dezember 2026 auf dem Yas Marina Circuit in Abu Dhabi",
-   "url": "https://www.formel1.de/nc/123255",
-   "date": "2026-12-07T06:26:04.000Z",
-   "source": "Formel1.de",
-   "sourceId": "formel1de",
-   "lang": "de",
-   "drivers": [],
-   "teams": [],
-   "team": null,
-   "category": "News",
-   "firstSeen": "2026-12-07T15:32:32.612Z"
-  },
-  {
-   "title": "Formel-1-Zuschauer: Was der Rekord in Abu Dhabi wirklich bedeutet",
-   "summary": "Wie viele Zuschauer das Formel-1-Finale 2026 in Abu Dhabi gesehen haben und was die Rekordzahlen wirklich über den Grand Prix aussagen",
-   "url": "https://www.formel1.de/nc/146482",
-   "date": "2026-12-07T05:52:45.000Z",
-   "source": "Formel1.de",
-   "sourceId": "formel1de",
-   "lang": "de",
-   "drivers": [],
-   "teams": [],
-   "team": null,
-   "category": "Rennen",
    "firstSeen": "2026-12-07T15:32:32.612Z"
   }
  ]
