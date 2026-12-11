@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-10T10:27:39.620Z",
+ "updatedAt": "2026-12-11T05:55:50.507Z",
  "feeds": {
   "formel1de": {
    "ok": true
@@ -9,6 +9,222 @@
   }
  },
  "items": [
+  {
+   "title": "Why Aston Martin turned to Wheatley",
+   "summary": "Aston Martin have appointed Jonathan Wheatley as Team Principal, allowing Adrian Newey to focus on his technical responsibilities. Lawrence Barretto explains why they have made another leadership change following a difficult season.",
+   "url": "https://www.formula1.com/en/latest/article/analysis-why-aston-martin-have-turned-to-jonathan-wheatley-as-their-new-team-principal.6ENO6oDX38R0REYHJJOzoN",
+   "date": "2026-12-11T05:55:50.390Z",
+   "source": "Formula1.com",
+   "sourceId": "f1com",
+   "lang": "en",
+   "drivers": [],
+   "teams": [
+    "aston_martin"
+   ],
+   "team": "aston_martin",
+   "category": "Technik",
+   "firstSeen": "2026-12-11T05:55:50.390Z"
+  },
+  {
+   "title": "Aston Martin announce Wheatley as new Team Principal",
+   "summary": "Jonathan Wheatley is joining Aston Martin as their new Team Principal, with the Silverstone-based outfit making another round of managerial changes after the 2026 season.",
+   "url": "https://www.formula1.com/en/latest/article/aston-martin-announce-wheatley-as-new-team-principal-in-managerial-reshuffle.6H2o0obz0nexXWW5aSGsZV",
+   "date": "2026-12-11T05:54:50.390Z",
+   "source": "Formula1.com",
+   "sourceId": "f1com",
+   "lang": "en",
+   "drivers": [],
+   "teams": [
+    "aston_martin"
+   ],
+   "team": "aston_martin",
+   "category": "News",
+   "firstSeen": "2026-12-11T05:55:50.390Z"
+  },
+  {
+   "title": "F1 The Show Official Watch Party. Tickets Coming Soon",
+   "summary": "F1 The Show Official Watch Party. Tickets Coming Soon",
+   "url": "https://www.formula1.com/en/latest/article/f1-the-show-official-watch-party-tickets-coming-soon.5bE36sVCqwWdGXbhnEchRk",
+   "date": "2026-12-11T05:53:50.390Z",
+   "source": "Formula1.com",
+   "sourceId": "f1com",
+   "lang": "en",
+   "drivers": [],
+   "teams": [],
+   "team": null,
+   "category": "Business",
+   "firstSeen": "2026-12-11T05:55:50.390Z"
+  },
+  {
+   "title": "QUIZ: Can you identify the stars of the 2026 F1 season?",
+   "summary": "",
+   "url": "https://www.formula1.com/en/latest/article/trivia-guess-who.Fe3pVzZy3lzDRL8KvfsDp",
+   "date": "2026-12-11T05:52:50.390Z",
+   "source": "Formula1.com",
+   "sourceId": "f1com",
+   "lang": "en",
+   "drivers": [],
+   "teams": [],
+   "team": null,
+   "category": "News",
+   "firstSeen": "2026-12-11T05:55:50.390Z"
+  },
+  {
+   "title": "The highs and lows of Williams’ season",
+   "summary": "Carlos Sainz and Alex Albon faced a challenging season in 2026, with Williams slipping backwards to a final position of P9.",
+   "url": "https://www.formula1.com/en/latest/article/sainz-picks-out-highlight-of-williams-long-tough-year-as-albon-reflects-on-mentally-demanding-season.2kUTguKuzULbByCPKdfBHc",
+   "date": "2026-12-11T05:51:50.390Z",
+   "source": "Formula1.com",
+   "sourceId": "f1com",
+   "lang": "en",
+   "drivers": [
+    "sainz",
+    "albon"
+   ],
+   "teams": [
+    "williams"
+   ],
+   "team": "williams",
+   "category": "News",
+   "firstSeen": "2026-12-11T05:55:50.390Z"
+  },
+  {
+   "title": "Nordschleife und Co.: Warum Lewis Hamilton aktuell kein Interesse hat",
+   "summary": "Lewis Hamilton wäre grundsätzlich auch an Rennen in anderen Serien interessiert, möchte solche Abenteuer aber erst nach seiner Formel-1-Karriere in Angriff nehmen",
+   "url": "https://www.formel1.de/nc/150298",
+   "date": "2026-12-11T05:11:04.000Z",
+   "source": "Formel1.de",
+   "sourceId": "formel1de",
+   "lang": "de",
+   "drivers": [
+    "hamilton"
+   ],
+   "teams": [],
+   "team": "ferrari",
+   "category": "Rennen",
+   "firstSeen": "2026-12-11T05:55:50.390Z"
+  },
+  {
+   "title": "Was für Aston Martin und Stroll noch wichtiger ist als ein neuer Teamchef",
+   "summary": "Die Wahl von Jonathan Wheatley als Teamchef ergibt sehr viel Sinn, aber darüber hinaus gibt es etwas, das Aston Martin noch dringender braucht: Stabilität und Ruhe",
+   "url": "https://www.formel1.de/nc/150297",
+   "date": "2026-12-10T18:19:42.000Z",
+   "source": "Formel1.de",
+   "sourceId": "formel1de",
+   "lang": "de",
+   "drivers": [
+    "stroll"
+   ],
+   "teams": [
+    "aston_martin"
+   ],
+   "team": "aston_martin",
+   "category": "News",
+   "firstSeen": "2026-12-11T05:55:50.390Z"
+  },
+  {
+   "title": "Offiziell: Jonathan Wheatley löst Newey als Aston-Martin-Teamchef ab",
+   "summary": "Ex-Audi-Teamchef Jonathan Wheatley wechselt 2027 zu Aston Martin - Adrian Newey kann sich wieder auf seine technischen Aufgaben konzentrieren",
+   "url": "https://www.formel1.de/nc/150296",
+   "date": "2026-12-10T16:47:59.000Z",
+   "source": "Formel1.de",
+   "sourceId": "formel1de",
+   "lang": "de",
+   "drivers": [],
+   "teams": [
+    "aston_martin",
+    "audi"
+   ],
+   "team": "aston_martin",
+   "category": "News",
+   "firstSeen": "2026-12-11T05:55:50.390Z"
+  },
+  {
+   "title": "Red Bull vor schwierigem Winter: Das rätselhafte Problem des RB22",
+   "summary": "Max Verstappen klagt seit Monaten über ein ungewöhnliches Verhalten seines Red Bull - Technische Dokumente liefern Hinweise auf die mögliche Ursache des Problems",
+   "url": "https://www.formel1.de/nc/150295",
+   "date": "2026-12-10T15:20:13.000Z",
+   "source": "Formel1.de",
+   "sourceId": "formel1de",
+   "lang": "de",
+   "drivers": [
+    "max_verstappen"
+   ],
+   "teams": [
+    "red_bull"
+   ],
+   "team": "red_bull",
+   "category": "News",
+   "firstSeen": "2026-12-11T05:55:50.390Z"
+  },
+  {
+   "title": "Carlos Sainz: Williams hat Fehler beim 2026er-Auto verstanden",
+   "summary": "Carlos Sainz erklärt, dass das Konzept des neuen Williams für 2027 ein Schritt nach vorne sei - Die Probleme aus dem vergangenen Winter sollen sich nicht wiederholen",
+   "url": "https://www.formel1.de/nc/150294",
+   "date": "2026-12-10T14:21:04.000Z",
+   "source": "Formel1.de",
+   "sourceId": "formel1de",
+   "lang": "de",
+   "drivers": [
+    "sainz"
+   ],
+   "teams": [
+    "williams"
+   ],
+   "team": "williams",
+   "category": "News",
+   "firstSeen": "2026-12-11T05:55:50.390Z"
+  },
+  {
+   "title": "Sergio Perez kündigt Karriereende an: Warum er nicht wie Alonso sein will",
+   "summary": "Für Sergio Perez steht das Ende seiner Formel-1-Karriere bereits fest: Der Mexikaner verrät, warum für ihn eine Karriere bis weit über 40 nicht infrage kommt",
+   "url": "https://www.formel1.de/nc/150293",
+   "date": "2026-12-10T13:00:04.000Z",
+   "source": "Formel1.de",
+   "sourceId": "formel1de",
+   "lang": "de",
+   "drivers": [
+    "perez",
+    "alonso"
+   ],
+   "teams": [],
+   "team": "cadillac",
+   "category": "News",
+   "firstSeen": "2026-12-11T05:55:50.390Z"
+  },
+  {
+   "title": "FIA beschliesst V8-Rückkehr endgültig und bestätigt technische Details",
+   "summary": "Der FIA-Weltrat hat die erzielte Einigung über die vorgezogene Einführung von V8-Motoren in der Formel 1 abgesegnet, viele Details sind aber noch offen",
+   "url": "https://www.formel1.de/nc/150292",
+   "date": "2026-12-10T12:28:10.000Z",
+   "source": "Formel1.de",
+   "sourceId": "formel1de",
+   "lang": "de",
+   "drivers": [],
+   "teams": [],
+   "team": null,
+   "category": "Regeln",
+   "firstSeen": "2026-12-11T05:55:50.390Z"
+  },
+  {
+   "title": "Formel-1-Experte: Charles Leclerc hat Lewis Hamilton unterschätzt",
+   "summary": "Jacques Villeneuve spricht über die Situation bei Ferrari und erklärt, warum er den Eindruck hat, dass Charles Leclerc Lewis Hamilton unterschätzt haben könnte",
+   "url": "https://www.formel1.de/nc/150291",
+   "date": "2026-12-10T10:55:04.000Z",
+   "source": "Formel1.de",
+   "sourceId": "formel1de",
+   "lang": "de",
+   "drivers": [
+    "leclerc",
+    "hamilton"
+   ],
+   "teams": [
+    "ferrari"
+   ],
+   "team": "ferrari",
+   "category": "News",
+   "firstSeen": "2026-12-11T05:55:50.390Z"
+  },
   {
    "title": "Why Mercedes tested their own ‘Macarena’ wing in Abu Dhabi",
    "summary": "In Abu Dhabi last week, Mercedes tried out their own version of the ‘Macarena’ rear wing in FP1. It wasn’t raced and there was a never a plan to do so. Rather it was a proof-of-concept part on which to gather data, ready for use on the 2027 car. Third driver Fred Vesti ran the wing and reported it worked well.",
@@ -422,8 +638,8 @@
    "firstSeen": "2026-12-08T18:39:04.605Z"
   },
   {
-   "title": "Ticket sale date confirmed for 2027 season launch in Milan",
-   "summary": "Tickets for F1 The Show, which will feature all 22 drivers and 11 teams in a Milan extravaganza, will be available to purchase later this week.",
+   "title": "F1 The Show – Tickets now on sale for 2027 season launch in Milan",
+   "summary": "Tickets for F1 The Show, which will feature all 22 drivers and 11 teams in a Milan extravaganza, are now on general sale.",
    "url": "https://www.formula1.com/en/latest/article/f1-the-show-ticket-sale-date-confirmed-for-2027-season-launch-in-milan.70oBli3fXCMXrEFYpC2Qb8",
    "date": "2026-12-08T18:33:04.605Z",
    "source": "Formula1.com",
@@ -777,224 +993,6 @@
    ],
    "team": "haas",
    "category": "Rennen",
-   "firstSeen": "2026-12-07T15:32:32.612Z"
-  },
-  {
-   "title": "Why Krack has stepped away after five years at Aston Martin",
-   "summary": "Lawrence Barretto examines Mike Krack's departure from his role as Chief Trackside Officer at Aston Martin.",
-   "url": "https://www.formula1.com/en/latest/article/analysis-why-krack-has-chosen-to-step-away-after-five-years-at-aston-martin.6Jt6u9YjNxelAIpxi0aUIp",
-   "date": "2026-12-07T15:30:32.612Z",
-   "source": "Formula1.com",
-   "sourceId": "f1com",
-   "lang": "en",
-   "drivers": [],
-   "teams": [
-    "aston_martin"
-   ],
-   "team": "aston_martin",
-   "category": "News",
-   "firstSeen": "2026-12-07T15:32:32.612Z"
-  },
-  {
-   "title": "Krack confirms departure from Aston Martin ahead of 2027",
-   "summary": "Mike Krack has left his role as Chief Trackside Officer at Aston Martin, having previously acted as Team Principal.",
-   "url": "https://www.formula1.com/en/latest/article/krack-confirms-departure-from-aston-martin-ahead-of-2027.5rqSfD73TUARjk6nlUFepT",
-   "date": "2026-12-07T15:29:32.612Z",
-   "source": "Formula1.com",
-   "sourceId": "f1com",
-   "lang": "en",
-   "drivers": [],
-   "teams": [
-    "aston_martin"
-   ],
-   "team": "aston_martin",
-   "category": "News",
-   "firstSeen": "2026-12-07T15:32:32.612Z"
-  },
-  {
-   "title": "'One that got away' – Mercedes reflect on Abu Dhabi GP",
-   "summary": "Mercedes have reflected on missing out on victory in the Abu Dhabi Grand Prix, with Kimi Antonelli only able to finish third at the season finale.",
-   "url": "https://www.formula1.com/en/latest/article/one-that-got-away-mercedes-reflect-on-missing-out-on-victory-in-abu-dhabi-grand-prix.MFcIS1ua9SmysbrD63h5W",
-   "date": "2026-12-07T15:28:32.612Z",
-   "source": "Formula1.com",
-   "sourceId": "f1com",
-   "lang": "en",
-   "drivers": [
-    "antonelli"
-   ],
-   "teams": [
-    "mercedes"
-   ],
-   "team": "mercedes",
-   "category": "Rennen",
-   "firstSeen": "2026-12-07T15:32:32.612Z"
-  },
-  {
-   "title": "Vasseur reflects on Ferrari's 2026 campaign after Abu Dhabi",
-   "summary": "Ferrari boss Fred Vasseur claims that \"it would be a huge mistake as a team to be focused on what's happened in Abu Dhabi\", after a difficult end to the 2026 season with drivers Lewis Hamilton and Charles Leclerc.",
-   "url": "https://www.formula1.com/en/latest/article/you-need-to-have-a-review-on-the-season-vasseur-reflects-on-ferraris-2026-campaign-after-abu-dhabi-gp.4pnaYOwaTvSkXBFbBzG2vn",
-   "date": "2026-12-07T15:27:32.612Z",
-   "source": "Formula1.com",
-   "sourceId": "f1com",
-   "lang": "en",
-   "drivers": [
-    "hamilton",
-    "leclerc"
-   ],
-   "teams": [
-    "ferrari"
-   ],
-   "team": "ferrari",
-   "category": "News",
-   "firstSeen": "2026-12-07T15:32:32.612Z"
-  },
-  {
-   "title": "Did McLaren throw away a shot at victory in Abu Dhabi?",
-   "summary": "Michael Lamonato dissects how McLaren went from a confident 1-2 lead to an agonising loss at the Abu Dhabi Grand Prix.",
-   "url": "https://www.formula1.com/en/latest/article/did-mclaren-throw-away-a-shot-at-victory-in-abu-dhabi.6ib7FaqaHJUvQpmab96U0C",
-   "date": "2026-12-07T15:26:32.612Z",
-   "source": "Formula1.com",
-   "sourceId": "f1com",
-   "lang": "en",
-   "drivers": [],
-   "teams": [
-    "mclaren"
-   ],
-   "team": "mclaren",
-   "category": "Rennen",
-   "firstSeen": "2026-12-07T15:32:32.612Z"
-  },
-  {
-   "title": "The 2026 Qualifying and race head-to-heads",
-   "summary": "This is how each team mate pairing has stacked up against each other during the 2026 F1 season.",
-   "url": "https://www.formula1.com/en/latest/article/in-numbers-the-qualifying-and-race-head-to-heads-between-team-mates-so-far-in-2026.D8AYcVEPGOs8OjIiVisZw",
-   "date": "2026-12-07T15:25:32.612Z",
-   "source": "Formula1.com",
-   "sourceId": "f1com",
-   "lang": "en",
-   "drivers": [],
-   "teams": [],
-   "team": null,
-   "category": "Rennen",
-   "firstSeen": "2026-12-07T15:32:32.612Z"
-  },
-  {
-   "title": "Das Phänomen Max Verstappen: Warum er Dinge schafft, die andere nicht können",
-   "summary": "Die Analyse eines grossen Sieges: Warum manche Gegner von Max Verstappen eine Position mental schon verloren haben, bevor er überhaupt zum Überholen ansetzt",
-   "url": "https://www.formel1.de/nc/150264",
-   "date": "2026-12-07T14:45:17.000Z",
-   "source": "Formel1.de",
-   "sourceId": "formel1de",
-   "lang": "de",
-   "drivers": [
-    "max_verstappen"
-   ],
-   "teams": [],
-   "team": "red_bull",
-   "category": "News",
-   "firstSeen": "2026-12-07T15:32:32.612Z"
-  },
-  {
-   "title": "Fahrernoten Abu Dhabi: Sechster Titel in Folge für Max Verstappen",
-   "summary": "Red-Bull-Fahrer Max Verstappen krönt sich mit seinem Erfolg beim Formel-1-Finale 2026 in Abu Dhabi erneut zum Gesamtsieger der Leserwertung",
-   "url": "https://www.formel1.de/nc/150263",
-   "date": "2026-12-07T13:47:47.000Z",
-   "source": "Formel1.de",
-   "sourceId": "formel1de",
-   "lang": "de",
-   "drivers": [
-    "max_verstappen"
-   ],
-   "teams": [
-    "red_bull"
-   ],
-   "team": "red_bull",
-   "category": "News",
-   "firstSeen": "2026-12-07T15:32:32.612Z"
-  },
-  {
-   "title": "Liam Lawson: \"Es liegt einfach daran, dass ich dumm bin\"",
-   "summary": "Liam Lawson verliert beim Saisonfinale in Abu Dhabi durch eine Tracklimit-Strafe seinen zehnten Platz und geht mit sich hart ins Gericht",
-   "url": "https://www.formel1.de/nc/150262",
-   "date": "2026-12-07T12:27:01.000Z",
-   "source": "Formel1.de",
-   "sourceId": "formel1de",
-   "lang": "de",
-   "drivers": [
-    "lawson"
-   ],
-   "teams": [],
-   "team": "rb",
-   "category": "Regeln",
-   "firstSeen": "2026-12-07T15:32:32.612Z"
-  },
-  {
-   "title": "Mike Krack verlässt Aston Martin: Nächster Führungswechsel steht bevor",
-   "summary": "Der Umbau bei Aston Martin geht weiter: Mike Krack hat in Abu Dhabi sein letztes Rennen als Chief Trackside Officer des Formel-1-Teams absolviert",
-   "url": "https://www.formel1.de/nc/150261",
-   "date": "2026-12-07T11:32:33.000Z",
-   "source": "Formel1.de",
-   "sourceId": "formel1de",
-   "lang": "de",
-   "drivers": [],
-   "teams": [
-    "aston_martin"
-   ],
-   "team": "aston_martin",
-   "category": "Rennen",
-   "firstSeen": "2026-12-07T15:32:32.612Z"
-  },
-  {
-   "title": "Hat Isack Hadjar Antonelli den Sieg in Abu Dhabi gekostet?",
-   "summary": "Kimi Antonelli verliert in Abu Dhabi durch einen verzögerten Boxenstopp die Führung: Doch hat ihn ausgerechnet Isack Hadjar den Sieg gekostet?",
-   "url": "https://www.formel1.de/nc/150260",
-   "date": "2026-12-07T11:00:06.000Z",
-   "source": "Formel1.de",
-   "sourceId": "formel1de",
-   "lang": "de",
-   "drivers": [
-    "hadjar",
-    "antonelli"
-   ],
-   "teams": [],
-   "team": "red_bull",
-   "category": "Rennen",
-   "firstSeen": "2026-12-07T15:32:32.612Z"
-  },
-  {
-   "title": "Alle hielten Sergio Perez für wütend: Was er für Geroge Russell wirklich tat",
-   "summary": "Im TV sah es nach Ärger zwischen Sergio Perez und George Russell aus: Eine Onboard-Aufnahme aus dem Mercedes des Briten zeichnet ein anderes Bild",
-   "url": "https://www.formel1.de/nc/150259",
-   "date": "2026-12-07T10:46:11.000Z",
-   "source": "Formel1.de",
-   "sourceId": "formel1de",
-   "lang": "de",
-   "drivers": [
-    "perez",
-    "russell"
-   ],
-   "teams": [
-    "mercedes"
-   ],
-   "team": "cadillac",
-   "category": "Business",
-   "firstSeen": "2026-12-07T15:32:32.612Z"
-  },
-  {
-   "title": "Gasly gegen Lindblad: Warum beide die Schuld beim anderen sehen",
-   "summary": "Pierre Gasly holt trotz einer Zeitstrafe noch WM-Punkte, Arvid Lindblad scheidet zum dritten Mal in Folge aus: Über die Schuldfrage sind sich beide Fahrer uneinig",
-   "url": "https://www.formel1.de/nc/150258",
-   "date": "2026-12-07T10:32:06.000Z",
-   "source": "Formel1.de",
-   "sourceId": "formel1de",
-   "lang": "de",
-   "drivers": [
-    "gasly",
-    "arvid_lindblad"
-   ],
-   "teams": [],
-   "team": "alpine",
-   "category": "News",
    "firstSeen": "2026-12-07T15:32:32.612Z"
   }
  ]
