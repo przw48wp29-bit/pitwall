@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-11T05:55:50.507Z",
+ "updatedAt": "2026-12-11T23:39:08.287Z",
  "feeds": {
   "formel1de": {
    "ok": true
@@ -9,6 +9,177 @@
   }
  },
  "items": [
+  {
+   "title": "McLaren sells future 2027 Formula 1 car at auction for over $9m",
+   "summary": "McLaren have sold one of their 2027 Formula 1 cars for more than $9m at auction, despite the car not yet being built. We look back at some of the most expensive F1 cars ever sold.",
+   "url": "https://www.formula1.com/en/latest/article/the-most-expensive-f1-cars-ever-sold-at-auction-as-mclarens-2027-challenger-fetches-over-9m.2ticQwHBEha3sE4AfNJFgy",
+   "date": "2026-12-11T23:39:08.276Z",
+   "source": "Formula1.com",
+   "sourceId": "f1com",
+   "lang": "en",
+   "drivers": [],
+   "teams": [
+    "mclaren"
+   ],
+   "team": "mclaren",
+   "category": "News",
+   "firstSeen": "2026-12-11T23:39:08.276Z"
+  },
+  {
+   "title": "Inside the operation to photograph F1’s season finale",
+   "summary": "Getty Images’ Chief Photographer for Formula 1, Clive Rose, reveals the remarkable coordination required to capture the action and celebrations at the Abu Dhabi Grand Prix.",
+   "url": "https://www.formula1.com/en/latest/article/time-and-distance-is-everything-inside-the-huge-operation-to-photograph-f1s-season-finale.5QF7QKql0NZlJgiT4T7Q8I",
+   "date": "2026-12-11T23:38:08.276Z",
+   "source": "Formula1.com",
+   "sourceId": "f1com",
+   "lang": "en",
+   "drivers": [],
+   "teams": [],
+   "team": null,
+   "category": "Rennen",
+   "firstSeen": "2026-12-11T23:39:08.276Z"
+  },
+  {
+   "title": "Norris has been a great Champion – and doubtless will be again",
+   "summary": "F1 Hall of Fame journalist David Tremayne on how Norris has matured this year after clinching the title in 2025.",
+   "url": "https://www.formula1.com/en/latest/article/norris-has-been-a-great-world-champion-and-doubtless-will-be-again.3DMoGPdniAM5EwSMYzF548",
+   "date": "2026-12-11T23:37:08.276Z",
+   "source": "Formula1.com",
+   "sourceId": "f1com",
+   "lang": "en",
+   "drivers": [
+    "norris"
+   ],
+   "teams": [],
+   "team": "mclaren",
+   "category": "News",
+   "firstSeen": "2026-12-11T23:39:08.276Z"
+  },
+  {
+   "title": "V8 power unit framework approved by FIA for 2030",
+   "summary": "The FIA’s World Motor Sport Council (WMSC) has approved the framework for F1’s 2030 power unit regulations, which will include a return to V8 engines.",
+   "url": "https://www.formula1.com/en/latest/article/v8-power-unit-framework-approved-by-fia-for-2030.5sLuRsAlpez9ili2KgTaQo",
+   "date": "2026-12-11T23:36:08.276Z",
+   "source": "Formula1.com",
+   "sourceId": "f1com",
+   "lang": "en",
+   "drivers": [],
+   "teams": [],
+   "team": null,
+   "category": "Regeln",
+   "firstSeen": "2026-12-11T23:39:08.276Z"
+  },
+  {
+   "title": "Audi: Warum das Startproblem erst 2028 komplett gelöst wird",
+   "summary": "Audi-Formel-1-Teamchef Mattia Binotto spricht über die Probleme bei den Rennstarts und erklärt, warum man diese für 2027 noch nicht vollständig beheben kann",
+   "url": "https://www.formel1.de/nc/150305",
+   "date": "2026-12-11T18:33:04.000Z",
+   "source": "Formel1.de",
+   "sourceId": "formel1de",
+   "lang": "de",
+   "drivers": [],
+   "teams": [
+    "audi"
+   ],
+   "team": "audi",
+   "category": "News",
+   "firstSeen": "2026-12-11T23:39:08.276Z"
+  },
+  {
+   "title": "Helmut Marko: \"Ich glaube, der Achtzylinder ist das Richtige\"",
+   "summary": "Helmut Marko erklärt, welche Fehler beim aktuellen Formel-1-Reglement gemacht wurden und warum es richtig ist, ab 2030 wieder mit V8-Motoren zu fahren",
+   "url": "https://www.formel1.de/nc/150304",
+   "date": "2026-12-11T16:03:04.000Z",
+   "source": "Formel1.de",
+   "sourceId": "formel1de",
+   "lang": "de",
+   "drivers": [],
+   "teams": [],
+   "team": null,
+   "category": "Regeln",
+   "firstSeen": "2026-12-11T23:39:08.276Z"
+  },
+  {
+   "title": "Fünf Jahre danach: Was von Abu Dhabi 2021 geblieben ist",
+   "summary": "Das kontroverse Formel-1-Finale 2021 in Abu Dhabi beschäftigt die Königsklasse bis heute - Was sich in den fünf Jahren seitdem verändert hat und was nicht",
+   "url": "https://www.formel1.de/nc/150303",
+   "date": "2026-12-11T14:15:04.000Z",
+   "source": "Formel1.de",
+   "sourceId": "formel1de",
+   "lang": "de",
+   "drivers": [],
+   "teams": [],
+   "team": null,
+   "category": "News",
+   "firstSeen": "2026-12-11T23:39:08.276Z"
+  },
+  {
+   "title": "Charles Leclerc: Formel-1-Autos sollten sich 2027 \"etwas natürlicher\" anfühlen",
+   "summary": "Charles Leclerc freut sich bereits auf die neuen Formel-1-Autos 2027 - Durch die geplanten Änderungen soll sich das Fahren wieder etwas natürlicher anfühlen",
+   "url": "https://www.formel1.de/nc/150302",
+   "date": "2026-12-11T12:27:04.000Z",
+   "source": "Formel1.de",
+   "sourceId": "formel1de",
+   "lang": "de",
+   "drivers": [
+    "leclerc"
+   ],
+   "teams": [],
+   "team": "ferrari",
+   "category": "News",
+   "firstSeen": "2026-12-11T23:39:08.276Z"
+  },
+  {
+   "title": "Fernando Alonso: Gehöre noch immer zu den Top-3-Fahrern in der Formel 1",
+   "summary": "Fernando Alonso gehört laut eigener Aussage weiterhin zu den absoluten Topfahrern in der Formel 1 - Warum er sich von schlechten Ergebnissen nicht entmutigen lässt",
+   "url": "https://www.formel1.de/nc/150301",
+   "date": "2026-12-11T10:44:04.000Z",
+   "source": "Formel1.de",
+   "sourceId": "formel1de",
+   "lang": "de",
+   "drivers": [
+    "alonso"
+   ],
+   "teams": [],
+   "team": "aston_martin",
+   "category": "News",
+   "firstSeen": "2026-12-11T23:39:08.276Z"
+  },
+  {
+   "title": "V8-Rückkehr: McLaren will weiter mit Mercedes-Motoren fahren",
+   "summary": "Nachdem die Formel 1 den Wechsel zu V8-Motoren ab 2030 offiziell bestätigt hat, zeigt sich Zak Brown überzeugt, dass McLaren weiter Mercedes-Kunde bleiben kann",
+   "url": "https://www.formel1.de/nc/150300",
+   "date": "2026-12-11T08:57:04.000Z",
+   "source": "Formel1.de",
+   "sourceId": "formel1de",
+   "lang": "de",
+   "drivers": [],
+   "teams": [
+    "mercedes",
+    "mclaren"
+   ],
+   "team": "mercedes",
+   "category": "News",
+   "firstSeen": "2026-12-11T23:39:08.276Z"
+  },
+  {
+   "title": "Max Verstappen drohte in Abu Dhabi mit Aufgabe: \"Auto fällt auseinander\"",
+   "summary": "Der Teamfunk enthüllt, dass Max Verstappen mit seinem Red Bull über weite Strecke des Rennens alles andere als happy war - Und sogar abstellen wollte",
+   "url": "https://www.formel1.de/nc/150299",
+   "date": "2026-12-11T07:10:04.000Z",
+   "source": "Formel1.de",
+   "sourceId": "formel1de",
+   "lang": "de",
+   "drivers": [
+    "max_verstappen"
+   ],
+   "teams": [
+    "red_bull"
+   ],
+   "team": "red_bull",
+   "category": "News",
+   "firstSeen": "2026-12-11T23:39:08.276Z"
+  },
   {
    "title": "Why Aston Martin turned to Wheatley",
    "summary": "Aston Martin have appointed Jonathan Wheatley as Team Principal, allowing Adrian Newey to focus on his technical responsibilities. Lawrence Barretto explains why they have made another leadership change following a difficult season.",
@@ -812,188 +983,6 @@
    "team": "haas",
    "category": "News",
    "firstSeen": "2026-12-08T18:39:04.605Z"
-  },
-  {
-   "title": "Welche Fahrer an den Formel-1-Tests in Abu Dhabi teilnehmen",
-   "summary": "Am Dienstag nach dem Formel-1-Finale 2026 in Abu Dhabi darf der Nachwuchs ran: Welche Fahrer die elf Teams für den Young-Driver-Test nominieren",
-   "url": "https://www.formel1.de/nc/150162",
-   "date": "2026-12-08T06:09:00.000Z",
-   "source": "Formel1.de",
-   "sourceId": "formel1de",
-   "lang": "de",
-   "drivers": [],
-   "teams": [],
-   "team": null,
-   "category": "News",
-   "firstSeen": "2026-12-07T15:32:32.612Z"
-  },
-  {
-   "title": "Carlos Sainz versteht die Formel-1-Welt nicht mehr: \"Geht, geht nur ...\"",
-   "summary": "Carlos Sainz nutzt den Pirelli-Test in Abu Dhabi, während zahlreiche Konkurrenten darauf verzichten: Der Williams-Pilot kann die Entscheidung kaum verstehen",
-   "url": "https://www.formel1.de/nc/150268",
-   "date": "2026-12-08T05:24:04.000Z",
-   "source": "Formel1.de",
-   "sourceId": "formel1de",
-   "lang": "de",
-   "drivers": [
-    "sainz"
-   ],
-   "teams": [
-    "williams"
-   ],
-   "team": "williams",
-   "category": "News",
-   "firstSeen": "2026-12-08T18:39:04.605Z"
-  },
-  {
-   "title": "Gasly keen to make ‘big jump forward’ with Alpine",
-   "summary": "Pierre Gasly finished 2026 how he started, by coming home in the points for Alpine. The Frenchman was celebrating his 200th Grand Prix start in Abu Dhabi and marked what he called a “special” weekend with a P9 finish.",
-   "url": "https://www.formula1.com/en/latest/article/gasly-keen-to-make-big-jump-forward-with-alpine-after-special-200th-race.1k10Sp5EeGSwXmxTW4D4Fy",
-   "date": "2026-12-08T05:06:10.184Z",
-   "source": "Formula1.com",
-   "sourceId": "f1com",
-   "lang": "en",
-   "drivers": [
-    "gasly"
-   ],
-   "teams": [
-    "alpine"
-   ],
-   "team": "alpine",
-   "category": "Rennen",
-   "firstSeen": "2026-12-08T05:06:10.184Z"
-  },
-  {
-   "title": "4 Winners and 5 Losers from Abu Dhabi",
-   "summary": "Mike Seymour selects his winners and losers from the final race of the season, the Abu Dhabi Grand Prix at the Yas Marina Circuit.",
-   "url": "https://www.formula1.com/en/latest/article/4-winners-and-5-losers-from-abu-dhabi-2026.3hgjJ5oyrTmvvMz4qJqZRK",
-   "date": "2026-12-08T05:05:10.184Z",
-   "source": "Formula1.com",
-   "sourceId": "f1com",
-   "lang": "en",
-   "drivers": [],
-   "teams": [],
-   "team": null,
-   "category": "Rennen",
-   "firstSeen": "2026-12-08T05:06:10.184Z"
-  },
-  {
-   "title": "'Too many issues at the end' – Audi drivers review season",
-   "summary": "Gabriel Bortoleto believes that there were \"too many issues at the end\" of Audi's first season in Formula 1, as the German manufacturer missed out on P7 in the Constructors' Championship.",
-   "url": "https://www.formula1.com/en/latest/article/too-many-issues-at-the-end-bortoleto-and-hulkenberg-review-first-season-with-audi.2tlgWuse3iiBxNGM0y2gw8",
-   "date": "2026-12-08T05:04:10.184Z",
-   "source": "Formula1.com",
-   "sourceId": "f1com",
-   "lang": "en",
-   "drivers": [
-    "bortoleto"
-   ],
-   "teams": [
-    "audi"
-   ],
-   "team": "audi",
-   "category": "News",
-   "firstSeen": "2026-12-08T05:06:10.184Z"
-  },
-  {
-   "title": "Kommentar: Yas Marina abreissen? Wie das Abu-Dhabi-Dilemma zu lösen wäre",
-   "summary": "Die Welt braucht keine weitere Dekade mit diesem sündhaft teuren Mittelmass von einer Rennstrecke in Abu Dhabi, findet Redakteur Stuart Codling",
-   "url": "https://www.formel1.de/nc/150267",
-   "date": "2026-12-07T17:21:04.000Z",
-   "source": "Formel1.de",
-   "sourceId": "formel1de",
-   "lang": "de",
-   "drivers": [],
-   "teams": [],
-   "team": null,
-   "category": "News",
-   "firstSeen": "2026-12-08T05:06:10.184Z"
-  },
-  {
-   "title": "Kim Kardashian im Ferrari: Was vor dem Formel-1-Finale passierte",
-   "summary": "Kim Kardashian sorgte beim Saisonfinale in Abu Dhabi für Aufsehen - Seit der Trennung von Nicole Scherzinger hat sich Lewis Hamilton nicht mehr so gezeigt",
-   "url": "https://www.formel1.de/nc/150266",
-   "date": "2026-12-07T16:46:51.000Z",
-   "source": "Formel1.de",
-   "sourceId": "formel1de",
-   "lang": "de",
-   "drivers": [
-    "hamilton"
-   ],
-   "teams": [
-    "ferrari"
-   ],
-   "team": "ferrari",
-   "category": "News",
-   "firstSeen": "2026-12-08T05:06:10.184Z"
-  },
-  {
-   "title": "Lambiase-Wechsel zu McLaren: Warum es schneller gehen könnte als gedacht",
-   "summary": "Der Wechsel von Gianpiero Lambiase zu McLaren könnte früher erfolgen als zunächst erwartet: Zak Brown bestätigt, dass beide Teams bereits einen Plan vereinbart haben",
-   "url": "https://www.formel1.de/nc/150265",
-   "date": "2026-12-07T16:17:04.000Z",
-   "source": "Formel1.de",
-   "sourceId": "formel1de",
-   "lang": "de",
-   "drivers": [],
-   "teams": [
-    "mclaren"
-   ],
-   "team": "mclaren",
-   "category": "News",
-   "firstSeen": "2026-12-08T05:06:10.184Z"
-  },
-  {
-   "title": "Formel-1-Strafpunkte 2026: Die aktuelle Übersicht der Strafen",
-   "summary": "In unserer Übersicht der Formel-1-Strafpunkte zeigen wir dir den aktuellen Stand und wer eine Weisse Weste hat oder kurz vor einer Rennsperre steht",
-   "url": "https://www.formel1.de/nc/146577",
-   "date": "2026-12-07T16:17:00.000Z",
-   "source": "Formel1.de",
-   "sourceId": "formel1de",
-   "lang": "de",
-   "drivers": [],
-   "teams": [],
-   "team": null,
-   "category": "Regeln",
-   "firstSeen": "2026-12-08T05:06:10.184Z"
-  },
-  {
-   "title": "Lindblad assesses ‘sad ending’ to rookie season in Abu Dhabi",
-   "summary": "Arvid Lindblad suffered his fourth retirement in five races after colliding with Alpine’s Pierre Gasly during the Abu Dhabi Grand Prix.",
-   "url": "https://www.formula1.com/en/latest/article/just-a-shame-lindblad-assesses-sad-ending-to-rookie-season-after-abu-dhabi-dnf.67XVMEP1VhxtLKsn3Vmwcq",
-   "date": "2026-12-07T15:32:32.612Z",
-   "source": "Formula1.com",
-   "sourceId": "f1com",
-   "lang": "en",
-   "drivers": [
-    "arvid_lindblad",
-    "gasly"
-   ],
-   "teams": [
-    "alpine"
-   ],
-   "team": "rb",
-   "category": "Transfer",
-   "firstSeen": "2026-12-07T15:32:32.612Z"
-  },
-  {
-   "title": "Komatsu praises Haas for beating Audi to teams’ P7",
-   "summary": "Ollie Bearman finished P10 at the Abu Dhabi Grand Prix, ensuring that Haas secured P7 in the Teams' Championship over Audi.",
-   "url": "https://www.formula1.com/en/latest/article/no-better-way-to-finish-the-season-komatsu-praises-haas-for-beating-audi-to-teams-p7-in-abu-dhabi.7AGZnvRKqCd4jC5P3gAYX1",
-   "date": "2026-12-07T15:31:32.612Z",
-   "source": "Formula1.com",
-   "sourceId": "f1com",
-   "lang": "en",
-   "drivers": [
-    "bearman"
-   ],
-   "teams": [
-    "haas",
-    "audi"
-   ],
-   "team": "haas",
-   "category": "Rennen",
-   "firstSeen": "2026-12-07T15:32:32.612Z"
   }
  ]
 }
