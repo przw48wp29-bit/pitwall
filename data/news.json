@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-11T23:39:08.287Z",
+ "updatedAt": "2026-12-12T19:44:16.160Z",
  "feeds": {
   "formel1de": {
    "ok": true
@@ -9,6 +9,217 @@
   }
  },
  "items": [
+  {
+   "title": "What struck me most about Antonelli just hours after his title win",
+   "summary": "F1 TV analyst and IndyCar race winner James Hinchcliffe sat down to interview Kimi Antonelli just a few hours after he clinched the World Championship in Mexico City.",
+   "url": "https://www.formula1.com/en/latest/article/what-struck-me-most-about-antonelli-just-hours-after-his-title-win.3PwmGB6DhR6u66YYzB1gjf",
+   "date": "2026-12-12T19:44:16.142Z",
+   "source": "Formula1.com",
+   "sourceId": "f1com",
+   "lang": "en",
+   "drivers": [
+    "antonelli"
+   ],
+   "teams": [],
+   "team": "mercedes",
+   "category": "Rennen",
+   "firstSeen": "2026-12-12T19:44:16.142Z"
+  },
+  {
+   "title": "Verdict delivered in McLaren’s Abu Dhabi Right of Review bid",
+   "summary": "The stewards have reached their decision over McLaren’s Right of Review petition from the 2026 Abu Dhabi Grand Prix",
+   "url": "https://www.formula1.com/en/latest/article/verdict-delivered-in-mclarens-abu-dhabi-gp-right-of-review-appeal.6r0ThGGpqTxJRqON9i8biD",
+   "date": "2026-12-12T19:43:16.142Z",
+   "source": "Formula1.com",
+   "sourceId": "f1com",
+   "lang": "en",
+   "drivers": [],
+   "teams": [
+    "mclaren"
+   ],
+   "team": "mclaren",
+   "category": "Regeln",
+   "firstSeen": "2026-12-12T19:44:16.142Z"
+  },
+  {
+   "title": "Lambiase klärt auf: Hat Red Bull Antonelli absichtlich aufgehalten?",
+   "summary": "Hat Red Bull Isack Hadjar bewusst so reingeholt, dass er Antonelli aufhielt? Verstappens Renningenieur Gianpiero Lambiase verrät, was dahintersteckte …",
+   "url": "https://www.formel1.de/nc/150316",
+   "date": "2026-12-12T17:44:04.000Z",
+   "source": "Formel1.de",
+   "sourceId": "formel1de",
+   "lang": "de",
+   "drivers": [
+    "antonelli",
+    "hadjar"
+   ],
+   "teams": [
+    "red_bull"
+   ],
+   "team": "red_bull",
+   "category": "News",
+   "firstSeen": "2026-12-12T19:44:16.142Z"
+  },
+  {
+   "title": "FIA-Gala in Shanghai: Wolff schenkt dem FIA-Präsidenten gebrauchten Kolben!",
+   "summary": "Toto Wolff schenkt dem FIA-Präsidenten einen gebrauchten Kolben, Kimi Antonelli widmet seinen ersten WM-Pokal der Familie, und Max Verstappen fehlt in China",
+   "url": "https://www.formel1.de/nc/150315",
+   "date": "2026-12-12T15:38:00.000Z",
+   "source": "Formel1.de",
+   "sourceId": "formel1de",
+   "lang": "de",
+   "drivers": [
+    "antonelli",
+    "max_verstappen"
+   ],
+   "teams": [],
+   "team": "mercedes",
+   "category": "Regeln",
+   "firstSeen": "2026-12-12T19:44:16.142Z"
+  },
+  {
+   "title": "RTL und Sky offenbar vor Formel-1-Aus: Kommt jetzt Apple?",
+   "summary": "RTL und Sky ziehen sich laut Bild aus den Verhandlungen um die deutschen Formel-1-Rechte ab 2028 zurück - Warum Apple als möglicher Nachfolger naheliegt",
+   "url": "https://www.formel1.de/nc/150314",
+   "date": "2026-12-12T15:13:00.000Z",
+   "source": "Formel1.de",
+   "sourceId": "formel1de",
+   "lang": "de",
+   "drivers": [],
+   "teams": [],
+   "team": null,
+   "category": "Transfer",
+   "firstSeen": "2026-12-12T19:44:16.142Z"
+  },
+  {
+   "title": "McLaren akzeptiert FIA-Entscheidung, stellt aber zwei entscheidende Fragen",
+   "summary": "Warum das McLaren-Team mit der FIA-Entscheidung nach dem Grand Prix von Abu Dhabi nicht zufrieden ist und auf einen Fall mit Isack Hadjar verweist",
+   "url": "https://www.formel1.de/nc/150313",
+   "date": "2026-12-12T11:42:13.000Z",
+   "source": "Formel1.de",
+   "sourceId": "formel1de",
+   "lang": "de",
+   "drivers": [
+    "hadjar"
+   ],
+   "teams": [
+    "mclaren"
+   ],
+   "team": "mclaren",
+   "category": "Regeln",
+   "firstSeen": "2026-12-12T19:44:16.142Z"
+  },
+  {
+   "title": "Haas: Wie ein Experiment für 2027 im WM-Kampf gegen Audi half",
+   "summary": "Eigentlich war der neue Drehflügel von Haas nur ein Prototyp für 2027, doch er funktionierte auf Anhieb so gut, dass er noch 2026 zum Renneinsatz kam",
+   "url": "https://www.formel1.de/nc/150312",
+   "date": "2026-12-12T10:40:46.000Z",
+   "source": "Formel1.de",
+   "sourceId": "formel1de",
+   "lang": "de",
+   "drivers": [],
+   "teams": [
+    "haas",
+    "audi"
+   ],
+   "team": "haas",
+   "category": "News",
+   "firstSeen": "2026-12-12T19:44:16.142Z"
+  },
+  {
+   "title": "FIA will Kartsport revolutionieren: Neues Rennkart zum halben Preis",
+   "summary": "Mit einem Rennkart für 3.000 bis 4.000 Euro will die FIA den Einstieg in den Motorsport erschwinglicher machen - Auch bei den Altersgrenzen gibt es neue Regeln",
+   "url": "https://www.formel1.de/nc/150311",
+   "date": "2026-12-12T09:34:36.000Z",
+   "source": "Formel1.de",
+   "sourceId": "formel1de",
+   "lang": "de",
+   "drivers": [],
+   "teams": [],
+   "team": null,
+   "category": "Regeln",
+   "firstSeen": "2026-12-12T19:44:16.142Z"
+  },
+  {
+   "title": "FIA-Entscheidung: McLaren scheitert mit Antrag, Red Bull bleibt WM-Dritter",
+   "summary": "McLaren erleidet im Kampf um Platz 3 in der Konstrukteurs-WM eine Niederlage: Warum die FIA den Antrag zwar als zulässig erachtet, ihm aber nicht stattgibt",
+   "url": "https://www.formel1.de/nc/150310",
+   "date": "2026-12-12T08:57:00.000Z",
+   "source": "Formel1.de",
+   "sourceId": "formel1de",
+   "lang": "de",
+   "drivers": [],
+   "teams": [
+    "red_bull",
+    "mclaren"
+   ],
+   "team": "red_bull",
+   "category": "Regeln",
+   "firstSeen": "2026-12-12T19:44:16.142Z"
+  },
+  {
+   "title": "Formel-1-Weltmeister Kimi Antonelli begeistert Fans in Kuala Lumpur",
+   "summary": "Kimi Antonelli und George Russell feiern mit Mercedes-Titelsponsor Petronas den Gewinn der Formel-1-WM 2026 und geben dabei auch auf den Strassen Malaysias Gas",
+   "url": "https://www.formel1.de/nc/150309",
+   "date": "2026-12-12T08:45:00.000Z",
+   "source": "Formel1.de",
+   "sourceId": "formel1de",
+   "lang": "de",
+   "drivers": [
+    "antonelli",
+    "russell"
+   ],
+   "teams": [
+    "mercedes"
+   ],
+   "team": "mercedes",
+   "category": "News",
+   "firstSeen": "2026-12-12T19:44:16.142Z"
+  },
+  {
+   "title": "Finanzwende gelungen: FIA präsentiert Rekordgewinn für 2026",
+   "summary": "Die FIA steht finanziell so gut da wie lange nicht mehr - 2026 wird der operative Gewinn erstmals unter der Sulayem-Präsidentschaft zweistellig ausfallen",
+   "url": "https://www.formel1.de/nc/150308",
+   "date": "2026-12-12T08:17:59.000Z",
+   "source": "Formel1.de",
+   "sourceId": "formel1de",
+   "lang": "de",
+   "drivers": [],
+   "teams": [],
+   "team": null,
+   "category": "Regeln",
+   "firstSeen": "2026-12-12T19:44:16.142Z"
+  },
+  {
+   "title": "Formel 1: Die grössten Regeländerungen von 1950 bis 2026",
+   "summary": "Helmpflicht, Verbot des Groundeffects, Nachtankverbot, Halo und die neuen Autos von 2026: Die wichtigsten Regeländerungen der Formel-1-Geschichte in der Übersicht",
+   "url": "https://www.formel1.de/nc/150307",
+   "date": "2026-12-12T07:37:04.000Z",
+   "source": "Formel1.de",
+   "sourceId": "formel1de",
+   "lang": "de",
+   "drivers": [],
+   "teams": [],
+   "team": null,
+   "category": "Regeln",
+   "firstSeen": "2026-12-12T19:44:16.142Z"
+  },
+  {
+   "title": "Kimi Antonelli bekommt WM-Pokal: Die FIA-Gala aus Shanghai im Livestream",
+   "summary": "Mit der FIA-Gala in Shanghai endet das Motorsport-Jahr 2026: Wie die Weltmeister geehrt werden und welche Entscheidungen im Vorfeld anstehen",
+   "url": "https://www.formel1.de/nc/150306",
+   "date": "2026-12-12T05:12:04.000Z",
+   "source": "Formel1.de",
+   "sourceId": "formel1de",
+   "lang": "de",
+   "drivers": [
+    "antonelli"
+   ],
+   "teams": [],
+   "team": "mercedes",
+   "category": "Regeln",
+   "firstSeen": "2026-12-12T19:44:16.142Z"
+  },
   {
    "title": "McLaren sells future 2027 Formula 1 car at auction for over $9m",
    "summary": "McLaren have sold one of their 2027 Formula 1 cars for more than $9m at auction, despite the car not yet being built. We look back at some of the most expensive F1 cars ever sold.",
@@ -26,7 +237,7 @@
    "firstSeen": "2026-12-11T23:39:08.276Z"
   },
   {
-   "title": "Inside the operation to photograph F1’s season finale",
+   "title": "Inside the operation to photograph an F1 season finale",
    "summary": "Getty Images’ Chief Photographer for Formula 1, Clive Rose, reveals the remarkable coordination required to capture the action and celebrations at the Abu Dhabi Grand Prix.",
    "url": "https://www.formula1.com/en/latest/article/time-and-distance-is-everything-inside-the-huge-operation-to-photograph-f1s-season-finale.5QF7QKql0NZlJgiT4T7Q8I",
    "date": "2026-12-11T23:38:08.276Z",
@@ -775,212 +986,6 @@
    "drivers": [],
    "teams": [],
    "team": null,
-   "category": "News",
-   "firstSeen": "2026-12-08T18:39:04.605Z"
-  },
-  {
-   "title": "Win 'encapsulated everything we've been through' – Lambiase",
-   "summary": "Max Verstappen's race engineer Gianpiero Lambiase has reflected on his final race alongside the Dutchman, stating that the Abu Dhabi Grand Prix \"encapsulated everything that we've been through in the last 11 years together\".",
-   "url": "https://www.formula1.com/en/latest/article/encapsulated-everything-that-weve-been-through-lambiase-reflects-on-final-win-with-verstappen.MM8LqGVTMxn5x7LRfNKQo",
-   "date": "2026-12-08T18:35:04.605Z",
-   "source": "Formula1.com",
-   "sourceId": "f1com",
-   "lang": "en",
-   "drivers": [
-    "max_verstappen"
-   ],
-   "teams": [],
-   "team": "red_bull",
-   "category": "Rennen",
-   "firstSeen": "2026-12-08T18:39:04.605Z"
-  },
-  {
-   "title": "Be first in line for F1® The Show tickets with the F1® Unlocked presale",
-   "summary": "Be first in line for F1® The Show tickets with the F1® Unlocked presale",
-   "url": "https://www.formula1.com/en/latest/article/f1-the-show-register-interest.7eHLOETquiwVpriVfhCEP",
-   "date": "2026-12-08T18:34:04.605Z",
-   "source": "Formula1.com",
-   "sourceId": "f1com",
-   "lang": "en",
-   "drivers": [],
-   "teams": [],
-   "team": null,
-   "category": "Business",
-   "firstSeen": "2026-12-08T18:39:04.605Z"
-  },
-  {
-   "title": "F1 The Show – Tickets now on sale for 2027 season launch in Milan",
-   "summary": "Tickets for F1 The Show, which will feature all 22 drivers and 11 teams in a Milan extravaganza, are now on general sale.",
-   "url": "https://www.formula1.com/en/latest/article/f1-the-show-ticket-sale-date-confirmed-for-2027-season-launch-in-milan.70oBli3fXCMXrEFYpC2Qb8",
-   "date": "2026-12-08T18:33:04.605Z",
-   "source": "Formula1.com",
-   "sourceId": "f1com",
-   "lang": "en",
-   "drivers": [],
-   "teams": [],
-   "team": null,
-   "category": "Business",
-   "firstSeen": "2026-12-08T18:39:04.605Z"
-  },
-  {
-   "title": "All the drivers taking part in the Abu Dhabi post-season test",
-   "summary": "The Abu Dhabi Grand Prix might have been the final race of the season, but the action is not quite over in 2026 with one testing day yet to come. Who is driving in F1's post-season Abu Dhabi test?",
-   "url": "https://www.formula1.com/en/latest/article/all-the-drivers-taking-part-in-the-2026-post-season-test-in-abu-dhabi.6UMWwkeE1G8BsX8eXEfWz1",
-   "date": "2026-12-08T18:32:04.605Z",
-   "source": "Formula1.com",
-   "sourceId": "f1com",
-   "lang": "en",
-   "drivers": [],
-   "teams": [],
-   "team": null,
-   "category": "Rennen",
-   "firstSeen": "2026-12-08T18:39:04.605Z"
-  },
-  {
-   "title": "Leclercs ungewöhnlicher Ferrari-Plan: Dafür zieht seine Familie nach Maranello",
-   "summary": "Nach der Geburt seiner Tochter Bianca beginnt für Charles Leclerc ein neuer Lebensabschnitt: Seine Winterpause bei Ferrari soll deshalb anders aussehen",
-   "url": "https://www.formel1.de/nc/150278",
-   "date": "2026-12-08T18:29:04.000Z",
-   "source": "Formel1.de",
-   "sourceId": "formel1de",
-   "lang": "de",
-   "drivers": [
-    "leclerc"
-   ],
-   "teams": [
-    "ferrari"
-   ],
-   "team": "ferrari",
-   "category": "News",
-   "firstSeen": "2026-12-08T18:39:04.605Z"
-  },
-  {
-   "title": "Wähle jetzt Deinen Motorsport-Moment des Jahres 2026",
-   "summary": "Ab sofort kannst Du beim Fan-Voting der Autosport Awards Deinen Sieger für den \"Moment of the Year Award\" wählen - präsentiert vom Bahrain International Circuit",
-   "url": "https://www.formel1.de/nc/150277",
-   "date": "2026-12-08T15:00:00.000Z",
-   "source": "Formel1.de",
-   "sourceId": "formel1de",
-   "lang": "de",
-   "drivers": [],
-   "teams": [],
-   "team": null,
-   "category": "News",
-   "firstSeen": "2026-12-08T18:39:04.605Z"
-  },
-  {
-   "title": "Probleme bei Ferrari: Was beim letzten Formel-1-Test 2026 passierte",
-   "summary": "Beim letzten Formel-1-Test 2026 in Abu Dhabi sammeln die Teams wichtige Reifendaten für die Saison 2027: Isack Hadjar mit Bestzeit, Ferrari mit Problemen",
-   "url": "https://www.formel1.de/nc/150276",
-   "date": "2026-12-08T14:43:00.000Z",
-   "source": "Formel1.de",
-   "sourceId": "formel1de",
-   "lang": "de",
-   "drivers": [
-    "hadjar"
-   ],
-   "teams": [
-    "ferrari"
-   ],
-   "team": "ferrari",
-   "category": "News",
-   "firstSeen": "2026-12-08T18:39:04.605Z"
-  },
-  {
-   "title": "\"Alten Kerl losgeworden\": So reagiert Helmut Marko auf die Hamilton-Kritik",
-   "summary": "Nach der Poleposition von Isack Hadjar konnte sich Lewis Hamilton einen Seitenhieb gegen Helmut Marko nicht verkneifen, auf den der Österreicher jetzt reagiert",
-   "url": "https://www.formel1.de/nc/150275",
-   "date": "2026-12-08T13:25:28.000Z",
-   "source": "Formel1.de",
-   "sourceId": "formel1de",
-   "lang": "de",
-   "drivers": [
-    "hamilton",
-    "hadjar"
-   ],
-   "teams": [],
-   "team": "ferrari",
-   "category": "News",
-   "firstSeen": "2026-12-08T18:39:04.605Z"
-  },
-  {
-   "title": "Offiziell: Tochter von F1-Weltmeister fährt 2027 für McLaren in der F1 Academy",
-   "summary": "Die 16-jährige Ella Häkkinen geht 2027 in der F1 Academy an den Start und wird dort wie einst ihr Vater Mika in der Formel 1 für McLaren fahren",
-   "url": "https://www.formel1.de/nc/150274",
-   "date": "2026-12-08T11:10:52.000Z",
-   "source": "Formel1.de",
-   "sourceId": "formel1de",
-   "lang": "de",
-   "drivers": [],
-   "teams": [
-    "mclaren"
-   ],
-   "team": "mclaren",
-   "category": "News",
-   "firstSeen": "2026-12-08T18:39:04.605Z"
-  },
-  {
-   "title": "Nervenflattern am Piastri-Funk: \"Hör auf, mir nutzlosen Scheiss zu sagen\"",
-   "summary": "Protokoll enthüllt McLarens dramatische Schlussphase in Abu Dhabi: Als Verstappen im Rückspiegel immer grösser wurde, verlor Piastri am Boxenfunk die Geduld",
-   "url": "https://www.formel1.de/nc/150273",
-   "date": "2026-12-08T10:46:29.000Z",
-   "source": "Formel1.de",
-   "sourceId": "formel1de",
-   "lang": "de",
-   "drivers": [
-    "piastri",
-    "max_verstappen"
-   ],
-   "teams": [],
-   "team": "mclaren",
-   "category": "News",
-   "firstSeen": "2026-12-08T18:39:04.605Z"
-  },
-  {
-   "title": "Nico Hülkenberg: Die Szene, die seinen Chef an Walter Röhrl erinnert",
-   "summary": "Nico Hülkenberg erinnerte seinen Chef beim Grand Prix von Abu Dhabi an Rallye-Legende Walter Röhrl - Warum Audi die Kritik am Deutschen nicht versteht",
-   "url": "https://www.formel1.de/nc/150272",
-   "date": "2026-12-08T08:21:38.000Z",
-   "source": "Formel1.de",
-   "sourceId": "formel1de",
-   "lang": "de",
-   "drivers": [
-    "hulkenberg"
-   ],
-   "teams": [
-    "audi"
-   ],
-   "team": "audi",
-   "category": "Rennen",
-   "firstSeen": "2026-12-08T18:39:04.605Z"
-  },
-  {
-   "title": "TV-Quoten Abu Dhabi: So viele Zuschauer sahen das F1-Finale 2026",
-   "summary": "Deutlich weniger Zuschauer als 2025 bei Sky und im österreichischen Fernsehen: Wie die TV-Bilanz zum Formel-1-Saisonfinale 2026 in Abu Dhabi ausfällt",
-   "url": "https://www.formel1.de/nc/150271",
-   "date": "2026-12-08T08:11:38.000Z",
-   "source": "Formel1.de",
-   "sourceId": "formel1de",
-   "lang": "de",
-   "drivers": [],
-   "teams": [],
-   "team": null,
-   "category": "Business",
-   "firstSeen": "2026-12-08T18:39:04.605Z"
-  },
-  {
-   "title": "Kurios: Formel-1-Pilot signiert auf einer Jacht eine Vier-Millionen-Dollar-Uhr",
-   "summary": "Oliver Bearman wurde auf einer Jacht in Abu Dhabi um ein ungewöhnliches Autogramm gebeten - Objekt seiner Unterschrift ist mehrere Millionen Dollar wert",
-   "url": "https://www.formel1.de/nc/150270",
-   "date": "2026-12-08T07:18:04.000Z",
-   "source": "Formel1.de",
-   "sourceId": "formel1de",
-   "lang": "de",
-   "drivers": [
-    "bearman"
-   ],
-   "teams": [],
-   "team": "haas",
    "category": "News",
    "firstSeen": "2026-12-08T18:39:04.605Z"
   }
