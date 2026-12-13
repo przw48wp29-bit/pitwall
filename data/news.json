@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-12T19:44:16.160Z",
+ "updatedAt": "2026-12-13T08:40:52.875Z",
  "feeds": {
   "formel1de": {
    "ok": true
@@ -9,6 +9,24 @@
   }
  },
  "items": [
+  {
+   "title": "Formel-1-Experte warnt Ferrari: Lewis Hamilton untergräbt Frederic Vasseur",
+   "summary": "Wie gross ist die interne Unruhe bei Ferrari? Während Timo Glock Probleme sieht, gibt sich Frederic Vasseur auch im Hinblick auf seine eigene Zukunft ganz entspannt",
+   "url": "https://www.formel1.de/nc/150317",
+   "date": "2026-12-13T06:02:04.000Z",
+   "source": "Formel1.de",
+   "sourceId": "formel1de",
+   "lang": "de",
+   "drivers": [
+    "hamilton"
+   ],
+   "teams": [
+    "ferrari"
+   ],
+   "team": "ferrari",
+   "category": "News",
+   "firstSeen": "2026-12-13T08:40:52.835Z"
+  },
   {
    "title": "What struck me most about Antonelli just hours after his title win",
    "summary": "F1 TV analyst and IndyCar race winner James Hinchcliffe sat down to interview Kimi Antonelli just a few hours after he clinched the World Championship in Mexico City.",
@@ -973,20 +991,6 @@
    ],
    "team": "mclaren",
    "category": "Transfer",
-   "firstSeen": "2026-12-08T18:39:04.605Z"
-  },
-  {
-   "title": "Check out the best images from the Abu Dhabi post-season test",
-   "summary": "The Abu Dhabi post-season test completes the 2026 campaign, with a mix of full-time drivers and fresh faces taking to the Yas Marina Circuit.",
-   "url": "https://www.formula1.com/en/latest/article/gallery-check-out-the-best-images-as-drivers-hit-the-track-for-abu-dhabi-post-season-test.01fY724VcrrZyLLXmQGfxA",
-   "date": "2026-12-08T18:36:04.605Z",
-   "source": "Formula1.com",
-   "sourceId": "f1com",
-   "lang": "en",
-   "drivers": [],
-   "teams": [],
-   "team": null,
-   "category": "News",
    "firstSeen": "2026-12-08T18:39:04.605Z"
   }
  ]
