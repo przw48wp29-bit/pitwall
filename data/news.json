@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-13T08:40:52.875Z",
+ "updatedAt": "2026-12-14T01:57:51.055Z",
  "feeds": {
   "formel1de": {
    "ok": true
@@ -9,6 +9,98 @@
   }
  },
  "items": [
+  {
+   "title": "'This is just the beginning' – Antonelli collects F1 title trophy",
+   "summary": "Kimi Antonelli and Mercedes were officially crowned the 2026 Formula 1 World Champions as they collected their trophies at the FIA Awards in Shanghai.",
+   "url": "https://www.formula1.com/en/latest/article/this-is-just-the-beginning-antonelli-reflects-on-historic-title-triumph-as-he-receives-world-championship-trophy-at-fia-awards.2Rs13ay4pwKZsEFtaO7ndg",
+   "date": "2026-12-14T01:57:50.962Z",
+   "source": "Formula1.com",
+   "sourceId": "f1com",
+   "lang": "en",
+   "drivers": [
+    "antonelli"
+   ],
+   "teams": [
+    "mercedes"
+   ],
+   "team": "mercedes",
+   "category": "Regeln",
+   "firstSeen": "2026-12-14T01:57:50.962Z"
+  },
+  {
+   "title": "The 5 teams who could win the 2027 F1 title",
+   "summary": "We take a look at which teams are most likely to be celebrating winning the team title in 2027.",
+   "url": "https://www.formula1.com/en/latest/article/the-5-teams-who-are-most-likely-to-win-the-2027-constructors-championship-title.tCHovqkk5X6NNEOPvB0ae",
+   "date": "2026-12-14T01:56:50.962Z",
+   "source": "Formula1.com",
+   "sourceId": "f1com",
+   "lang": "en",
+   "drivers": [],
+   "teams": [],
+   "team": null,
+   "category": "Rennen",
+   "firstSeen": "2026-12-14T01:57:50.962Z"
+  },
+  {
+   "title": "\"Mittlerweile schon fast peinlich\": Villeneuve kritisiert Formel-1-Regeln",
+   "summary": "Ex-Weltmeister Jacques Villeneuve hinterfragt die Konsistenz der FIA-Entscheidungen und zieht einen Vergleich mit einer Situation beim Grand Prix von Miami",
+   "url": "https://www.formel1.de/nc/150321",
+   "date": "2026-12-13T18:01:05.000Z",
+   "source": "Formel1.de",
+   "sourceId": "formel1de",
+   "lang": "de",
+   "drivers": [],
+   "teams": [],
+   "team": null,
+   "category": "Regeln",
+   "firstSeen": "2026-12-14T01:57:50.962Z"
+  },
+  {
+   "title": "Formel-1-Winterpause: Was die Teams dürfen - und was verboten ist",
+   "summary": "Neun Tage lang müssen die Formel-1-Teams über Weihnachten und Neujahr ihre Entwicklungsarbeit einstellen: Was das FIA-Reglement erlaubt und verbietet",
+   "url": "https://www.formel1.de/nc/150320",
+   "date": "2026-12-13T15:21:05.000Z",
+   "source": "Formel1.de",
+   "sourceId": "formel1de",
+   "lang": "de",
+   "drivers": [],
+   "teams": [],
+   "team": null,
+   "category": "Regeln",
+   "firstSeen": "2026-12-14T01:57:50.962Z"
+  },
+  {
+   "title": "V8-Rückkehr: Experte warnt vor neuer \"Schumacher-Ära\" in der Formel 1",
+   "summary": "Alexander Wurz erklärt, warum die Einführung von V8-Motoren nicht automatisch eine bessere Formel 1 bedeutet - Das komplette Reglement muss passen",
+   "url": "https://www.formel1.de/nc/150319",
+   "date": "2026-12-13T12:45:04.000Z",
+   "source": "Formel1.de",
+   "sourceId": "formel1de",
+   "lang": "de",
+   "drivers": [],
+   "teams": [],
+   "team": null,
+   "category": "Regeln",
+   "firstSeen": "2026-12-14T01:57:50.962Z"
+  },
+  {
+   "title": "Sergio Perez: Warum Red Bull 2027 \"definitiv\" der WM-Favorit sein wird",
+   "summary": "Sergio Perez denkt, dass sein Ex-Arbeitgeber Red Bull als Favorit in die Saison 2027 gehen wird - Die Bullen gewannen Ende 2026 mehr Rennen als jedes andere Team",
+   "url": "https://www.formel1.de/nc/150318",
+   "date": "2026-12-13T09:33:05.000Z",
+   "source": "Formel1.de",
+   "sourceId": "formel1de",
+   "lang": "de",
+   "drivers": [
+    "perez"
+   ],
+   "teams": [
+    "red_bull"
+   ],
+   "team": "red_bull",
+   "category": "Rennen",
+   "firstSeen": "2026-12-14T01:57:50.962Z"
+  },
   {
    "title": "Formel-1-Experte warnt Ferrari: Lewis Hamilton untergräbt Frederic Vasseur",
    "summary": "Wie gross ist die interne Unruhe bei Ferrari? Während Timo Glock Probleme sieht, gibt sich Frederic Vasseur auch im Hinblick auf seine eigene Zukunft ganz entspannt",
@@ -894,104 +986,6 @@
    "team": "aston_martin",
    "category": "News",
    "firstSeen": "2026-12-09T21:12:59.588Z"
-  },
-  {
-   "title": "Formel 1 in Miami: Dieser Grand Prix soll wie der Super Bowl werden",
-   "summary": "Der Grand Prix von Miami soll weit über das eigentliche Rennen hinauswachsen: Für 2027 wird unter anderem der Beach Club um 55 Prozent vergrössert",
-   "url": "https://www.formel1.de/nc/150280",
-   "date": "2026-12-09T06:03:04.000Z",
-   "source": "Formel1.de",
-   "sourceId": "formel1de",
-   "lang": "de",
-   "drivers": [],
-   "teams": [],
-   "team": null,
-   "category": "Rennen",
-   "firstSeen": "2026-12-09T21:12:59.588Z"
-  },
-  {
-   "title": "McLaren lodge petition against Norris’ Abu Dhabi penalty",
-   "summary": "",
-   "url": "https://www.formula1.com/en/latest/article/mclaren-lodge-petition-against-norris-abu-dhabi-penalty.3aV6ewbzlCR1oqwJTaPZOK",
-   "date": "2026-12-09T04:49:57.110Z",
-   "source": "Formula1.com",
-   "sourceId": "f1com",
-   "lang": "en",
-   "drivers": [
-    "norris"
-   ],
-   "teams": [
-    "mclaren"
-   ],
-   "team": "mclaren",
-   "category": "Regeln",
-   "firstSeen": "2026-12-09T04:49:57.110Z"
-  },
-  {
-   "title": "Kampf um P3: McLaren beantragt Überprüfung der Norris-Strafe!",
-   "summary": "McLaren hat einen offiziellen Antrag bei der FIA gestellt und lässt die Strafe gegen Lando Norris in Abu Dhabi überprüfen - Es geht um den dritten Platz in der WM",
-   "url": "https://www.formel1.de/nc/150279",
-   "date": "2026-12-08T20:25:16.000Z",
-   "source": "Formel1.de",
-   "sourceId": "formel1de",
-   "lang": "de",
-   "drivers": [
-    "norris"
-   ],
-   "teams": [
-    "mclaren"
-   ],
-   "team": "mclaren",
-   "category": "Regeln",
-   "firstSeen": "2026-12-09T04:49:57.110Z"
-  },
-  {
-   "title": "Who impressed our Power Rankings judges in Abu Dhabi?",
-   "summary": "Max Verstappen delivered one of the drives of his glittering F1 career by charging to victory at the Abu Dhabi Grand Prix, ending his working relationship with long-time race engineer Gianpiero Lambiase in style. But who else impressed our Power Rankings judges? Check out the latest scores and overall leaderboard below",
-   "url": "https://www.formula1.com/en/latest/article/power-rankings-who-impressed-our-judges-at-the-abu-dhabi-grand-prix.76Mn0CcMZFQKmHQw5qvMzA",
-   "date": "2026-12-08T18:39:04.605Z",
-   "source": "Formula1.com",
-   "sourceId": "f1com",
-   "lang": "en",
-   "drivers": [
-    "max_verstappen"
-   ],
-   "teams": [],
-   "team": "red_bull",
-   "category": "Rennen",
-   "firstSeen": "2026-12-08T18:39:04.605Z"
-  },
-  {
-   "title": "Hadjar fastest as F1 season concludes with Abu Dhabi test",
-   "summary": "The curtain came down on the final running of the 2026 season with Isack Hadjar setting the pace in the post-season test in Abu Dhabi.",
-   "url": "https://www.formula1.com/en/latest/article/hadjar-fastest-for-red-bull-as-f1-season-concludes-with-abu-dhabi-test.6fp3zS6IW1BTDPc4oakenw",
-   "date": "2026-12-08T18:38:04.605Z",
-   "source": "Formula1.com",
-   "sourceId": "f1com",
-   "lang": "en",
-   "drivers": [
-    "hadjar"
-   ],
-   "teams": [],
-   "team": "red_bull",
-   "category": "News",
-   "firstSeen": "2026-12-08T18:39:04.605Z"
-  },
-  {
-   "title": "McLaren sign Ella Hakkinen for 2027 F1 ACADEMY season",
-   "summary": "Ella Hakkinen, daughter of two-time World Champion Mika Hakkinen, is set to join the 2027 F1 ACADEMY grid with McLaren.",
-   "url": "https://www.formula1.com/en/latest/article/mclaren-sign-ella-hakkinen-for-2027-f1-academy-season.5DBykucmhtpcI73dFNKKgv",
-   "date": "2026-12-08T18:37:04.605Z",
-   "source": "Formula1.com",
-   "sourceId": "f1com",
-   "lang": "en",
-   "drivers": [],
-   "teams": [
-    "mclaren"
-   ],
-   "team": "mclaren",
-   "category": "Transfer",
-   "firstSeen": "2026-12-08T18:39:04.605Z"
   }
  ]
 }
