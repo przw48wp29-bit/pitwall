@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-14T21:00:13.212Z",
+ "updatedAt": "2026-12-15T16:03:25.110Z",
  "feeds": {
   "formel1de": {
    "ok": true
@@ -9,6 +9,239 @@
   }
  },
  "items": [
+  {
+   "title": "Williams announce 2027 season launch and livery reveal date",
+   "summary": "Williams have become the first team to confirm a date for their livery reveal ahead of the 2027 season.",
+   "url": "https://www.formula1.com/en/latest/article/williams-announce-2027-season-launch-and-livery-reveal-date.LNfEmk6vVetEm3hsBmtfK",
+   "date": "2026-12-15T16:03:25.098Z",
+   "source": "Formula1.com",
+   "sourceId": "f1com",
+   "lang": "en",
+   "drivers": [],
+   "teams": [
+    "williams"
+   ],
+   "team": "williams",
+   "category": "News",
+   "firstSeen": "2026-12-15T16:03:25.098Z"
+  },
+  {
+   "title": "Hamilton shares heartfelt reaction as Vasseur leaves Ferrari",
+   "summary": "Lewis Hamilton took to social media to express his gratitude for the support Fred Vasseur offered throughout his motorsport journey.",
+   "url": "https://www.formula1.com/en/latest/article/sharing-this-chapter-has-meant-a-lot-hamilton-shares-heartfelt-reaction-as-vasseur-leaves-ferrari.2dPD1GIhromY2zogaUtYtJ",
+   "date": "2026-12-15T16:02:25.098Z",
+   "source": "Formula1.com",
+   "sourceId": "f1com",
+   "lang": "en",
+   "drivers": [
+    "hamilton"
+   ],
+   "teams": [
+    "ferrari"
+   ],
+   "team": "ferrari",
+   "category": "News",
+   "firstSeen": "2026-12-15T16:03:25.098Z"
+  },
+  {
+   "title": "How Antonelli’s season compares to other young champions'",
+   "summary": "F1.com crunches the numbers to see how Kimi Antonelli's 2026 season – one in which he became the sport's youngest-ever World Champion – matches up to those who came before him.",
+   "url": "https://www.formula1.com/en/latest/article/in-numbers-how-antonellis-title-winning-season-compares-to-the-other-youngest-world-champions.7vH5emPpdMZZLJhNOkY8aD",
+   "date": "2026-12-15T16:01:25.098Z",
+   "source": "Formula1.com",
+   "sourceId": "f1com",
+   "lang": "en",
+   "drivers": [
+    "antonelli"
+   ],
+   "teams": [],
+   "team": "mercedes",
+   "category": "News",
+   "firstSeen": "2026-12-15T16:03:25.098Z"
+  },
+  {
+   "title": "2026 has been ‘toughest’ season as Williams boss – Vowles",
+   "summary": "James Vowles has reflected on the struggles he faced at the helm of Williams over the 2026 season.",
+   "url": "https://www.formula1.com/en/latest/article/vowles-concedes-2026-has-been-toughest-season-as-williams-boss-after-shocking-year.6hQ0oe7Q2Sf4h9b9jlRDvU",
+   "date": "2026-12-15T16:00:25.098Z",
+   "source": "Formula1.com",
+   "sourceId": "f1com",
+   "lang": "en",
+   "drivers": [],
+   "teams": [
+    "williams"
+   ],
+   "team": "williams",
+   "category": "News",
+   "firstSeen": "2026-12-15T16:03:25.098Z"
+  },
+  {
+   "title": "Exklusiv: Lando Norris blickt auf sein Weltmeisterjahr zurück",
+   "summary": "Im exklusiven Gespräch am Schauplatz des grössten Triumphs seiner Karriere reflektiert Lando Norris die turbulenten zwölf Monate als Formel-1-Weltmeister",
+   "url": "https://www.formel1.de/nc/150342",
+   "date": "2026-12-15T15:47:05.000Z",
+   "source": "Formel1.de",
+   "sourceId": "formel1de",
+   "lang": "de",
+   "drivers": [
+    "norris"
+   ],
+   "teams": [],
+   "team": "mclaren",
+   "category": "News",
+   "firstSeen": "2026-12-15T16:03:25.098Z"
+  },
+  {
+   "title": "Lewis Hamilton veröffentlicht Statement zum Abschied von Frederic Vasseur",
+   "summary": "Lewis Hamilton hat nach dem Rücktritt von Frederic Vasseur ein Statement in den sozialen Medien veröffentlicht und dem Franzosen für die gemeinsame Zeit gedankt",
+   "url": "https://www.formel1.de/nc/150341",
+   "date": "2026-12-15T14:34:06.000Z",
+   "source": "Formel1.de",
+   "sourceId": "formel1de",
+   "lang": "de",
+   "drivers": [
+    "hamilton"
+   ],
+   "teams": [],
+   "team": "ferrari",
+   "category": "News",
+   "firstSeen": "2026-12-15T16:03:25.098Z"
+  },
+  {
+   "title": "McLaren-Boss Stella: Warum Oscar Piastri 2026 zum Podeststürmer wurde",
+   "summary": "McLaren-Teamchef Andrea Stella führt die drei Podiumsplätze in Folge zum Saisonende 2026 auf Oscar Piastris technische und persönliche Anpassungen zurück",
+   "url": "https://www.formel1.de/nc/150340",
+   "date": "2026-12-15T14:12:04.000Z",
+   "source": "Formel1.de",
+   "sourceId": "formel1de",
+   "lang": "de",
+   "drivers": [
+    "piastri"
+   ],
+   "teams": [
+    "mclaren"
+   ],
+   "team": "mclaren",
+   "category": "News",
+   "firstSeen": "2026-12-15T16:03:25.098Z"
+  },
+  {
+   "title": "Kritik an George Russell: War er zu \"nett\" gegen Kimi Antonelli?",
+   "summary": "Jacques Villeneuve spricht über das Mercedes-Duell in diesem Jahr und erklärt, warum es George Russell verpasst hat, sich in eine bessere Position zu bringen",
+   "url": "https://www.formel1.de/nc/150339",
+   "date": "2026-12-15T12:37:04.000Z",
+   "source": "Formel1.de",
+   "sourceId": "formel1de",
+   "lang": "de",
+   "drivers": [
+    "russell",
+    "antonelli"
+   ],
+   "teams": [
+    "mercedes"
+   ],
+   "team": "mercedes",
+   "category": "News",
+   "firstSeen": "2026-12-15T16:03:25.098Z"
+  },
+  {
+   "title": "Ein Jahr voller Highlights: Das erwartet Besucher 2027 am Hockenheimring",
+   "summary": "Der Eventkalender 2027 am Hockenheimring: DTM, 40 Jahre NitrOlympX, Jim Clark Revival und Festival-Highlights. Alle Infos und Termine hier!",
+   "url": "https://www.formel1.de/nc/150338",
+   "date": "2026-12-15T12:22:19.000Z",
+   "source": "Formel1.de",
+   "sourceId": "formel1de",
+   "lang": "de",
+   "drivers": [],
+   "teams": [],
+   "team": null,
+   "category": "News",
+   "firstSeen": "2026-12-15T16:03:25.098Z"
+  },
+  {
+   "title": "Max Verstappen: F1-Rücktrittsgedanken nach Marquez-Paukenschlag",
+   "summary": "Nach Marc Marquez' plötzlichem MotoGP-Rücktritt spricht Max Verstappen über sein eigenes Karriereende - Und einen möglichen GT-Einsatz",
+   "url": "https://www.formel1.de/nc/150337",
+   "date": "2026-12-15T11:17:04.000Z",
+   "source": "Formel1.de",
+   "sourceId": "formel1de",
+   "lang": "de",
+   "drivers": [
+    "max_verstappen"
+   ],
+   "teams": [],
+   "team": "red_bull",
+   "category": "News",
+   "firstSeen": "2026-12-15T16:03:25.098Z"
+  },
+  {
+   "title": "\"War ziemlich gemein\": Warum Isack Hadjar seine Funk-Wut bereut",
+   "summary": "Isack Hadjar bereut seine hitzigen Funksprüche aus dem Vorjahr - Der Red-Bull-Pilot gibt ehrlich zu, seinen Ex-Ingenieur verletzt zu haben",
+   "url": "https://www.formel1.de/nc/150336",
+   "date": "2026-12-15T10:06:04.000Z",
+   "source": "Formel1.de",
+   "sourceId": "formel1de",
+   "lang": "de",
+   "drivers": [
+    "hadjar"
+   ],
+   "teams": [
+    "red_bull"
+   ],
+   "team": "red_bull",
+   "category": "News",
+   "firstSeen": "2026-12-15T16:03:25.098Z"
+  },
+  {
+   "title": "Zu viele Pannen: Zuverlässigkeit hat für Audi 2027 oberste Priorität",
+   "summary": "Audi-Teamchef Mattia Binotto fordert für das zweite Formel-1-Jahr eine höhere Zuverlässigkeit und erklärt, warum es 2027 keine Ausreden mehr geben darf",
+   "url": "https://www.formel1.de/nc/150335",
+   "date": "2026-12-15T08:43:59.000Z",
+   "source": "Formel1.de",
+   "sourceId": "formel1de",
+   "lang": "de",
+   "drivers": [],
+   "teams": [
+    "audi"
+   ],
+   "team": "audi",
+   "category": "News",
+   "firstSeen": "2026-12-15T16:03:25.098Z"
+  },
+  {
+   "title": "Ist Frederic Vasseur bei Ferrari über Lewis Hamilton gestolpert?",
+   "summary": "Formel-1-Experte Ralf Schumacher glaubt, dass bei Ferrari intern ein Machtkampf entstanden ist, den Ex-Teamchef Frederic Vasseur gegen Lewis Hamilton verloren hat",
+   "url": "https://www.formel1.de/nc/150334",
+   "date": "2026-12-15T07:12:38.000Z",
+   "source": "Formel1.de",
+   "sourceId": "formel1de",
+   "lang": "de",
+   "drivers": [
+    "hamilton"
+   ],
+   "teams": [
+    "ferrari"
+   ],
+   "team": "ferrari",
+   "category": "News",
+   "firstSeen": "2026-12-15T16:03:25.098Z"
+  },
+  {
+   "title": "Strukturkrise bei Ferrari: Warum ein neuer Teamchef nicht alle Probleme löst",
+   "summary": "Kommentar: Nach dem Aus von Teamchef Vasseur steht Ferrari vor einem Neustart, doch die Probleme sitzen nicht am Chefsessel, meint Redakteur Roberto Chinchero",
+   "url": "https://www.formel1.de/nc/150333",
+   "date": "2026-12-15T05:34:04.000Z",
+   "source": "Formel1.de",
+   "sourceId": "formel1de",
+   "lang": "de",
+   "drivers": [],
+   "teams": [
+    "ferrari"
+   ],
+   "team": "ferrari",
+   "category": "News",
+   "firstSeen": "2026-12-15T16:03:25.098Z"
+  },
   {
    "title": "6 Winners and 5 Losers from the 2026 season",
    "summary": "As the dust settles on a memorable 2026 season, which featured a range of emotions for drivers and teams up and down the grid, we pick our winners and losers …",
@@ -741,239 +974,6 @@
    "team": null,
    "category": "News",
    "firstSeen": "2026-12-11T23:39:08.276Z"
-  },
-  {
-   "title": "Charles Leclerc: Formel-1-Autos sollten sich 2027 \"etwas natürlicher\" anfühlen",
-   "summary": "Charles Leclerc freut sich bereits auf die neuen Formel-1-Autos 2027 - Durch die geplanten Änderungen soll sich das Fahren wieder etwas natürlicher anfühlen",
-   "url": "https://www.formel1.de/nc/150302",
-   "date": "2026-12-11T12:27:04.000Z",
-   "source": "Formel1.de",
-   "sourceId": "formel1de",
-   "lang": "de",
-   "drivers": [
-    "leclerc"
-   ],
-   "teams": [],
-   "team": "ferrari",
-   "category": "News",
-   "firstSeen": "2026-12-11T23:39:08.276Z"
-  },
-  {
-   "title": "Fernando Alonso: Gehöre noch immer zu den Top-3-Fahrern in der Formel 1",
-   "summary": "Fernando Alonso gehört laut eigener Aussage weiterhin zu den absoluten Topfahrern in der Formel 1 - Warum er sich von schlechten Ergebnissen nicht entmutigen lässt",
-   "url": "https://www.formel1.de/nc/150301",
-   "date": "2026-12-11T10:44:04.000Z",
-   "source": "Formel1.de",
-   "sourceId": "formel1de",
-   "lang": "de",
-   "drivers": [
-    "alonso"
-   ],
-   "teams": [],
-   "team": "aston_martin",
-   "category": "News",
-   "firstSeen": "2026-12-11T23:39:08.276Z"
-  },
-  {
-   "title": "V8-Rückkehr: McLaren will weiter mit Mercedes-Motoren fahren",
-   "summary": "Nachdem die Formel 1 den Wechsel zu V8-Motoren ab 2030 offiziell bestätigt hat, zeigt sich Zak Brown überzeugt, dass McLaren weiter Mercedes-Kunde bleiben kann",
-   "url": "https://www.formel1.de/nc/150300",
-   "date": "2026-12-11T08:57:04.000Z",
-   "source": "Formel1.de",
-   "sourceId": "formel1de",
-   "lang": "de",
-   "drivers": [],
-   "teams": [
-    "mercedes",
-    "mclaren"
-   ],
-   "team": "mercedes",
-   "category": "News",
-   "firstSeen": "2026-12-11T23:39:08.276Z"
-  },
-  {
-   "title": "Max Verstappen drohte in Abu Dhabi mit Aufgabe: \"Auto fällt auseinander\"",
-   "summary": "Der Teamfunk enthüllt, dass Max Verstappen mit seinem Red Bull über weite Strecke des Rennens alles andere als happy war - Und sogar abstellen wollte",
-   "url": "https://www.formel1.de/nc/150299",
-   "date": "2026-12-11T07:10:04.000Z",
-   "source": "Formel1.de",
-   "sourceId": "formel1de",
-   "lang": "de",
-   "drivers": [
-    "max_verstappen"
-   ],
-   "teams": [
-    "red_bull"
-   ],
-   "team": "red_bull",
-   "category": "News",
-   "firstSeen": "2026-12-11T23:39:08.276Z"
-  },
-  {
-   "title": "Why Aston Martin turned to Wheatley",
-   "summary": "Aston Martin have appointed Jonathan Wheatley as Team Principal, allowing Adrian Newey to focus on his technical responsibilities. Lawrence Barretto explains why they have made another leadership change following a difficult season.",
-   "url": "https://www.formula1.com/en/latest/article/analysis-why-aston-martin-have-turned-to-jonathan-wheatley-as-their-new-team-principal.6ENO6oDX38R0REYHJJOzoN",
-   "date": "2026-12-11T05:55:50.390Z",
-   "source": "Formula1.com",
-   "sourceId": "f1com",
-   "lang": "en",
-   "drivers": [],
-   "teams": [
-    "aston_martin"
-   ],
-   "team": "aston_martin",
-   "category": "Technik",
-   "firstSeen": "2026-12-11T05:55:50.390Z"
-  },
-  {
-   "title": "Aston Martin announce Wheatley as new Team Principal",
-   "summary": "Jonathan Wheatley is joining Aston Martin as their new Team Principal, with the Silverstone-based outfit making another round of managerial changes after the 2026 season.",
-   "url": "https://www.formula1.com/en/latest/article/aston-martin-announce-wheatley-as-new-team-principal-in-managerial-reshuffle.6H2o0obz0nexXWW5aSGsZV",
-   "date": "2026-12-11T05:54:50.390Z",
-   "source": "Formula1.com",
-   "sourceId": "f1com",
-   "lang": "en",
-   "drivers": [],
-   "teams": [
-    "aston_martin"
-   ],
-   "team": "aston_martin",
-   "category": "News",
-   "firstSeen": "2026-12-11T05:55:50.390Z"
-  },
-  {
-   "title": "F1 The Show Official Watch Party. Tickets Coming Soon",
-   "summary": "F1 The Show Official Watch Party. Tickets Coming Soon",
-   "url": "https://www.formula1.com/en/latest/article/f1-the-show-official-watch-party-tickets-coming-soon.5bE36sVCqwWdGXbhnEchRk",
-   "date": "2026-12-11T05:53:50.390Z",
-   "source": "Formula1.com",
-   "sourceId": "f1com",
-   "lang": "en",
-   "drivers": [],
-   "teams": [],
-   "team": null,
-   "category": "Business",
-   "firstSeen": "2026-12-11T05:55:50.390Z"
-  },
-  {
-   "title": "QUIZ: Can you identify the stars of the 2026 F1 season?",
-   "summary": "",
-   "url": "https://www.formula1.com/en/latest/article/trivia-guess-who.Fe3pVzZy3lzDRL8KvfsDp",
-   "date": "2026-12-11T05:52:50.390Z",
-   "source": "Formula1.com",
-   "sourceId": "f1com",
-   "lang": "en",
-   "drivers": [],
-   "teams": [],
-   "team": null,
-   "category": "News",
-   "firstSeen": "2026-12-11T05:55:50.390Z"
-  },
-  {
-   "title": "The highs and lows of Williams’ season",
-   "summary": "Carlos Sainz and Alex Albon faced a challenging season in 2026, with Williams slipping backwards to a final position of P9.",
-   "url": "https://www.formula1.com/en/latest/article/sainz-picks-out-highlight-of-williams-long-tough-year-as-albon-reflects-on-mentally-demanding-season.2kUTguKuzULbByCPKdfBHc",
-   "date": "2026-12-11T05:51:50.390Z",
-   "source": "Formula1.com",
-   "sourceId": "f1com",
-   "lang": "en",
-   "drivers": [
-    "sainz",
-    "albon"
-   ],
-   "teams": [
-    "williams"
-   ],
-   "team": "williams",
-   "category": "News",
-   "firstSeen": "2026-12-11T05:55:50.390Z"
-  },
-  {
-   "title": "Nordschleife und Co.: Warum Lewis Hamilton aktuell kein Interesse hat",
-   "summary": "Lewis Hamilton wäre grundsätzlich auch an Rennen in anderen Serien interessiert, möchte solche Abenteuer aber erst nach seiner Formel-1-Karriere in Angriff nehmen",
-   "url": "https://www.formel1.de/nc/150298",
-   "date": "2026-12-11T05:11:04.000Z",
-   "source": "Formel1.de",
-   "sourceId": "formel1de",
-   "lang": "de",
-   "drivers": [
-    "hamilton"
-   ],
-   "teams": [],
-   "team": "ferrari",
-   "category": "Rennen",
-   "firstSeen": "2026-12-11T05:55:50.390Z"
-  },
-  {
-   "title": "Was für Aston Martin und Stroll noch wichtiger ist als ein neuer Teamchef",
-   "summary": "Die Wahl von Jonathan Wheatley als Teamchef ergibt sehr viel Sinn, aber darüber hinaus gibt es etwas, das Aston Martin noch dringender braucht: Stabilität und Ruhe",
-   "url": "https://www.formel1.de/nc/150297",
-   "date": "2026-12-10T18:19:42.000Z",
-   "source": "Formel1.de",
-   "sourceId": "formel1de",
-   "lang": "de",
-   "drivers": [
-    "stroll"
-   ],
-   "teams": [
-    "aston_martin"
-   ],
-   "team": "aston_martin",
-   "category": "News",
-   "firstSeen": "2026-12-11T05:55:50.390Z"
-  },
-  {
-   "title": "Offiziell: Jonathan Wheatley löst Newey als Aston-Martin-Teamchef ab",
-   "summary": "Ex-Audi-Teamchef Jonathan Wheatley wechselt 2027 zu Aston Martin - Adrian Newey kann sich wieder auf seine technischen Aufgaben konzentrieren",
-   "url": "https://www.formel1.de/nc/150296",
-   "date": "2026-12-10T16:47:59.000Z",
-   "source": "Formel1.de",
-   "sourceId": "formel1de",
-   "lang": "de",
-   "drivers": [],
-   "teams": [
-    "aston_martin",
-    "audi"
-   ],
-   "team": "aston_martin",
-   "category": "News",
-   "firstSeen": "2026-12-11T05:55:50.390Z"
-  },
-  {
-   "title": "Red Bull vor schwierigem Winter: Das rätselhafte Problem des RB22",
-   "summary": "Max Verstappen klagt seit Monaten über ein ungewöhnliches Verhalten seines Red Bull - Technische Dokumente liefern Hinweise auf die mögliche Ursache des Problems",
-   "url": "https://www.formel1.de/nc/150295",
-   "date": "2026-12-10T15:20:13.000Z",
-   "source": "Formel1.de",
-   "sourceId": "formel1de",
-   "lang": "de",
-   "drivers": [
-    "max_verstappen"
-   ],
-   "teams": [
-    "red_bull"
-   ],
-   "team": "red_bull",
-   "category": "News",
-   "firstSeen": "2026-12-11T05:55:50.390Z"
-  },
-  {
-   "title": "Carlos Sainz: Williams hat Fehler beim 2026er-Auto verstanden",
-   "summary": "Carlos Sainz erklärt, dass das Konzept des neuen Williams für 2027 ein Schritt nach vorne sei - Die Probleme aus dem vergangenen Winter sollen sich nicht wiederholen",
-   "url": "https://www.formel1.de/nc/150294",
-   "date": "2026-12-10T14:21:04.000Z",
-   "source": "Formel1.de",
-   "sourceId": "formel1de",
-   "lang": "de",
-   "drivers": [
-    "sainz"
-   ],
-   "teams": [
-    "williams"
-   ],
-   "team": "williams",
-   "category": "News",
-   "firstSeen": "2026-12-11T05:55:50.390Z"
   }
  ]
 }
