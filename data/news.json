@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-15T16:03:25.110Z",
+ "updatedAt": "2026-12-16T07:42:44.504Z",
  "feeds": {
   "formel1de": {
    "ok": true
@@ -9,6 +9,136 @@
   }
  },
  "items": [
+  {
+   "title": "Which drivers made the overall 2026 Power Rankings list?",
+   "summary": "In an incredible sophomore season, it was Kimi Antonelli who walked away with the 2026 Drivers’ Championship title. But did the Italian also top the Power Rankings table? And who else impressed our judges over the course of the campaign? Check out the final leaderboard below …",
+   "url": "https://www.formula1.com/en/latest/article/power-rankings-who-did-our-judges-rate-as-the-best-driver-of-2026.2WwUH8w58veCle7IYChIuM",
+   "date": "2026-12-16T07:42:44.488Z",
+   "source": "Formula1.com",
+   "sourceId": "f1com",
+   "lang": "en",
+   "drivers": [
+    "antonelli"
+   ],
+   "teams": [],
+   "team": "mercedes",
+   "category": "News",
+   "firstSeen": "2026-12-16T07:42:44.488Z"
+  },
+  {
+   "title": "Remembering Hazel Chapman, F1’s pioneering female team owner",
+   "summary": "F1.com looks back at the incredible story of Hazel Chapman, co-founder of Lotus with husband Colin.",
+   "url": "https://www.formula1.com/en/latest/article/she-wasnt-scared-of-anything-remembering-hazel-chapman-f1s-pioneering-female-team-owner.6hOIYXtr6Cpv7iZcKbtEk2",
+   "date": "2026-12-16T07:41:44.488Z",
+   "source": "Formula1.com",
+   "sourceId": "f1com",
+   "lang": "en",
+   "drivers": [],
+   "teams": [],
+   "team": null,
+   "category": "News",
+   "firstSeen": "2026-12-16T07:42:44.488Z"
+  },
+  {
+   "title": "Red Bull confirm departure of Lambiase as new structure announced",
+   "summary": "Following the departure of Gianpiero Lambiase, best known for his stint as Max Verstappen’s race engineer, Red Bull have unveiled their new racing structure for 2027 and beyond.",
+   "url": "https://www.formula1.com/en/latest/article/red-bull-confirm-departure-of-verstappens-race-engineer-lambiase-as-new-racing-structure-announced.2vRviEoMAm2XpxZmGMkEQH",
+   "date": "2026-12-16T07:40:44.488Z",
+   "source": "Formula1.com",
+   "sourceId": "f1com",
+   "lang": "en",
+   "drivers": [
+    "max_verstappen"
+   ],
+   "teams": [
+    "red_bull"
+   ],
+   "team": "red_bull",
+   "category": "Rennen",
+   "firstSeen": "2026-12-16T07:42:44.488Z"
+  },
+  {
+   "title": "Cadillac-Umbau geht weiter: Hynes und Symonds verlassen das Team",
+   "summary": "Mit Marc Hynes und Pat Symonds verlassen zwei weitere Weggefährten aus der Ära von Ex-Teamchef Graeme Lowdon das Cadillac-Formel-1-Team",
+   "url": "https://www.formel1.de/nc/150347",
+   "date": "2026-12-16T07:20:39.000Z",
+   "source": "Formel1.de",
+   "sourceId": "formel1de",
+   "lang": "de",
+   "drivers": [],
+   "teams": [
+    "cadillac"
+   ],
+   "team": "cadillac",
+   "category": "News",
+   "firstSeen": "2026-12-16T07:42:44.488Z"
+  },
+  {
+   "title": "McLaren gibt Startdatum von Gianpiero Lambiase bekannt",
+   "summary": "Nachdem lange Unklarheit darüber herrschte, steht nun fest, dass Neuzugang Gianpiero Lambiase seine Arbeit bei McLaren am 1. Juli 2027 aufnehmen wird",
+   "url": "https://www.formel1.de/nc/150346",
+   "date": "2026-12-16T06:14:31.000Z",
+   "source": "Formel1.de",
+   "sourceId": "formel1de",
+   "lang": "de",
+   "drivers": [],
+   "teams": [
+    "mclaren"
+   ],
+   "team": "mclaren",
+   "category": "News",
+   "firstSeen": "2026-12-16T07:42:44.488Z"
+  },
+  {
+   "title": "Was Audi-CEO Döllner in der ersten F1-Saison \"besonders beeindruckt\" hat",
+   "summary": "Audi-CEO Gernot Döllner ist \"zufrieden\" mit dem ersten Jahr in der Formel 1 und bekräftigt den Anspruch, 2030 erstmals um die Weltmeisterschaft kämpfen zu wollen",
+   "url": "https://www.formel1.de/nc/150345",
+   "date": "2026-12-16T05:22:04.000Z",
+   "source": "Formel1.de",
+   "sourceId": "formel1de",
+   "lang": "de",
+   "drivers": [],
+   "teams": [
+    "audi"
+   ],
+   "team": "audi",
+   "category": "News",
+   "firstSeen": "2026-12-16T07:42:44.488Z"
+  },
+  {
+   "title": "Teamchef Vasseur geht, aber die grössten Probleme bei Ferrari bleiben bestehen?",
+   "summary": "Ferrari muss einen neuen Teamchef finden: Redakteur Ronald Vording analysiert, wo die Scuderia nach Vasseurs Rücktritt steht - und welche Herausforderungen warten",
+   "url": "https://www.formel1.de/nc/150344",
+   "date": "2026-12-15T18:27:04.000Z",
+   "source": "Formel1.de",
+   "sourceId": "formel1de",
+   "lang": "de",
+   "drivers": [],
+   "teams": [
+    "ferrari"
+   ],
+   "team": "ferrari",
+   "category": "News",
+   "firstSeen": "2026-12-16T07:42:44.488Z"
+  },
+  {
+   "title": "Toto Wolff ahnte schon 2018, dass Kimi Antonelli Weltmeister werden kann",
+   "summary": "Mercedes-Teamchef Toto Wolff hat schon 2018, als Kimi Antonelli gerade einmal elf Jahre alt war, daran geglaubt, dass der Italiener Formel-1-Weltmeister werden kann",
+   "url": "https://www.formel1.de/nc/150343",
+   "date": "2026-12-15T17:06:04.000Z",
+   "source": "Formel1.de",
+   "sourceId": "formel1de",
+   "lang": "de",
+   "drivers": [
+    "antonelli"
+   ],
+   "teams": [
+    "mercedes"
+   ],
+   "team": "mercedes",
+   "category": "News",
+   "firstSeen": "2026-12-16T07:42:44.488Z"
+  },
   {
    "title": "Williams announce 2027 season launch and livery reveal date",
    "summary": "Williams have become the first team to confirm a date for their livery reveal ahead of the 2027 season.",
@@ -854,126 +984,6 @@
    "team": null,
    "category": "Regeln",
    "firstSeen": "2026-12-12T19:44:16.142Z"
-  },
-  {
-   "title": "Kimi Antonelli bekommt WM-Pokal: Die FIA-Gala aus Shanghai im Livestream",
-   "summary": "Mit der FIA-Gala in Shanghai endet das Motorsport-Jahr 2026: Wie die Weltmeister geehrt werden und welche Entscheidungen im Vorfeld anstehen",
-   "url": "https://www.formel1.de/nc/150306",
-   "date": "2026-12-12T05:12:04.000Z",
-   "source": "Formel1.de",
-   "sourceId": "formel1de",
-   "lang": "de",
-   "drivers": [
-    "antonelli"
-   ],
-   "teams": [],
-   "team": "mercedes",
-   "category": "Regeln",
-   "firstSeen": "2026-12-12T19:44:16.142Z"
-  },
-  {
-   "title": "McLaren sells future 2027 Formula 1 car at auction for over $9m",
-   "summary": "McLaren have sold one of their 2027 Formula 1 cars for more than $9m at auction, despite the car not yet being built. We look back at some of the most expensive F1 cars ever sold.",
-   "url": "https://www.formula1.com/en/latest/article/the-most-expensive-f1-cars-ever-sold-at-auction-as-mclarens-2027-challenger-fetches-over-9m.2ticQwHBEha3sE4AfNJFgy",
-   "date": "2026-12-11T23:39:08.276Z",
-   "source": "Formula1.com",
-   "sourceId": "f1com",
-   "lang": "en",
-   "drivers": [],
-   "teams": [
-    "mclaren"
-   ],
-   "team": "mclaren",
-   "category": "News",
-   "firstSeen": "2026-12-11T23:39:08.276Z"
-  },
-  {
-   "title": "Inside the operation to photograph an F1 season finale",
-   "summary": "Getty Images’ Chief Photographer for Formula 1, Clive Rose, reveals the remarkable coordination required to capture the action and celebrations at the Abu Dhabi Grand Prix.",
-   "url": "https://www.formula1.com/en/latest/article/time-and-distance-is-everything-inside-the-huge-operation-to-photograph-f1s-season-finale.5QF7QKql0NZlJgiT4T7Q8I",
-   "date": "2026-12-11T23:38:08.276Z",
-   "source": "Formula1.com",
-   "sourceId": "f1com",
-   "lang": "en",
-   "drivers": [],
-   "teams": [],
-   "team": null,
-   "category": "Rennen",
-   "firstSeen": "2026-12-11T23:39:08.276Z"
-  },
-  {
-   "title": "Norris has been a great Champion – and doubtless will be again",
-   "summary": "F1 Hall of Fame journalist David Tremayne on how Norris has matured this year after clinching the title in 2025.",
-   "url": "https://www.formula1.com/en/latest/article/norris-has-been-a-great-world-champion-and-doubtless-will-be-again.3DMoGPdniAM5EwSMYzF548",
-   "date": "2026-12-11T23:37:08.276Z",
-   "source": "Formula1.com",
-   "sourceId": "f1com",
-   "lang": "en",
-   "drivers": [
-    "norris"
-   ],
-   "teams": [],
-   "team": "mclaren",
-   "category": "News",
-   "firstSeen": "2026-12-11T23:39:08.276Z"
-  },
-  {
-   "title": "V8 power unit framework approved by FIA for 2030",
-   "summary": "The FIA’s World Motor Sport Council (WMSC) has approved the framework for F1’s 2030 power unit regulations, which will include a return to V8 engines.",
-   "url": "https://www.formula1.com/en/latest/article/v8-power-unit-framework-approved-by-fia-for-2030.5sLuRsAlpez9ili2KgTaQo",
-   "date": "2026-12-11T23:36:08.276Z",
-   "source": "Formula1.com",
-   "sourceId": "f1com",
-   "lang": "en",
-   "drivers": [],
-   "teams": [],
-   "team": null,
-   "category": "Regeln",
-   "firstSeen": "2026-12-11T23:39:08.276Z"
-  },
-  {
-   "title": "Audi: Warum das Startproblem erst 2028 komplett gelöst wird",
-   "summary": "Audi-Formel-1-Teamchef Mattia Binotto spricht über die Probleme bei den Rennstarts und erklärt, warum man diese für 2027 noch nicht vollständig beheben kann",
-   "url": "https://www.formel1.de/nc/150305",
-   "date": "2026-12-11T18:33:04.000Z",
-   "source": "Formel1.de",
-   "sourceId": "formel1de",
-   "lang": "de",
-   "drivers": [],
-   "teams": [
-    "audi"
-   ],
-   "team": "audi",
-   "category": "News",
-   "firstSeen": "2026-12-11T23:39:08.276Z"
-  },
-  {
-   "title": "Helmut Marko: \"Ich glaube, der Achtzylinder ist das Richtige\"",
-   "summary": "Helmut Marko erklärt, welche Fehler beim aktuellen Formel-1-Reglement gemacht wurden und warum es richtig ist, ab 2030 wieder mit V8-Motoren zu fahren",
-   "url": "https://www.formel1.de/nc/150304",
-   "date": "2026-12-11T16:03:04.000Z",
-   "source": "Formel1.de",
-   "sourceId": "formel1de",
-   "lang": "de",
-   "drivers": [],
-   "teams": [],
-   "team": null,
-   "category": "Regeln",
-   "firstSeen": "2026-12-11T23:39:08.276Z"
-  },
-  {
-   "title": "Fünf Jahre danach: Was von Abu Dhabi 2021 geblieben ist",
-   "summary": "Das kontroverse Formel-1-Finale 2021 in Abu Dhabi beschäftigt die Königsklasse bis heute - Was sich in den fünf Jahren seitdem verändert hat und was nicht",
-   "url": "https://www.formel1.de/nc/150303",
-   "date": "2026-12-11T14:15:04.000Z",
-   "source": "Formel1.de",
-   "sourceId": "formel1de",
-   "lang": "de",
-   "drivers": [],
-   "teams": [],
-   "team": null,
-   "category": "News",
-   "firstSeen": "2026-12-11T23:39:08.276Z"
   }
  ]
 }
