@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-17T11:00:12.603Z",
+ "updatedAt": "2026-12-17T17:56:39.836Z",
  "feeds": {
   "formel1de": {
    "ok": true
@@ -9,6 +9,105 @@
   }
  },
  "items": [
+  {
+   "title": "Inside the Ferrari media summit days after Vasseur’s departure",
+   "summary": "F1.com takes you behind the scenes of Ferrari’s annual media lunch, which in 2026 came just days after Team Principal Fred Vasseur’s resignation.",
+   "url": "https://www.formula1.com/en/latest/article/behind-the-scenes-of-the-ferrari-media-summit-that-came-days-after-vasseurs-departure.5tzRAftMbNnAGiBueUe6Et",
+   "date": "2026-12-17T17:56:39.695Z",
+   "source": "Formula1.com",
+   "sourceId": "f1com",
+   "lang": "en",
+   "drivers": [],
+   "teams": [
+    "ferrari"
+   ],
+   "team": "ferrari",
+   "category": "News",
+   "firstSeen": "2026-12-17T17:56:39.695Z"
+  },
+  {
+   "title": "Vigna outlines Ferrari’s plan for greater harmony",
+   "summary": "Ferrari’s CEO and interim Team Principal Benedetto Vigna has reflected on how to move forward in the intra-team battle between Lewis Hamilton and Charles Leclerc.",
+   "url": "https://www.formula1.com/en/latest/article/two-is-important-but-1-600-is-more-important-vigna-on-achieving-greater-harmony-between-ferrari-drivers.pFhnFioC2g1kbZvTsgRDO",
+   "date": "2026-12-17T17:55:39.695Z",
+   "source": "Formula1.com",
+   "sourceId": "f1com",
+   "lang": "en",
+   "drivers": [
+    "hamilton",
+    "leclerc"
+   ],
+   "teams": [
+    "ferrari"
+   ],
+   "team": "ferrari",
+   "category": "News",
+   "firstSeen": "2026-12-17T17:56:39.695Z"
+  },
+  {
+   "title": "\"Nicht herabgewürdigt\": Wie Vettels Freundlichkeit Ricciardo inspirierte",
+   "summary": "Während Red Bull zu Beginn der neuen Formel-1-Ära 2014 zu kämpfen hatte, blieb der amtierende Champion Sebastian Vettel in seiner Arbeitsweise stets konstruktiv",
+   "url": "https://www.formel1.de/nc/150363",
+   "date": "2026-12-17T16:59:04.000Z",
+   "source": "Formel1.de",
+   "sourceId": "formel1de",
+   "lang": "de",
+   "drivers": [],
+   "teams": [
+    "red_bull"
+   ],
+   "team": "red_bull",
+   "category": "News",
+   "firstSeen": "2026-12-17T17:56:39.695Z"
+  },
+  {
+   "title": "Red Bull: Laurent Mekies gibt Zeitplan-Update zu neuem Windkanal",
+   "summary": "Red-Bull-Teamchef Laurent Mekies verrät, dass der neue Windkanal in Milton Keynes erst im zweiten bis vierten Quartal 2027 in Betrieb gehen wird",
+   "url": "https://www.formel1.de/nc/150362",
+   "date": "2026-12-17T15:23:05.000Z",
+   "source": "Formel1.de",
+   "sourceId": "formel1de",
+   "lang": "de",
+   "drivers": [],
+   "teams": [
+    "red_bull"
+   ],
+   "team": "red_bull",
+   "category": "Technik",
+   "firstSeen": "2026-12-17T17:56:39.695Z"
+  },
+  {
+   "title": "Ferrari SF-27: Crashtests bestanden, Chassis bereits homologiert",
+   "summary": "Während die Wahl des neuen Teamchefs noch aussteht, soll der Ferrari SF-27 die FIA-Crashtests bei CSI in Bollate auf Anhieb bestanden haben",
+   "url": "https://www.formel1.de/nc/150361",
+   "date": "2026-12-17T13:54:05.000Z",
+   "source": "Formel1.de",
+   "sourceId": "formel1de",
+   "lang": "de",
+   "drivers": [],
+   "teams": [
+    "ferrari"
+   ],
+   "team": "ferrari",
+   "category": "Regeln",
+   "firstSeen": "2026-12-17T17:56:39.695Z"
+  },
+  {
+   "title": "CEO nennt drei Bereiche, in denen sich Ferrari 2027 verbessern muss",
+   "summary": "Ferrari-CEO und Interims-Teamchef Benedetto Vigna verrät, an welchen Bereichen das Team in der kommenden Formel-1-Saison 2027 arbeiten muss",
+   "url": "https://www.formel1.de/nc/150360",
+   "date": "2026-12-17T12:02:04.000Z",
+   "source": "Formel1.de",
+   "sourceId": "formel1de",
+   "lang": "de",
+   "drivers": [],
+   "teams": [
+    "ferrari"
+   ],
+   "team": "ferrari",
+   "category": "News",
+   "firstSeen": "2026-12-17T17:56:39.695Z"
+  },
   {
    "title": "Haas recruit Kokoro Sato for 2027 F1 ACADEMY season",
    "summary": "Haas have signed Toyota-supported Kokoro Sato for the next F1 ACADEMY campaign.",
@@ -868,109 +967,6 @@
    "source": "Formula1.com",
    "sourceId": "f1com",
    "lang": "en",
-   "drivers": [],
-   "teams": [
-    "ferrari"
-   ],
-   "team": "ferrari",
-   "category": "News",
-   "firstSeen": "2026-12-14T21:00:12.928Z"
-  },
-  {
-   "title": "Rücktritt von Teamchef Vasseur: Wo steht Lewis Hamilton jetzt bei Ferrari?",
-   "summary": "Mit dem Vasseur-Aus hat Lewis Hamilton bei Ferrari einen wichtigen Verbündeten verloren - und damit auch einen der Hautptgründe für seinen Wechsel zur Scuderia",
-   "url": "https://www.formel1.de/nc/150332",
-   "date": "2026-12-14T18:29:04.000Z",
-   "source": "Formel1.de",
-   "sourceId": "formel1de",
-   "lang": "de",
-   "drivers": [
-    "hamilton"
-   ],
-   "teams": [
-    "ferrari"
-   ],
-   "team": "ferrari",
-   "category": "News",
-   "firstSeen": "2026-12-14T21:00:12.928Z"
-  },
-  {
-   "title": "Ferrari: Kommt der Nachfolger von Frederic Vasseur aus der MotoGP?",
-   "summary": "Wer könnte bei Ferrari die Nachfolge von Frederic Vasseur antreten? Wir schauen uns die möglichen Optionen und die Vor- und Nachteile der jeweiligen Kandidaten an",
-   "url": "https://www.formel1.de/nc/150331",
-   "date": "2026-12-14T17:43:04.000Z",
-   "source": "Formel1.de",
-   "sourceId": "formel1de",
-   "lang": "de",
-   "drivers": [],
-   "teams": [
-    "ferrari"
-   ],
-   "team": "ferrari",
-   "category": "Transfer",
-   "firstSeen": "2026-12-14T21:00:12.928Z"
-  },
-  {
-   "title": "Red-Bull-Teamchef: Lambiase wäre ohnehin nicht Renningenieur geblieben",
-   "summary": "Gianpiero Lambiase verlässt Red Bull und wechselt zu McLaren: Teamchef Laurent Mekies meint, dass der Abschied von Max Verstappen ohnehin gekommen wäre",
-   "url": "https://www.formel1.de/nc/150330",
-   "date": "2026-12-14T16:17:04.000Z",
-   "source": "Formel1.de",
-   "sourceId": "formel1de",
-   "lang": "de",
-   "drivers": [
-    "max_verstappen"
-   ],
-   "teams": [
-    "red_bull",
-    "mclaren"
-   ],
-   "team": "red_bull",
-   "category": "News",
-   "firstSeen": "2026-12-14T21:00:12.928Z"
-  },
-  {
-   "title": "Lando Norris: 2026 \"wahrscheinlich mein bestes Jahr in der Formel 1\"",
-   "summary": "Seinen WM-Titel konnte Lando Norris 2026 nicht erfolgreich verteidigen, doch laut eigener Aussage fuhr der McLaren-Pilot sein bislang bestes Jahr in der Formel 1",
-   "url": "https://www.formel1.de/nc/150329",
-   "date": "2026-12-14T14:56:05.000Z",
-   "source": "Formel1.de",
-   "sourceId": "formel1de",
-   "lang": "de",
-   "drivers": [
-    "norris"
-   ],
-   "teams": [
-    "mclaren"
-   ],
-   "team": "mclaren",
-   "category": "News",
-   "firstSeen": "2026-12-14T21:00:12.928Z"
-  },
-  {
-   "title": "Frederic Vasseur und seine Vorgänger: Alle Ferrari-Rennleiter seit 1950",
-   "summary": "Von Federico Giberti bis Frederic Vasseur: Wer die Scuderia Ferrari in der Formel 1 geführt hat, wie erfolgreich sie waren und warum sie gehen mussten",
-   "url": "https://www.formel1.de/nc/150328",
-   "date": "2026-12-14T13:37:04.000Z",
-   "source": "Formel1.de",
-   "sourceId": "formel1de",
-   "lang": "de",
-   "drivers": [],
-   "teams": [
-    "ferrari"
-   ],
-   "team": "ferrari",
-   "category": "News",
-   "firstSeen": "2026-12-14T21:00:12.928Z"
-  },
-  {
-   "title": "Wusste Frederic Vasseur bereits in Abu Dhabi von seinem Ferrari-Abschied?",
-   "summary": "Moderator Peter Hardenacke ahnte nach einem Interview in Abu Dhabi mit Frederic Vasseur bereits, dass es sein letztes als Ferrari-Teamchef gewesen sein könnte",
-   "url": "https://www.formel1.de/nc/150327",
-   "date": "2026-12-14T12:13:05.000Z",
-   "source": "Formel1.de",
-   "sourceId": "formel1de",
-   "lang": "de",
    "drivers": [],
    "teams": [
     "ferrari"
