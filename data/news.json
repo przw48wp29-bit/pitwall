@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-17T17:56:39.836Z",
+ "updatedAt": "2026-12-17T22:10:50.059Z",
  "feeds": {
   "formel1de": {
    "ok": true
@@ -9,6 +9,20 @@
   }
  },
  "items": [
+  {
+   "title": "Hinter den Kulissen bei Ferraris bemerkenswertem Weihnachtsessen",
+   "summary": "Zwei Tage nach Frederic Vasseurs Abschied musste CEO Benedetto Vigna bei Ferraris Weihnachtsessen mit den Medien eine Flut von Fragen beantworten",
+   "url": "https://www.formel1.de/nc/150364",
+   "date": "2026-12-17T18:23:04.000Z",
+   "source": "Formel1.de",
+   "sourceId": "formel1de",
+   "lang": "de",
+   "drivers": [],
+   "teams": [],
+   "team": null,
+   "category": "News",
+   "firstSeen": "2026-12-17T22:10:50.043Z"
+  },
   {
    "title": "Inside the Ferrari media summit days after Vasseur’s departure",
    "summary": "F1.com takes you behind the scenes of Ferrari’s annual media lunch, which in 2026 came just days after Team Principal Fred Vasseur’s resignation.",
@@ -948,22 +962,6 @@
    "summary": "John Elkann, Executive Chairman at Ferrari, has shared his response to the resignation of Team Principal Fred Vasseur.",
    "url": "https://www.formula1.com/en/latest/article/ferrari-chairman-john-elkann-reacts-to-vasseurs-departure.3EHfjUFbQjrn30M8obOEfi",
    "date": "2026-12-14T20:55:12.928Z",
-   "source": "Formula1.com",
-   "sourceId": "f1com",
-   "lang": "en",
-   "drivers": [],
-   "teams": [
-    "ferrari"
-   ],
-   "team": "ferrari",
-   "category": "News",
-   "firstSeen": "2026-12-14T21:00:12.928Z"
-  },
-  {
-   "title": "Ferrari announce shock resignation of Vasseur as team boss",
-   "summary": "Ferrari have announced that they have accepted the resignation of Fred Vasseur from his role as Team Principal and General Manager of Scuderia Ferrari with immediate effect.",
-   "url": "https://www.formula1.com/en/latest/article/ferrari-announce-shock-resignation-of-vasseur-as-team-principal.6sDbGd3CnEIpptINL4jMUw",
-   "date": "2026-12-14T20:54:12.928Z",
    "source": "Formula1.com",
    "sourceId": "f1com",
    "lang": "en",
