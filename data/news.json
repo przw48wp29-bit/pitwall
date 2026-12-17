@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-17T01:26:07.898Z",
+ "updatedAt": "2026-12-17T11:00:12.603Z",
  "feeds": {
   "formel1de": {
    "ok": true
@@ -9,6 +9,117 @@
   }
  },
  "items": [
+  {
+   "title": "Haas recruit Kokoro Sato for 2027 F1 ACADEMY season",
+   "summary": "Haas have signed Toyota-supported Kokoro Sato for the next F1 ACADEMY campaign.",
+   "url": "https://www.formula1.com/en/latest/article/haas-recruit-kokoro-sato-for-2027-f1-academy-season.1g8zOf17gIuZDCIOOGp8ZB",
+   "date": "2026-12-17T11:00:12.582Z",
+   "source": "Formula1.com",
+   "sourceId": "f1com",
+   "lang": "en",
+   "drivers": [],
+   "teams": [
+    "haas"
+   ],
+   "team": "haas",
+   "category": "News",
+   "firstSeen": "2026-12-17T11:00:12.582Z"
+  },
+  {
+   "title": "The biggest F1 betting upsets in 2026",
+   "summary": "We look at the stunning drives that defied bookmakers' odds last season.",
+   "url": "https://www.formula1.com/en/latest/article/the-biggest-formula-1-betting-upsets-in-2026-and-which-races-could-provide-a-shock-in-2027.6TXNVFlWqaRb1hNU2ZdouY",
+   "date": "2026-12-17T10:59:12.582Z",
+   "source": "Formula1.com",
+   "sourceId": "f1com",
+   "lang": "en",
+   "drivers": [],
+   "teams": [],
+   "team": null,
+   "category": "News",
+   "firstSeen": "2026-12-17T11:00:12.582Z"
+  },
+  {
+   "title": "5 Dinge, die wir beim ersten Termin nach dem Vasseur-Abschied gelernt haben",
+   "summary": "Zwei Tage nach Frederic Vasseurs überraschendem Abschied von Ferrari beantwortete CEO Benedetto Vigna beim Weihnachtsessen die Fragen der Medien",
+   "url": "https://www.formel1.de/nc/150359",
+   "date": "2026-12-17T10:35:05.000Z",
+   "source": "Formel1.de",
+   "sourceId": "formel1de",
+   "lang": "de",
+   "drivers": [],
+   "teams": [
+    "ferrari"
+   ],
+   "team": "ferrari",
+   "category": "News",
+   "firstSeen": "2026-12-17T11:00:12.582Z"
+  },
+  {
+   "title": "Cadillac atmet auf: TWG von strafrechtlichen Ermittlungen entlastet",
+   "summary": "Cadillac kann nach der Einstellung der strafrechtlichen Ermittlungen gegen Mark Walter und TWG Global finanziell und operativ unbeschwert in die Saison 2027 gehen",
+   "url": "https://www.formel1.de/nc/150358",
+   "date": "2026-12-17T09:09:04.000Z",
+   "source": "Formel1.de",
+   "sourceId": "formel1de",
+   "lang": "de",
+   "drivers": [],
+   "teams": [
+    "cadillac"
+   ],
+   "team": "cadillac",
+   "category": "Business",
+   "firstSeen": "2026-12-17T11:00:12.582Z"
+  },
+  {
+   "title": "Welche Sender die Formel-1-Rennen 2027 live übertragen",
+   "summary": "Alle Informationen zur Formel 1 2027 im TV und Livestream: Wie Du die Saison mit Audi, Ferrari, McLaren, Mercedes, Red Bull und Cadillac live verfolgen kannst!",
+   "url": "https://www.formel1.de/nc/123413",
+   "date": "2026-12-17T07:38:39.000Z",
+   "source": "Formel1.de",
+   "sourceId": "formel1de",
+   "lang": "de",
+   "drivers": [],
+   "teams": [
+    "mercedes",
+    "red_bull",
+    "cadillac",
+    "ferrari",
+    "mclaren",
+    "audi"
+   ],
+   "team": "mercedes",
+   "category": "Rennen",
+   "firstSeen": "2026-12-17T11:00:12.582Z"
+  },
+  {
+   "title": "Formel 1 im TV: Wer 2027 bei Sky und RTL vor der Kamera steht",
+   "summary": "Wie angekündigt wird es bei RTL und Sky in der Saison 2027 nur noch ein Team geben, das die Formel 1 präsentiert - Viele langjährige RTL-Gesichter sind nicht mehr dabei",
+   "url": "https://www.formel1.de/nc/150357",
+   "date": "2026-12-17T06:44:52.000Z",
+   "source": "Formel1.de",
+   "sourceId": "formel1de",
+   "lang": "de",
+   "drivers": [],
+   "teams": [],
+   "team": null,
+   "category": "Business",
+   "firstSeen": "2026-12-17T11:00:12.582Z"
+  },
+  {
+   "title": "Formel-1-Zuschauerzahlen 2026: Alle Rekorde und Entwicklungen",
+   "summary": "Drei Rennstrecken vereinen inzwischen die zehn höchsten erfassten Zuschauerzahlen der Formel 1 auf sich: Die Besucherrekorde und Entwicklungen der Saison 2026",
+   "url": "https://www.formel1.de/nc/150356",
+   "date": "2026-12-17T05:20:04.000Z",
+   "source": "Formel1.de",
+   "sourceId": "formel1de",
+   "lang": "de",
+   "drivers": [],
+   "teams": [],
+   "team": null,
+   "category": "News",
+   "firstSeen": "2026-12-17T11:00:12.582Z"
+  },
   {
    "title": "Ferrari reveal launch date and name of 2027 challenger",
    "summary": "The launch date and name for Ferrari's 2027 challenger has been revealed.",
@@ -867,121 +978,6 @@
    "team": "ferrari",
    "category": "News",
    "firstSeen": "2026-12-14T21:00:12.928Z"
-  },
-  {
-   "title": "Vier Jahre Vasseur bei Ferrari: Hat sich der Wechsel wirklich gelohnt?",
-   "summary": "Wir blicken auf die Bilanz von Frederic Vasseur als Ferrari-Teamchef - Hat sich die Scuderia in den vier Jahren unter seiner Führung wirklich verbessert?",
-   "url": "https://www.formel1.de/nc/150326",
-   "date": "2026-12-14T10:46:04.000Z",
-   "source": "Formel1.de",
-   "sourceId": "formel1de",
-   "lang": "de",
-   "drivers": [],
-   "teams": [
-    "ferrari"
-   ],
-   "team": "ferrari",
-   "category": "News",
-   "firstSeen": "2026-12-14T21:00:12.928Z"
-  },
-  {
-   "title": "Erklärt: Was macht eigentlich ein Formel-1-Teamchef?",
-   "summary": "Wer sind die Teamchefs in der Formel 1 und welche Aufgaben haben sie in einem Rennstall? Wir stellen die Verantwortlichen von Ferrari, Mercedes und Co. vor!",
-   "url": "https://www.formel1.de/nc/131361",
-   "date": "2026-12-14T09:43:37.000Z",
-   "source": "Formel1.de",
-   "sourceId": "formel1de",
-   "lang": "de",
-   "drivers": [],
-   "teams": [
-    "mercedes",
-    "ferrari"
-   ],
-   "team": "mercedes",
-   "category": "News",
-   "firstSeen": "2026-12-14T21:00:12.928Z"
-  },
-  {
-   "title": "Aus persönlichen Gründen: Frederic Vasseur schmeisst als Ferrari-Teamchef hin!",
-   "summary": "Frederic Vasseur ist mit sofortiger Wirkung als Teamchef bei Ferrari zurückgetreten - Ferrari-CEO Benedetto Vigna übernimmt seine Aufgaben kommissarisch",
-   "url": "https://www.formel1.de/nc/150325",
-   "date": "2026-12-14T09:21:00.000Z",
-   "source": "Formel1.de",
-   "sourceId": "formel1de",
-   "lang": "de",
-   "drivers": [],
-   "teams": [
-    "ferrari"
-   ],
-   "team": "ferrari",
-   "category": "News",
-   "firstSeen": "2026-12-14T21:00:12.928Z"
-  },
-  {
-   "title": "Ferrari von Leclerc sorgt in Monaco für Aufsehen: Dieses Detail sticht heraus",
-   "summary": "Charles Leclerc geniesst offensichtlich die Zeit nach dem Formel-1-Saison in Monaco: Dabei wurde der Ferrari-Pilot in einem ganz besonderen Sportwagen gefilmt",
-   "url": "https://www.formel1.de/nc/150324",
-   "date": "2026-12-14T07:59:05.000Z",
-   "source": "Formel1.de",
-   "sourceId": "formel1de",
-   "lang": "de",
-   "drivers": [
-    "leclerc"
-   ],
-   "teams": [
-    "ferrari"
-   ],
-   "team": "ferrari",
-   "category": "News",
-   "firstSeen": "2026-12-14T21:00:12.928Z"
-  },
-  {
-   "title": "Aston Martin beendet kontroverse Partnerschaft nach wenigen Wochen",
-   "summary": "Nach nicht einmal einem Monat hat Aston Martin die Partnerschaft mit Rüstungsunternehmen Ondas wieder beendet - War die interne Kritik zu gross?",
-   "url": "https://www.formel1.de/nc/150323",
-   "date": "2026-12-14T06:38:34.000Z",
-   "source": "Formel1.de",
-   "sourceId": "formel1de",
-   "lang": "de",
-   "drivers": [],
-   "teams": [
-    "aston_martin"
-   ],
-   "team": "aston_martin",
-   "category": "News",
-   "firstSeen": "2026-12-14T21:00:12.928Z"
-  },
-  {
-   "title": "V8-Comeback: Der wichtige Faktor, der nicht öffentlich bekannt gegeben wurde",
-   "summary": "In einem exklusiven Interview erklärt Nikolas Tombazis von der FIA, welche Aspekte des nächsten Regelwerks der Formel 1 noch diskutiert werden müssen",
-   "url": "https://www.formel1.de/nc/150322",
-   "date": "2026-12-14T05:12:05.000Z",
-   "source": "Formel1.de",
-   "sourceId": "formel1de",
-   "lang": "de",
-   "drivers": [],
-   "teams": [],
-   "team": null,
-   "category": "Regeln",
-   "firstSeen": "2026-12-14T21:00:12.928Z"
-  },
-  {
-   "title": "'This is just the beginning' – Antonelli collects F1 title trophy",
-   "summary": "Kimi Antonelli and Mercedes were officially crowned the 2026 Formula 1 World Champions as they collected their trophies at the FIA Awards in Shanghai.",
-   "url": "https://www.formula1.com/en/latest/article/this-is-just-the-beginning-antonelli-reflects-on-historic-title-triumph-as-he-receives-world-championship-trophy-at-fia-awards.2Rs13ay4pwKZsEFtaO7ndg",
-   "date": "2026-12-14T01:57:50.962Z",
-   "source": "Formula1.com",
-   "sourceId": "f1com",
-   "lang": "en",
-   "drivers": [
-    "antonelli"
-   ],
-   "teams": [
-    "mercedes"
-   ],
-   "team": "mercedes",
-   "category": "Regeln",
-   "firstSeen": "2026-12-14T01:57:50.962Z"
   }
  ]
 }
