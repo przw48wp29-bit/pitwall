@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-18T10:37:10.928Z",
+ "updatedAt": "2026-12-18T17:44:22.113Z",
  "feeds": {
   "formel1de": {
    "ok": true
@@ -9,6 +9,162 @@
   }
  },
  "items": [
+  {
+   "title": "Eddie Irvine on Ferrari, Leclerc vs Hamilton and Antonelli",
+   "summary": "Eddie Irvine is an F1 cult hero, having battled his way to a race seat at Ferrari, reached the top step of the podium, and come agonisingly close to winning the sport’s ultimate prize: the Drivers’ World Championship title.",
+   "url": "https://www.formula1.com/en/latest/article/exclusive-eddie-irvine-on-ferrari-leclerc-vs-hamilton-and-antonellis-insane-talent.3xczFJq3qIhQRBDLnohlAl",
+   "date": "2026-12-18T17:44:21.913Z",
+   "source": "Formula1.com",
+   "sourceId": "f1com",
+   "lang": "en",
+   "drivers": [
+    "leclerc",
+    "hamilton",
+    "antonelli"
+   ],
+   "teams": [
+    "ferrari"
+   ],
+   "team": "ferrari",
+   "category": "Transfer",
+   "firstSeen": "2026-12-18T17:44:21.913Z"
+  },
+  {
+   "title": "REVEALED: Your favourite race from a thrilling 2026 F1 season",
+   "summary": "Your favourite race from the 2026 F1 season has been revealed.",
+   "url": "https://www.formula1.com/en/latest/article/revealed-your-favourite-race-from-a-thrilling-2026-f1-season.3hHl66lWFif27RBIbuWikx",
+   "date": "2026-12-18T17:43:21.913Z",
+   "source": "Formula1.com",
+   "sourceId": "f1com",
+   "lang": "en",
+   "drivers": [],
+   "teams": [],
+   "team": null,
+   "category": "Rennen",
+   "firstSeen": "2026-12-18T17:44:21.913Z"
+  },
+  {
+   "title": "Every World Champion Pete ‘Bono’ Bonnington has worked with",
+   "summary": "Acclaimed race engineer Pete ‘Bono’ Bonnington added another drivers’ title to his tally in 2026 with Kimi Antonelli, but the Italian is far from the only World Champion he’s worked alongside.",
+   "url": "https://www.formula1.com/en/latest/article/every-world-champion-pete-bono-bonnington-has-worked-with.6kt5Zp1ajqdTqOFZrIj7Uw",
+   "date": "2026-12-18T17:42:21.913Z",
+   "source": "Formula1.com",
+   "sourceId": "f1com",
+   "lang": "en",
+   "drivers": [
+    "antonelli"
+   ],
+   "teams": [],
+   "team": "mercedes",
+   "category": "Rennen",
+   "firstSeen": "2026-12-18T17:44:21.913Z"
+  },
+  {
+   "title": "Vasseur issues first reaction after Ferrari resignation",
+   "summary": "Fred Vasseur has spoken out for the first time following his unexpected resignation from his role as Ferrari Team Principal.",
+   "url": "https://www.formula1.com/en/latest/article/it-has-been-a-privilege-vasseur-issues-first-reaction-after-ferrari-resignation.6QFT3hixK8yIhX2qL3fIR6",
+   "date": "2026-12-18T17:41:21.913Z",
+   "source": "Formula1.com",
+   "sourceId": "f1com",
+   "lang": "en",
+   "drivers": [],
+   "teams": [
+    "ferrari"
+   ],
+   "team": "ferrari",
+   "category": "News",
+   "firstSeen": "2026-12-18T17:44:21.913Z"
+  },
+  {
+   "title": "Toto Wolff: Kritiker der neuen Regeln 2026 sind \"leiser\" geworden",
+   "summary": "Die Formel 1 führte in diesem Jahr eine umfassende Regelreform ein, bei der die Powerunits deutlich elektrischer wurden, was zu Beginn zu viel Kritik führte",
+   "url": "https://www.formel1.de/nc/150374",
+   "date": "2026-12-18T17:33:04.000Z",
+   "source": "Formel1.de",
+   "sourceId": "formel1de",
+   "lang": "de",
+   "drivers": [],
+   "teams": [],
+   "team": null,
+   "category": "Regeln",
+   "firstSeen": "2026-12-18T17:44:21.913Z"
+  },
+  {
+   "title": "Formel-1-Antriebe 2027: Alle Motorenpartner und Vertragslaufzeiten",
+   "summary": "Fünf Antriebshersteller für elf Formel-1-Teams: Welche Rennställe in der Saison 2027 mit welchen Motoren fahren und wie lange die Verträge laufen",
+   "url": "https://www.formel1.de/nc/150373",
+   "date": "2026-12-18T16:02:04.000Z",
+   "source": "Formel1.de",
+   "sourceId": "formel1de",
+   "lang": "de",
+   "drivers": [],
+   "teams": [],
+   "team": null,
+   "category": "Transfer",
+   "firstSeen": "2026-12-18T17:44:21.913Z"
+  },
+  {
+   "title": "Frederic Vasseurs erste Worte nach dem Ferrari-Aus: Was er den Tifosi sagt",
+   "summary": "Frederic Vasseur dankt Mitarbeitern, Partnern und Fans für die gemeinsame Zeit bei Ferrari - zu den Gründen für seinen Rücktritt äussert er sich nicht",
+   "url": "https://www.formel1.de/nc/150372",
+   "date": "2026-12-18T15:10:00.000Z",
+   "source": "Formel1.de",
+   "sourceId": "formel1de",
+   "lang": "de",
+   "drivers": [],
+   "teams": [
+    "ferrari"
+   ],
+   "team": "ferrari",
+   "category": "News",
+   "firstSeen": "2026-12-18T17:44:21.913Z"
+  },
+  {
+   "title": "Formel 1 2026: Welche Teams ihre Ziele erreicht haben - und welche nicht",
+   "summary": "Vom Kampf um die Weltmeisterschaft bis zu den ersten WM-Punkten: Welche Ziele sich die elf Formel-1-Teams für 2026 gesetzt hatten - und was daraus geworden ist",
+   "url": "https://www.formel1.de/nc/150371",
+   "date": "2026-12-18T14:28:04.000Z",
+   "source": "Formel1.de",
+   "sourceId": "formel1de",
+   "lang": "de",
+   "drivers": [],
+   "teams": [],
+   "team": null,
+   "category": "News",
+   "firstSeen": "2026-12-18T17:44:21.913Z"
+  },
+  {
+   "title": "Audi sichert sich FREC-Champion für Nachwuchsprogramm",
+   "summary": "Nach Emma Felbermayr und Freddie Slater hat Audi mit FREC-Champion Emanuele Olivieri nun einen weiteren Fahrer für das eigene Nachwuchsprogramm verpflichtet",
+   "url": "https://www.formel1.de/nc/150370",
+   "date": "2026-12-18T12:56:04.000Z",
+   "source": "Formel1.de",
+   "sourceId": "formel1de",
+   "lang": "de",
+   "drivers": [],
+   "teams": [
+    "audi"
+   ],
+   "team": "audi",
+   "category": "News",
+   "firstSeen": "2026-12-18T17:44:21.913Z"
+  },
+  {
+   "title": "Horner, Rivola, Stella? Diese Frage muss sich Ferrari jetzt stellen",
+   "summary": "Beim neuen Ferrari-Teamchef sollte es nicht um Namen gehen, sondern um eine Frage: Welche Art von Führungspersönlichkeit braucht die Scuderia?",
+   "url": "https://www.formel1.de/nc/150369",
+   "date": "2026-12-18T11:22:04.000Z",
+   "source": "Formel1.de",
+   "sourceId": "formel1de",
+   "lang": "de",
+   "drivers": [],
+   "teams": [
+    "ferrari"
+   ],
+   "team": "ferrari",
+   "category": "News",
+   "firstSeen": "2026-12-18T17:44:21.913Z"
+  },
   {
    "title": "Ferrari announce another senior departure after Vasseur exit",
    "summary": "Ferrari’s Head of Track Engineering, Matteo Togninalli, has left the team days after Fred Vasseur resigned with immediate effect.",
@@ -26,7 +182,7 @@
    "firstSeen": "2026-12-18T10:37:10.355Z"
   },
   {
-   "title": "Warum Audi in der Formel 1 vor 2028 keine grösseren Sprünge erwartet",
+   "title": "Warum Audi einen Teil der Saison 2027 \"opfern\" könnte",
    "summary": "Teamchef Mattia Binotto spricht über den Audi-Fahrplan der nächsten Jahre und erklärt, warum grössere Sprünge nach vorne in der Saison 2027 unrealistisch sind",
    "url": "https://www.formel1.de/nc/150368",
    "date": "2026-12-18T09:45:05.000Z",
@@ -811,171 +967,6 @@
    "team": "mclaren",
    "category": "News",
    "firstSeen": "2026-12-15T16:03:25.098Z"
-  },
-  {
-   "title": "Lewis Hamilton veröffentlicht Statement zum Abschied von Frederic Vasseur",
-   "summary": "Lewis Hamilton hat nach dem Rücktritt von Frederic Vasseur ein Statement in den sozialen Medien veröffentlicht und dem Franzosen für die gemeinsame Zeit gedankt",
-   "url": "https://www.formel1.de/nc/150341",
-   "date": "2026-12-15T14:34:06.000Z",
-   "source": "Formel1.de",
-   "sourceId": "formel1de",
-   "lang": "de",
-   "drivers": [
-    "hamilton"
-   ],
-   "teams": [],
-   "team": "ferrari",
-   "category": "News",
-   "firstSeen": "2026-12-15T16:03:25.098Z"
-  },
-  {
-   "title": "McLaren-Boss Stella: Warum Oscar Piastri 2026 zum Podeststürmer wurde",
-   "summary": "McLaren-Teamchef Andrea Stella führt die drei Podiumsplätze in Folge zum Saisonende 2026 auf Oscar Piastris technische und persönliche Anpassungen zurück",
-   "url": "https://www.formel1.de/nc/150340",
-   "date": "2026-12-15T14:12:04.000Z",
-   "source": "Formel1.de",
-   "sourceId": "formel1de",
-   "lang": "de",
-   "drivers": [
-    "piastri"
-   ],
-   "teams": [
-    "mclaren"
-   ],
-   "team": "mclaren",
-   "category": "News",
-   "firstSeen": "2026-12-15T16:03:25.098Z"
-  },
-  {
-   "title": "Kritik an George Russell: War er zu \"nett\" gegen Kimi Antonelli?",
-   "summary": "Jacques Villeneuve spricht über das Mercedes-Duell in diesem Jahr und erklärt, warum es George Russell verpasst hat, sich in eine bessere Position zu bringen",
-   "url": "https://www.formel1.de/nc/150339",
-   "date": "2026-12-15T12:37:04.000Z",
-   "source": "Formel1.de",
-   "sourceId": "formel1de",
-   "lang": "de",
-   "drivers": [
-    "russell",
-    "antonelli"
-   ],
-   "teams": [
-    "mercedes"
-   ],
-   "team": "mercedes",
-   "category": "News",
-   "firstSeen": "2026-12-15T16:03:25.098Z"
-  },
-  {
-   "title": "Ein Jahr voller Highlights: Das erwartet Besucher 2027 am Hockenheimring",
-   "summary": "Der Eventkalender 2027 am Hockenheimring: DTM, 40 Jahre NitrOlympX, Jim Clark Revival und Festival-Highlights. Alle Infos und Termine hier!",
-   "url": "https://www.formel1.de/nc/150338",
-   "date": "2026-12-15T12:22:19.000Z",
-   "source": "Formel1.de",
-   "sourceId": "formel1de",
-   "lang": "de",
-   "drivers": [],
-   "teams": [],
-   "team": null,
-   "category": "News",
-   "firstSeen": "2026-12-15T16:03:25.098Z"
-  },
-  {
-   "title": "Max Verstappen: F1-Rücktrittsgedanken nach Marquez-Paukenschlag",
-   "summary": "Nach Marc Marquez' plötzlichem MotoGP-Rücktritt spricht Max Verstappen über sein eigenes Karriereende - Und einen möglichen GT-Einsatz",
-   "url": "https://www.formel1.de/nc/150337",
-   "date": "2026-12-15T11:17:04.000Z",
-   "source": "Formel1.de",
-   "sourceId": "formel1de",
-   "lang": "de",
-   "drivers": [
-    "max_verstappen"
-   ],
-   "teams": [],
-   "team": "red_bull",
-   "category": "News",
-   "firstSeen": "2026-12-15T16:03:25.098Z"
-  },
-  {
-   "title": "\"War ziemlich gemein\": Warum Isack Hadjar seine Funk-Wut bereut",
-   "summary": "Isack Hadjar bereut seine hitzigen Funksprüche aus dem Vorjahr - Der Red-Bull-Pilot gibt ehrlich zu, seinen Ex-Ingenieur verletzt zu haben",
-   "url": "https://www.formel1.de/nc/150336",
-   "date": "2026-12-15T10:06:04.000Z",
-   "source": "Formel1.de",
-   "sourceId": "formel1de",
-   "lang": "de",
-   "drivers": [
-    "hadjar"
-   ],
-   "teams": [
-    "red_bull"
-   ],
-   "team": "red_bull",
-   "category": "News",
-   "firstSeen": "2026-12-15T16:03:25.098Z"
-  },
-  {
-   "title": "Zu viele Pannen: Zuverlässigkeit hat für Audi 2027 oberste Priorität",
-   "summary": "Audi-Teamchef Mattia Binotto fordert für das zweite Formel-1-Jahr eine höhere Zuverlässigkeit und erklärt, warum es 2027 keine Ausreden mehr geben darf",
-   "url": "https://www.formel1.de/nc/150335",
-   "date": "2026-12-15T08:43:59.000Z",
-   "source": "Formel1.de",
-   "sourceId": "formel1de",
-   "lang": "de",
-   "drivers": [],
-   "teams": [
-    "audi"
-   ],
-   "team": "audi",
-   "category": "News",
-   "firstSeen": "2026-12-15T16:03:25.098Z"
-  },
-  {
-   "title": "Ist Frederic Vasseur bei Ferrari über Lewis Hamilton gestolpert?",
-   "summary": "Formel-1-Experte Ralf Schumacher glaubt, dass bei Ferrari intern ein Machtkampf entstanden ist, den Ex-Teamchef Frederic Vasseur gegen Lewis Hamilton verloren hat",
-   "url": "https://www.formel1.de/nc/150334",
-   "date": "2026-12-15T07:12:38.000Z",
-   "source": "Formel1.de",
-   "sourceId": "formel1de",
-   "lang": "de",
-   "drivers": [
-    "hamilton"
-   ],
-   "teams": [
-    "ferrari"
-   ],
-   "team": "ferrari",
-   "category": "News",
-   "firstSeen": "2026-12-15T16:03:25.098Z"
-  },
-  {
-   "title": "Strukturkrise bei Ferrari: Warum ein neuer Teamchef nicht alle Probleme löst",
-   "summary": "Kommentar: Nach dem Aus von Teamchef Vasseur steht Ferrari vor einem Neustart, doch die Probleme sitzen nicht am Chefsessel, meint Redakteur Roberto Chinchero",
-   "url": "https://www.formel1.de/nc/150333",
-   "date": "2026-12-15T05:34:04.000Z",
-   "source": "Formel1.de",
-   "sourceId": "formel1de",
-   "lang": "de",
-   "drivers": [],
-   "teams": [
-    "ferrari"
-   ],
-   "team": "ferrari",
-   "category": "News",
-   "firstSeen": "2026-12-15T16:03:25.098Z"
-  },
-  {
-   "title": "6 Winners and 5 Losers from the 2026 season",
-   "summary": "As the dust settles on a memorable 2026 season, which featured a range of emotions for drivers and teams up and down the grid, we pick our winners and losers …",
-   "url": "https://www.formula1.com/en/latest/article/6-winners-and-5-losers-from-the-2026-season.5C8YlmN4RRldKvBjSfVpjt",
-   "date": "2026-12-14T21:00:12.928Z",
-   "source": "Formula1.com",
-   "sourceId": "f1com",
-   "lang": "en",
-   "drivers": [],
-   "teams": [],
-   "team": null,
-   "category": "Rennen",
-   "firstSeen": "2026-12-14T21:00:12.928Z"
   }
  ]
 }
