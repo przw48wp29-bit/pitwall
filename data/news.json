@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-18T17:44:22.113Z",
+ "updatedAt": "2026-12-18T22:05:50.215Z",
  "feeds": {
   "formel1de": {
    "ok": true
@@ -9,6 +9,25 @@
   }
  },
  "items": [
+  {
+   "title": "Ferrari stellt klar: Fahrer reden bei Vasseur-Nachfolge nicht mit",
+   "summary": "Bei der Wahl eines neuen Formel-1-Teamchefs werden die beiden Ferrari-Piloten Lewis Hamilton und Charles Leclerc keinerlei Mitspracherecht haben",
+   "url": "https://www.formel1.de/nc/150375",
+   "date": "2026-12-18T18:57:04.000Z",
+   "source": "Formel1.de",
+   "sourceId": "formel1de",
+   "lang": "de",
+   "drivers": [
+    "hamilton",
+    "leclerc"
+   ],
+   "teams": [
+    "ferrari"
+   ],
+   "team": "ferrari",
+   "category": "News",
+   "firstSeen": "2026-12-18T22:05:50.191Z"
+  },
   {
    "title": "Eddie Irvine on Ferrari, Leclerc vs Hamilton and Antonelli",
    "summary": "Eddie Irvine is an F1 cult hero, having battled his way to a race seat at Ferrari, reached the top step of the podium, and come agonisingly close to winning the sport’s ultimate prize: the Drivers’ World Championship title.",
@@ -949,22 +968,6 @@
     "williams"
    ],
    "team": "williams",
-   "category": "News",
-   "firstSeen": "2026-12-15T16:03:25.098Z"
-  },
-  {
-   "title": "Exklusiv: Lando Norris blickt auf sein Weltmeisterjahr zurück",
-   "summary": "Im exklusiven Gespräch am Schauplatz des grössten Triumphs seiner Karriere reflektiert Lando Norris die turbulenten zwölf Monate als Formel-1-Weltmeister",
-   "url": "https://www.formel1.de/nc/150342",
-   "date": "2026-12-15T15:47:05.000Z",
-   "source": "Formel1.de",
-   "sourceId": "formel1de",
-   "lang": "de",
-   "drivers": [
-    "norris"
-   ],
-   "teams": [],
-   "team": "mclaren",
    "category": "News",
    "firstSeen": "2026-12-15T16:03:25.098Z"
   }
