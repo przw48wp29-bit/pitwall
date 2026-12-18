@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-17T22:10:50.059Z",
+ "updatedAt": "2026-12-18T10:37:10.928Z",
  "feeds": {
   "formel1de": {
    "ok": true
@@ -9,6 +9,88 @@
   }
  },
  "items": [
+  {
+   "title": "Ferrari announce another senior departure after Vasseur exit",
+   "summary": "Ferrari’s Head of Track Engineering, Matteo Togninalli, has left the team days after Fred Vasseur resigned with immediate effect.",
+   "url": "https://www.formula1.com/en/latest/article/ferrari-announce-another-senior-departure-in-the-wake-of-vasseurs-resignation.4X6FSLAq0doHVRa0GbZKqf",
+   "date": "2026-12-18T10:37:10.355Z",
+   "source": "Formula1.com",
+   "sourceId": "f1com",
+   "lang": "en",
+   "drivers": [],
+   "teams": [
+    "ferrari"
+   ],
+   "team": "ferrari",
+   "category": "News",
+   "firstSeen": "2026-12-18T10:37:10.355Z"
+  },
+  {
+   "title": "Warum Audi in der Formel 1 vor 2028 keine grösseren Sprünge erwartet",
+   "summary": "Teamchef Mattia Binotto spricht über den Audi-Fahrplan der nächsten Jahre und erklärt, warum grössere Sprünge nach vorne in der Saison 2027 unrealistisch sind",
+   "url": "https://www.formel1.de/nc/150368",
+   "date": "2026-12-18T09:45:05.000Z",
+   "source": "Formel1.de",
+   "sourceId": "formel1de",
+   "lang": "de",
+   "drivers": [],
+   "teams": [
+    "audi"
+   ],
+   "team": "audi",
+   "category": "News",
+   "firstSeen": "2026-12-18T10:37:10.355Z"
+  },
+  {
+   "title": "Matteo Togninalli verlässt Ferrari kurz nach Frederic Vasseur",
+   "summary": "Nach Teamchef Frederic Vasseur verlässt auch Matteo Togninalli Ferrari - Die Scuderia hat die Trennung am Freitagmorgen bekanntgegeben",
+   "url": "https://www.formel1.de/nc/150367",
+   "date": "2026-12-18T08:21:57.000Z",
+   "source": "Formel1.de",
+   "sourceId": "formel1de",
+   "lang": "de",
+   "drivers": [],
+   "teams": [
+    "ferrari"
+   ],
+   "team": "ferrari",
+   "category": "News",
+   "firstSeen": "2026-12-18T10:37:10.355Z"
+  },
+  {
+   "title": "George Russells schmerzhafte Lektionen am \"Tiefpunkt des Zyklus\"",
+   "summary": "Nach der schwierigsten Saison seiner Karriere durchwühlt George Russell die Trümmer eines charakterbildenden Formel-1-Jahres auf der Suche nach Goldstücken",
+   "url": "https://www.formel1.de/nc/150366",
+   "date": "2026-12-18T07:13:04.000Z",
+   "source": "Formel1.de",
+   "sourceId": "formel1de",
+   "lang": "de",
+   "drivers": [
+    "russell"
+   ],
+   "teams": [],
+   "team": "mercedes",
+   "category": "News",
+   "firstSeen": "2026-12-18T10:37:10.355Z"
+  },
+  {
+   "title": "Lewis Hamilton fuhr mit seinem Ferrari F40 in Monza nur 200 Meter",
+   "summary": "Lewis Hamiltons Auftritt mit dem Ferrari F40 beim Italien-Grand-Prix wirkte wie eine grosse Ankunft: Tatsächlich fuhr der Formel-1-Star nur rund 200 Meter selbst",
+   "url": "https://www.formel1.de/nc/150365",
+   "date": "2026-12-18T05:42:04.000Z",
+   "source": "Formel1.de",
+   "sourceId": "formel1de",
+   "lang": "de",
+   "drivers": [
+    "hamilton"
+   ],
+   "teams": [
+    "ferrari"
+   ],
+   "team": "ferrari",
+   "category": "News",
+   "firstSeen": "2026-12-18T10:37:10.355Z"
+  },
   {
    "title": "Hinter den Kulissen bei Ferraris bemerkenswertem Weihnachtsessen",
    "summary": "Zwei Tage nach Frederic Vasseurs Abschied musste CEO Benedetto Vigna bei Ferraris Weihnachtsessen mit den Medien eine Flut von Fragen beantworten",
@@ -893,84 +975,6 @@
    "teams": [],
    "team": null,
    "category": "Rennen",
-   "firstSeen": "2026-12-14T21:00:12.928Z"
-  },
-  {
-   "title": "Why Vasseur has walked away from Ferrari on his own terms",
-   "summary": "Following the news that Fred Vasseur has resigned from his role as Ferrari Team Principal, Lawrence Barretto examines what led up to his departure, as well as what steps the team might take next.",
-   "url": "https://www.formula1.com/en/latest/article/analysis-why-vasseur-has-decided-to-walk-away-from-ferrari-on-his-own-terms.3qMCaRCX9s8FMyjfWcCww8",
-   "date": "2026-12-14T20:59:12.928Z",
-   "source": "Formula1.com",
-   "sourceId": "f1com",
-   "lang": "en",
-   "drivers": [],
-   "teams": [
-    "ferrari"
-   ],
-   "team": "ferrari",
-   "category": "News",
-   "firstSeen": "2026-12-14T21:00:12.928Z"
-  },
-  {
-   "title": "The key moments of Vasseur’s stint as Ferrari team boss",
-   "summary": "On Monday morning, Ferrari made the shock announcement that they had accepted Fred Vasseur’s resignation as Team Principal – ending a four-year stint full of highs, lows and everything in between. With the dust settling on the news, F1.com presents a timeline of the Frenchman’s journey in red …",
-   "url": "https://www.formula1.com/en/latest/article/timeline-the-key-moments-of-vasseurs-stint-as-ferrari-team-boss.6ikRrdum3n7hHK64L8B3W4",
-   "date": "2026-12-14T20:58:12.928Z",
-   "source": "Formula1.com",
-   "sourceId": "f1com",
-   "lang": "en",
-   "drivers": [],
-   "teams": [
-    "ferrari"
-   ],
-   "team": "ferrari",
-   "category": "News",
-   "firstSeen": "2026-12-14T21:00:12.928Z"
-  },
-  {
-   "title": "The statistics from Vasseur’s four-season reign at Ferrari",
-   "summary": "F1.com takes a look at the key numbers and statistics from Fred Vasseur's time at Ferrari following news of the Frenchman's resignation.",
-   "url": "https://www.formula1.com/en/latest/article/in-numbers-the-statistics-from-vasseurs-four-season-reign-as-ferrari-team-principal.2y7Z9myfK0hLR9zUk4I8Pu",
-   "date": "2026-12-14T20:57:12.928Z",
-   "source": "Formula1.com",
-   "sourceId": "f1com",
-   "lang": "en",
-   "drivers": [],
-   "teams": [
-    "ferrari"
-   ],
-   "team": "ferrari",
-   "category": "News",
-   "firstSeen": "2026-12-14T21:00:12.928Z"
-  },
-  {
-   "title": "VOTE: Choose your favourite race of the 2026 Formula 1 season",
-   "summary": "A new generation of cars, a new World Champion and plenty of memorable moments – the 2026 Formula 1 season has given us plenty to look back on. But which race was your favourite? Watch the highlights and cast your vote below!",
-   "url": "https://www.formula1.com/en/latest/article/vote-choose-your-favourite-race-of-the-2026-formula-1-season.4a7oIJIq0RiqyfUrrTH5pr",
-   "date": "2026-12-14T20:56:12.928Z",
-   "source": "Formula1.com",
-   "sourceId": "f1com",
-   "lang": "en",
-   "drivers": [],
-   "teams": [],
-   "team": null,
-   "category": "Rennen",
-   "firstSeen": "2026-12-14T21:00:12.928Z"
-  },
-  {
-   "title": "Ferrari chairman John Elkann reacts to Vasseur’s departure",
-   "summary": "John Elkann, Executive Chairman at Ferrari, has shared his response to the resignation of Team Principal Fred Vasseur.",
-   "url": "https://www.formula1.com/en/latest/article/ferrari-chairman-john-elkann-reacts-to-vasseurs-departure.3EHfjUFbQjrn30M8obOEfi",
-   "date": "2026-12-14T20:55:12.928Z",
-   "source": "Formula1.com",
-   "sourceId": "f1com",
-   "lang": "en",
-   "drivers": [],
-   "teams": [
-    "ferrari"
-   ],
-   "team": "ferrari",
-   "category": "News",
    "firstSeen": "2026-12-14T21:00:12.928Z"
   }
  ]
