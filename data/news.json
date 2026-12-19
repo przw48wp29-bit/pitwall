@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-19T10:06:24.545Z",
+ "updatedAt": "2026-12-19T15:29:14.794Z",
  "feeds": {
   "formel1de": {
    "ok": true
@@ -9,6 +9,54 @@
   }
  },
  "items": [
+  {
+   "title": "Whatever happened to these one-time Grand Prix racers?",
+   "summary": "It would be difficult to find a racer who’d say no to the offer of an F1 drive, even if it only lasted for one Grand Prix – but what happened to those who took up the opportunity?",
+   "url": "https://www.formula1.com/en/latest/article/from-hirakawa-to-sarrazin-whatever-happened-to-these-one-time-grand-prix-racers.QJAdoNtBDiXvoOZAxaROy",
+   "date": "2026-12-19T15:29:14.763Z",
+   "source": "Formula1.com",
+   "sourceId": "f1com",
+   "lang": "en",
+   "drivers": [],
+   "teams": [],
+   "team": null,
+   "category": "Rennen",
+   "firstSeen": "2026-12-19T15:29:14.763Z"
+  },
+  {
+   "title": "\"Kimi Day\" in Imola: Antonelli feiert F1-Titel mit 20.000 Fans",
+   "summary": "Mehr als 20.000 Fans feiern Formel-1-Weltmeister Kimi Antonelli in Imola - mit zwölf Runden im Mercedes und einem Auftritt der an Valentino Rossi erinnert",
+   "url": "https://www.formel1.de/nc/150379",
+   "date": "2026-12-19T13:51:05.000Z",
+   "source": "Formel1.de",
+   "sourceId": "formel1de",
+   "lang": "de",
+   "drivers": [
+    "antonelli"
+   ],
+   "teams": [
+    "mercedes"
+   ],
+   "team": "mercedes",
+   "category": "News",
+   "firstSeen": "2026-12-19T15:29:14.763Z"
+  },
+  {
+   "title": "Berger \"nicht überrascht\" über Vasseur-Aus: \"Erfolge nicht eingetreten\"",
+   "summary": "Gerhard Berger überrascht der Rücktritt von Fred Vasseur bei Ferrari überhaupt nicht und deutet an, welche Rolle Vasseurs Gesundheit gespielt haben könnte",
+   "url": "https://www.formel1.de/nc/150378",
+   "date": "2026-12-19T11:44:04.000Z",
+   "source": "Formel1.de",
+   "sourceId": "formel1de",
+   "lang": "de",
+   "drivers": [],
+   "teams": [
+    "ferrari"
+   ],
+   "team": "ferrari",
+   "category": "News",
+   "firstSeen": "2026-12-19T15:29:14.763Z"
+  },
   {
    "title": "Cadillac eröffnet Motorenwerk für den Formel-1-V8 ab 2030",
    "summary": "General Motors hat in North Carolina ein neues Werk für Cadillacs Formel-1-Motoren eröffnet - Bis Januar soll das Team dort auf 350 Beschäftigte wachsen",
@@ -918,58 +966,6 @@
    "team": "ferrari",
    "category": "News",
    "firstSeen": "2026-12-16T07:42:44.488Z"
-  },
-  {
-   "title": "Toto Wolff ahnte schon 2018, dass Kimi Antonelli Weltmeister werden kann",
-   "summary": "Mercedes-Teamchef Toto Wolff hat schon 2018, als Kimi Antonelli gerade einmal elf Jahre alt war, daran geglaubt, dass der Italiener Formel-1-Weltmeister werden kann",
-   "url": "https://www.formel1.de/nc/150343",
-   "date": "2026-12-15T17:06:04.000Z",
-   "source": "Formel1.de",
-   "sourceId": "formel1de",
-   "lang": "de",
-   "drivers": [
-    "antonelli"
-   ],
-   "teams": [
-    "mercedes"
-   ],
-   "team": "mercedes",
-   "category": "News",
-   "firstSeen": "2026-12-16T07:42:44.488Z"
-  },
-  {
-   "title": "Williams announce 2027 season launch and livery reveal date",
-   "summary": "Williams have become the first team to confirm a date for their livery reveal ahead of the 2027 season.",
-   "url": "https://www.formula1.com/en/latest/article/williams-announce-2027-season-launch-and-livery-reveal-date.LNfEmk6vVetEm3hsBmtfK",
-   "date": "2026-12-15T16:03:25.098Z",
-   "source": "Formula1.com",
-   "sourceId": "f1com",
-   "lang": "en",
-   "drivers": [],
-   "teams": [
-    "williams"
-   ],
-   "team": "williams",
-   "category": "News",
-   "firstSeen": "2026-12-15T16:03:25.098Z"
-  },
-  {
-   "title": "Hamilton shares heartfelt reaction as Vasseur leaves Ferrari",
-   "summary": "Lewis Hamilton took to social media to express his gratitude for the support Fred Vasseur offered throughout his motorsport journey.",
-   "url": "https://www.formula1.com/en/latest/article/sharing-this-chapter-has-meant-a-lot-hamilton-shares-heartfelt-reaction-as-vasseur-leaves-ferrari.2dPD1GIhromY2zogaUtYtJ",
-   "date": "2026-12-15T16:02:25.098Z",
-   "source": "Formula1.com",
-   "sourceId": "f1com",
-   "lang": "en",
-   "drivers": [
-    "hamilton"
-   ],
-   "teams": [
-    "ferrari"
-   ],
-   "team": "ferrari",
-   "category": "News",
-   "firstSeen": "2026-12-15T16:03:25.098Z"
   }
  ]
 }
