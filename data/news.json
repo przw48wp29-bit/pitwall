@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-20T10:12:09.402Z",
+ "updatedAt": "2026-12-20T15:42:22.265Z",
  "feeds": {
   "formel1de": {
    "ok": true
@@ -9,6 +9,52 @@
   }
  },
  "items": [
+  {
+   "title": "What Antonelli’s breakthrough F1 title win means to Italy",
+   "summary": "Kimi Antonelli wrote his name into the history books in 2026 by becoming F1’s youngest-ever World Champion at just 20 years of age, and only the third Italian driver to claim the sport’s ultimate prize.",
+   "url": "https://www.formula1.com/en/latest/article/how-antonelli-turned-rookie-tears-into-an-f1-world-title-and-what-his-success-means-to-italy.aOqbneq3JQei9dTG7xXDH",
+   "date": "2026-12-20T15:42:22.099Z",
+   "source": "Formula1.com",
+   "sourceId": "f1com",
+   "lang": "en",
+   "drivers": [
+    "antonelli"
+   ],
+   "teams": [],
+   "team": "mercedes",
+   "category": "Rennen",
+   "firstSeen": "2026-12-20T15:42:22.099Z"
+  },
+  {
+   "title": "Why each F1 driver chose their racing number",
+   "summary": "From honouring childhood idols to marking karting success, discover why each of the 22 current drivers selected their number.",
+   "url": "https://www.formula1.com/en/latest/article/why-each-f1-driver-chose-their-racing-number.7msNT4IyCBFVPHE8VnTRj2",
+   "date": "2026-12-20T15:41:22.099Z",
+   "source": "Formula1.com",
+   "sourceId": "f1com",
+   "lang": "en",
+   "drivers": [],
+   "teams": [],
+   "team": null,
+   "category": "News",
+   "firstSeen": "2026-12-20T15:42:22.099Z"
+  },
+  {
+   "title": "Kimi Antonellis erste Autogrammkarte als Weltmeister ist ein Einzelstück",
+   "summary": "Kimi Antonelli hat seine erste Karte als Formel-1-Weltmeister unterschrieben - Das Einzelstück wird unter Bestellungen einer Topps-Serie verlost",
+   "url": "https://www.formel1.de/nc/150383",
+   "date": "2026-12-20T12:07:05.000Z",
+   "source": "Formel1.de",
+   "sourceId": "formel1de",
+   "lang": "de",
+   "drivers": [
+    "antonelli"
+   ],
+   "teams": [],
+   "team": "mercedes",
+   "category": "News",
+   "firstSeen": "2026-12-20T15:42:22.099Z"
+  },
   {
    "title": "Formel-1-Wintertests 2027: Alle Termine, Infos und Hintergründe",
    "summary": "Wann und wo die Formel 1 vor der Saison 2027 testet, wie viel Fahrzeit die Piloten bekommen, welche Regeln gelten und wie aussagekräftig die Rundenzeiten sind",
@@ -916,52 +962,6 @@
    "team": null,
    "category": "News",
    "firstSeen": "2026-12-16T18:58:12.914Z"
-  },
-  {
-   "title": "Warum es für George Russell 2027 \"viel einfacher\" werden sollte",
-   "summary": "Toto Wolff ist überzeugt, dass George Russell in der Saison 2027 zurückschlagen wird, weil er jetzt weiss, dass sein Teamkollege eine deutlich grössere Gefahr darstellt",
-   "url": "https://www.formel1.de/nc/150348",
-   "date": "2026-12-16T08:41:04.000Z",
-   "source": "Formel1.de",
-   "sourceId": "formel1de",
-   "lang": "de",
-   "drivers": [
-    "russell"
-   ],
-   "teams": [],
-   "team": "mercedes",
-   "category": "News",
-   "firstSeen": "2026-12-16T18:58:12.914Z"
-  },
-  {
-   "title": "Which drivers made the overall 2026 Power Rankings list?",
-   "summary": "In an incredible sophomore season, it was Kimi Antonelli who walked away with the 2026 Drivers’ Championship title. But did the Italian also top the Power Rankings table? And who else impressed our judges over the course of the campaign? Check out the final leaderboard below …",
-   "url": "https://www.formula1.com/en/latest/article/power-rankings-who-did-our-judges-rate-as-the-best-driver-of-2026.2WwUH8w58veCle7IYChIuM",
-   "date": "2026-12-16T07:42:44.488Z",
-   "source": "Formula1.com",
-   "sourceId": "f1com",
-   "lang": "en",
-   "drivers": [
-    "antonelli"
-   ],
-   "teams": [],
-   "team": "mercedes",
-   "category": "News",
-   "firstSeen": "2026-12-16T07:42:44.488Z"
-  },
-  {
-   "title": "Remembering Hazel Chapman, F1’s pioneering female team owner",
-   "summary": "F1.com looks back at the incredible story of Hazel Chapman, co-founder of Lotus with husband Colin.",
-   "url": "https://www.formula1.com/en/latest/article/she-wasnt-scared-of-anything-remembering-hazel-chapman-f1s-pioneering-female-team-owner.6hOIYXtr6Cpv7iZcKbtEk2",
-   "date": "2026-12-16T07:41:44.488Z",
-   "source": "Formula1.com",
-   "sourceId": "f1com",
-   "lang": "en",
-   "drivers": [],
-   "teams": [],
-   "team": null,
-   "category": "News",
-   "firstSeen": "2026-12-16T07:42:44.488Z"
   }
  ]
 }
