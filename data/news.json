@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-20T15:42:22.265Z",
+ "updatedAt": "2026-12-20T20:08:14.752Z",
  "feeds": {
   "formel1de": {
    "ok": true
@@ -9,6 +9,20 @@
   }
  },
  "items": [
+  {
+   "title": "Gerhard Berger: Wäre nach der Formel 1 beinahe für Volkswagen Dakar gefahren",
+   "summary": "Gerhard Berger hätte nach seiner Formel-1-Karriere beinahe die Rallye Dakar bestritten - Warum ihn VW nach Marokko einlud und er letztlich doch absagte",
+   "url": "https://www.formel1.de/nc/150384",
+   "date": "2026-12-20T15:48:04.000Z",
+   "source": "Formel1.de",
+   "sourceId": "formel1de",
+   "lang": "de",
+   "drivers": [],
+   "teams": [],
+   "team": null,
+   "category": "News",
+   "firstSeen": "2026-12-20T20:08:14.628Z"
+  },
   {
    "title": "What Antonelli’s breakthrough F1 title win means to Italy",
    "summary": "Kimi Antonelli wrote his name into the history books in 2026 by becoming F1’s youngest-ever World Champion at just 20 years of age, and only the third Italian driver to claim the sport’s ultimate prize.",
@@ -946,20 +960,6 @@
     "ferrari"
    ],
    "team": "ferrari",
-   "category": "News",
-   "firstSeen": "2026-12-16T18:58:12.914Z"
-  },
-  {
-   "title": "Stefano Domenicali: Offener Brief an die Formel-1-Fans",
-   "summary": "Stefano Domenicali bedankt sich in einem offenen Brief bei allen Formel-1-Fans und gibt den Anhängern der Königsklasse zudem ein \"sehr persönliches Versprechen\"",
-   "url": "https://www.formel1.de/nc/150349",
-   "date": "2026-12-16T09:54:44.000Z",
-   "source": "Formel1.de",
-   "sourceId": "formel1de",
-   "lang": "de",
-   "drivers": [],
-   "teams": [],
-   "team": null,
    "category": "News",
    "firstSeen": "2026-12-16T18:58:12.914Z"
   }
