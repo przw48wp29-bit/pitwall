@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-19T19:51:34.607Z",
+ "updatedAt": "2026-12-20T10:12:09.402Z",
  "feeds": {
   "formel1de": {
    "ok": true
@@ -9,6 +9,36 @@
   }
  },
  "items": [
+  {
+   "title": "Formel-1-Wintertests 2027: Alle Termine, Infos und Hintergründe",
+   "summary": "Wann und wo die Formel 1 vor der Saison 2027 testet, wie viel Fahrzeit die Piloten bekommen, welche Regeln gelten und wie aussagekräftig die Rundenzeiten sind",
+   "url": "https://www.formel1.de/nc/150382",
+   "date": "2026-12-20T09:16:05.000Z",
+   "source": "Formel1.de",
+   "sourceId": "formel1de",
+   "lang": "de",
+   "drivers": [],
+   "teams": [],
+   "team": null,
+   "category": "Regeln",
+   "firstSeen": "2026-12-20T10:12:09.322Z"
+  },
+  {
+   "title": "Warum Toto Wolff keine Stallregie mag: \"Wirft Schatten auf eine Meisterschaft\"",
+   "summary": "Obwohl auch Mercedes in der Formel 1 manchmal eine Teamorder einsetzt, vermeidet es Toto Wolff nach Möglichkeit - Der Teamchef erklärt seine Beweggründe",
+   "url": "https://www.formel1.de/nc/150381",
+   "date": "2026-12-20T06:42:04.000Z",
+   "source": "Formel1.de",
+   "sourceId": "formel1de",
+   "lang": "de",
+   "drivers": [],
+   "teams": [
+    "mercedes"
+   ],
+   "team": "mercedes",
+   "category": "News",
+   "firstSeen": "2026-12-20T10:12:09.322Z"
+  },
   {
    "title": "Which drivers made the most profit for bettors in 2026?",
    "summary": "We look at how much profit bettors would have earned backing each driver in every race.",
@@ -930,40 +960,6 @@
    "drivers": [],
    "teams": [],
    "team": null,
-   "category": "News",
-   "firstSeen": "2026-12-16T07:42:44.488Z"
-  },
-  {
-   "title": "Red Bull confirm departure of Lambiase as new structure announced",
-   "summary": "Following the departure of Gianpiero Lambiase, best known for his stint as Max Verstappen’s race engineer, Red Bull have unveiled their new racing structure for 2027 and beyond.",
-   "url": "https://www.formula1.com/en/latest/article/red-bull-confirm-departure-of-verstappens-race-engineer-lambiase-as-new-racing-structure-announced.2vRviEoMAm2XpxZmGMkEQH",
-   "date": "2026-12-16T07:40:44.488Z",
-   "source": "Formula1.com",
-   "sourceId": "f1com",
-   "lang": "en",
-   "drivers": [
-    "max_verstappen"
-   ],
-   "teams": [
-    "red_bull"
-   ],
-   "team": "red_bull",
-   "category": "Rennen",
-   "firstSeen": "2026-12-16T07:42:44.488Z"
-  },
-  {
-   "title": "Cadillac-Umbau geht weiter: Hynes und Symonds verlassen das Team",
-   "summary": "Mit Marc Hynes und Pat Symonds verlassen zwei weitere Weggefährten aus der Ära von Ex-Teamchef Graeme Lowdon das Cadillac-Formel-1-Team",
-   "url": "https://www.formel1.de/nc/150347",
-   "date": "2026-12-16T07:20:39.000Z",
-   "source": "Formel1.de",
-   "sourceId": "formel1de",
-   "lang": "de",
-   "drivers": [],
-   "teams": [
-    "cadillac"
-   ],
-   "team": "cadillac",
    "category": "News",
    "firstSeen": "2026-12-16T07:42:44.488Z"
   }
