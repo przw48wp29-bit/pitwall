@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-20T20:08:14.752Z",
+ "updatedAt": "2026-12-21T11:55:00.086Z",
  "feeds": {
   "formel1de": {
    "ok": true
@@ -9,6 +9,121 @@
   }
  },
  "items": [
+  {
+   "title": "The story behind 12 striking images from the 2026 season",
+   "summary": "After F1 photographer Alex O’Connor spent the year documenting the highs and lows of an exhilarating season, we asked him to give us the lowdown on some of his favourite images.",
+   "url": "https://www.formula1.com/en/latest/article/the-story-behind-12-of-the-most-striking-images-from-the-2026-season.2wPp4sweK5lPh6jn3WBS0T",
+   "date": "2026-12-21T11:55:00.075Z",
+   "source": "Formula1.com",
+   "sourceId": "f1com",
+   "lang": "en",
+   "drivers": [],
+   "teams": [],
+   "team": null,
+   "category": "News",
+   "firstSeen": "2026-12-21T11:55:00.075Z"
+  },
+  {
+   "title": "Nach \"Heuchler\"-Kritik von Elon Musk: Lewis Hamilton schlägt zurück",
+   "summary": "Nachdem Elon Musk ihn auf X als \"Heuchler\" bezeichnet hat, wehrt sich Lewis Hamilton auf Instagram und erklärt, worum es ihm eigentlich geht",
+   "url": "https://www.formel1.de/nc/150390",
+   "date": "2026-12-21T11:23:04.000Z",
+   "source": "Formel1.de",
+   "sourceId": "formel1de",
+   "lang": "de",
+   "drivers": [
+    "hamilton"
+   ],
+   "teams": [],
+   "team": "ferrari",
+   "category": "News",
+   "firstSeen": "2026-12-21T11:55:00.075Z"
+  },
+  {
+   "title": "Letztes Upgrade unnötig? Was Vasseur rückblickend anders machen würde",
+   "summary": "Rückblickend hätte Ferrari die SF-26-Entwicklung früher stoppen können - Doch Ex-Teamchef Frederic Vasseur weiss, warum solche Entscheidungen so schwierig sind",
+   "url": "https://www.formel1.de/nc/150389",
+   "date": "2026-12-21T10:19:04.000Z",
+   "source": "Formel1.de",
+   "sourceId": "formel1de",
+   "lang": "de",
+   "drivers": [],
+   "teams": [
+    "ferrari"
+   ],
+   "team": "ferrari",
+   "category": "Technik",
+   "firstSeen": "2026-12-21T11:55:00.075Z"
+  },
+  {
+   "title": "Vom Doppelweltmeister auf Platz 4: McLaren nennt zwei entscheidende Gründe",
+   "summary": "Warum McLaren nach zwei WM-Titeln auf Platz 4 abgestürzt ist und welchen Nachteil das Team trotz identischer Mercedes-Motoren gegenüber dem Werksteam hatte",
+   "url": "https://www.formel1.de/nc/150388",
+   "date": "2026-12-21T10:15:58.000Z",
+   "source": "Formel1.de",
+   "sourceId": "formel1de",
+   "lang": "de",
+   "drivers": [],
+   "teams": [
+    "mercedes",
+    "mclaren"
+   ],
+   "team": "mclaren",
+   "category": "News",
+   "firstSeen": "2026-12-21T11:55:00.075Z"
+  },
+  {
+   "title": "Warum Verstappen und Lambiase selbst nach Siegen noch gemeckert haben",
+   "summary": "Gianpiero Lambiase räumt ein, dass die Zusammenarbeit mit ihm und Max Verstappen für den Rest des Red-Bull-Teams manchmal ziemlich anstrengend war",
+   "url": "https://www.formel1.de/nc/150387",
+   "date": "2026-12-21T08:47:54.000Z",
+   "source": "Formel1.de",
+   "sourceId": "formel1de",
+   "lang": "de",
+   "drivers": [
+    "max_verstappen"
+   ],
+   "teams": [
+    "red_bull"
+   ],
+   "team": "red_bull",
+   "category": "News",
+   "firstSeen": "2026-12-21T11:55:00.075Z"
+  },
+  {
+   "title": "Steiner rät Oscar Piastri: Trotz McLaren-Vertrag F1-Markt im Blick behalten",
+   "summary": "Günther Steiner glaubt, Oscar Piastri müsse sich trotz seines McLaren-Vertrags nach anderen Möglichkeiten in der Formel 1 umsehen",
+   "url": "https://www.formel1.de/nc/150386",
+   "date": "2026-12-21T07:12:04.000Z",
+   "source": "Formel1.de",
+   "sourceId": "formel1de",
+   "lang": "de",
+   "drivers": [
+    "piastri"
+   ],
+   "teams": [
+    "mclaren"
+   ],
+   "team": "mclaren",
+   "category": "Transfer",
+   "firstSeen": "2026-12-21T11:55:00.075Z"
+  },
+  {
+   "title": "Audi-Teamchef verrät: Erster Formel-1-Shakedown war \"eine Katastrophe\"",
+   "summary": "Audi-Teamchef Mattia Binotto blickt auf den Shakedown im Januar zurück und erklärt, warum beim neuen Werksteam anschliessend grosse Zweifel bestanden",
+   "url": "https://www.formel1.de/nc/150385",
+   "date": "2026-12-21T05:51:04.000Z",
+   "source": "Formel1.de",
+   "sourceId": "formel1de",
+   "lang": "de",
+   "drivers": [],
+   "teams": [
+    "audi"
+   ],
+   "team": "audi",
+   "category": "News",
+   "firstSeen": "2026-12-21T11:55:00.075Z"
+  },
   {
    "title": "Gerhard Berger: Wäre nach der Formel 1 beinahe für Volkswagen Dakar gefahren",
    "summary": "Gerhard Berger hätte nach seiner Formel-1-Karriere beinahe die Rallye Dakar bestritten - Warum ihn VW nach Marokko einlud und er letztlich doch absagte",
@@ -838,123 +953,6 @@
    "lang": "en",
    "drivers": [
     "leclerc"
-   ],
-   "teams": [
-    "ferrari"
-   ],
-   "team": "ferrari",
-   "category": "News",
-   "firstSeen": "2026-12-16T18:58:12.914Z"
-  },
-  {
-   "title": "A letter from Formula 1 President & CEO Stefano Domenicali",
-   "summary": "Formula 1 President & CEO Stefano Domenicali has written a letter to all F1 fans, celebrating an extraordinary 2026 season and thanking them for the passion that makes the sport so special.",
-   "url": "https://www.formula1.com/en/latest/article/a-letter-to-f1-fans-from-formula-1-president-and-ceo-stefano-domenicali.3430NGHu37FWLFcKLKe58K",
-   "date": "2026-12-16T18:49:12.914Z",
-   "source": "Formula1.com",
-   "sourceId": "f1com",
-   "lang": "en",
-   "drivers": [],
-   "teams": [],
-   "team": null,
-   "category": "News",
-   "firstSeen": "2026-12-16T18:58:12.914Z"
-  },
-  {
-   "title": "\"Leben steht an erster Stelle\": Ferrari-Boss erklärt Vasseurs Rücktritt",
-   "summary": "Ferrari-Geschäftsführer Benedetto Vigna bestätigt persönliche Gründe für den Abschied von Frederic Vasseur und macht eine klare Ansage an die eigenen Stars",
-   "url": "https://www.formel1.de/nc/150355",
-   "date": "2026-12-16T18:23:42.000Z",
-   "source": "Formel1.de",
-   "sourceId": "formel1de",
-   "lang": "de",
-   "drivers": [],
-   "teams": [
-    "ferrari"
-   ],
-   "team": "ferrari",
-   "category": "News",
-   "firstSeen": "2026-12-16T18:58:12.914Z"
-  },
-  {
-   "title": "Die Parallelen zwischen Frederic Vasseur und seinen Vorgängern bei Ferrari",
-   "summary": "Nach vier Jahren an der Spitze von Ferrari hinterlässt Frederic Vasseur mit seinem Rücktritt eine Lücke - und eine Bilanz, die der seiner Vorgänger ähnelt",
-   "url": "https://www.formel1.de/nc/150354",
-   "date": "2026-12-16T17:03:04.000Z",
-   "source": "Formel1.de",
-   "sourceId": "formel1de",
-   "lang": "de",
-   "drivers": [],
-   "teams": [
-    "ferrari"
-   ],
-   "team": "ferrari",
-   "category": "News",
-   "firstSeen": "2026-12-16T18:58:12.914Z"
-  },
-  {
-   "title": "Audi, Ferrari, Mercedes & Co: Wann die neuen F1-Autos 2027 kommen",
-   "summary": "Nichts verpassen: Alle Termine, Fotos, Infos der Design- und Autovorstellungen von Audi, Ferrari, McLaren, Mercedes, Red Bull und Co. für die Formel-1-Saison 2027",
-   "url": "https://www.formel1.de/nc/150351",
-   "date": "2026-12-16T17:00:00.000Z",
-   "source": "Formel1.de",
-   "sourceId": "formel1de",
-   "lang": "de",
-   "drivers": [],
-   "teams": [
-    "mercedes",
-    "red_bull",
-    "ferrari",
-    "mclaren",
-    "audi"
-   ],
-   "team": "mercedes",
-   "category": "News",
-   "firstSeen": "2026-12-16T18:58:12.914Z"
-  },
-  {
-   "title": "Nadal als Vorbild: Isack Hadjar über das richtige Mindset für die Formel 1",
-   "summary": "Isack Hadjar erklärt, wie ihm die Worte von Rafael Nadal geholfen haben zu verstehen, warum der Wettkampf selbst wichtiger ist als der Sieg",
-   "url": "https://www.formel1.de/nc/150353",
-   "date": "2026-12-16T15:30:04.000Z",
-   "source": "Formel1.de",
-   "sourceId": "formel1de",
-   "lang": "de",
-   "drivers": [
-    "hadjar"
-   ],
-   "teams": [],
-   "team": "red_bull",
-   "category": "Rennen",
-   "firstSeen": "2026-12-16T18:58:12.914Z"
-  },
-  {
-   "title": "Lando Norris über Karriereende: Will nicht so lange wie Lewis Hamilton fahren",
-   "summary": "Lando Norris plant sein Leben langfristig und schaut jetzt bereits auf die Zeit nach der Formel 1 - Einen konkreten Zeitplan für ein Karriereende gibt es aber noch nicht",
-   "url": "https://www.formel1.de/nc/150352",
-   "date": "2026-12-16T14:01:04.000Z",
-   "source": "Formel1.de",
-   "sourceId": "formel1de",
-   "lang": "de",
-   "drivers": [
-    "norris",
-    "hamilton"
-   ],
-   "teams": [],
-   "team": "mclaren",
-   "category": "News",
-   "firstSeen": "2026-12-16T18:58:12.914Z"
-  },
-  {
-   "title": "Ferrari fehlen bis zu 40 PS? Ex-Teamchef Vasseur erklärt, warum das zu kurz greift",
-   "summary": "Lewis Hamilton sieht die aktuelle Schwäche von Ferrari vor allem beim Motor - doch Ex-Teamchef Frederic Vasseur erklärt, warum die Ursachen deutlich komplexer sind",
-   "url": "https://www.formel1.de/nc/150350",
-   "date": "2026-12-16T11:21:04.000Z",
-   "source": "Formel1.de",
-   "sourceId": "formel1de",
-   "lang": "de",
-   "drivers": [
-    "hamilton"
    ],
    "teams": [
     "ferrari"
