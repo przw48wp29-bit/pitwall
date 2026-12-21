@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-21T11:55:00.086Z",
+ "updatedAt": "2026-12-21T21:07:08.225Z",
  "feeds": {
   "formel1de": {
    "ok": true
@@ -9,6 +9,122 @@
   }
  },
  "items": [
+  {
+   "title": "Cadillac’s best and worst moments from 2026",
+   "summary": "Cadillac's first season in F1 brought plenty of highs and lows, as well as several learnings for the future.",
+   "url": "https://www.formula1.com/en/latest/article/end-of-year-report-cadillacs-best-and-worst-moments-from-2026-and-driver-head-to-heads.3b1czPNnNKFfEt6tWtxZC3",
+   "date": "2026-12-21T21:07:08.214Z",
+   "source": "Formula1.com",
+   "sourceId": "f1com",
+   "lang": "en",
+   "drivers": [],
+   "teams": [
+    "cadillac"
+   ],
+   "team": "cadillac",
+   "category": "News",
+   "firstSeen": "2026-12-21T21:07:08.214Z"
+  },
+  {
+   "title": "The best special liveries of the 2026 F1 season",
+   "summary": "There were some great one-off liveries and paint schemes across this season of Formula 1. Take a look back at the top picks from the teams.",
+   "url": "https://www.formula1.com/en/latest/article/from-a-michael-schumacher-special-to-a-godzilla-takeover-the-best-special-liveries-of-the-2026-f1-season.oYPKeDlmd3VRDbW0s0uUk",
+   "date": "2026-12-21T21:06:08.214Z",
+   "source": "Formula1.com",
+   "sourceId": "f1com",
+   "lang": "en",
+   "drivers": [],
+   "teams": [],
+   "team": null,
+   "category": "News",
+   "firstSeen": "2026-12-21T21:07:08.214Z"
+  },
+  {
+   "title": "Andy Cowell departs as Aston Martin confirm new addition",
+   "summary": "Aston Martin have announced that former Team Principal Andy Cowell will leave at the end of December.",
+   "url": "https://www.formula1.com/en/latest/article/andy-cowell-departs-aston-martin-as-team-confirm-new-senior-addition.2T31IZYK1F9xIe4HeBTJ8l",
+   "date": "2026-12-21T21:05:08.214Z",
+   "source": "Formula1.com",
+   "sourceId": "f1com",
+   "lang": "en",
+   "drivers": [],
+   "teams": [
+    "aston_martin"
+   ],
+   "team": "aston_martin",
+   "category": "News",
+   "firstSeen": "2026-12-21T21:07:08.214Z"
+  },
+  {
+   "title": "Isack Hadjar: Spektakulärer 36-Meter-Sprung bei Off-Road-Challenge",
+   "summary": "Formel-1-Pilot Isack Hadjar springt mit einem Dakar-Truck 36 Meter weit: Den Red-Bull-Vierkampf gewinnt am Ende WRC-Fahrer Takamoto Katsuta",
+   "url": "https://www.formel1.de/nc/150394",
+   "date": "2026-12-21T17:26:04.000Z",
+   "source": "Formel1.de",
+   "sourceId": "formel1de",
+   "lang": "de",
+   "drivers": [
+    "hadjar"
+   ],
+   "teams": [
+    "red_bull"
+   ],
+   "team": "red_bull",
+   "category": "Rennen",
+   "firstSeen": "2026-12-21T21:07:08.214Z"
+  },
+  {
+   "title": "Arvid Lindblad kündigt an: \"Ich werde nächstes Jahr gut sein\"",
+   "summary": "Arvid Lindblad ist überzeugt davon, dass er 2027 noch stärker sein wird - Was die Statistik über den Vergleich mit seinem Teamkollegen Liam Lawson verrät",
+   "url": "https://www.formel1.de/nc/150393",
+   "date": "2026-12-21T15:34:53.000Z",
+   "source": "Formel1.de",
+   "sourceId": "formel1de",
+   "lang": "de",
+   "drivers": [
+    "arvid_lindblad",
+    "lawson"
+   ],
+   "teams": [],
+   "team": "rb",
+   "category": "News",
+   "firstSeen": "2026-12-21T21:07:08.214Z"
+  },
+  {
+   "title": "Hamilton oder Leclerc? Warum Ferrari keine Nummer eins bestimmen kann",
+   "summary": "Ex-Ferrari-Pilot Eddie Irvine erklärt, warum weder Lewis Hamilton noch Charles Leclerc den Nummer-eins-Status verdient",
+   "url": "https://www.formel1.de/nc/150392",
+   "date": "2026-12-21T14:06:05.000Z",
+   "source": "Formel1.de",
+   "sourceId": "formel1de",
+   "lang": "de",
+   "drivers": [
+    "hamilton",
+    "leclerc"
+   ],
+   "teams": [
+    "ferrari"
+   ],
+   "team": "ferrari",
+   "category": "News",
+   "firstSeen": "2026-12-21T21:07:08.214Z"
+  },
+  {
+   "title": "Andy Cowell geht: Aston Martin schafft ungewöhnlichen Technikposten",
+   "summary": "Aston Martin verpflichtet mit David George einen früheren Weggefährten von Adrian Newey und Honda, dafür verlässt der nächste ehemalige Teamchef den Rennstall",
+   "url": "https://www.formel1.de/nc/150391",
+   "date": "2026-12-21T13:23:51.000Z",
+   "source": "Formel1.de",
+   "sourceId": "formel1de",
+   "lang": "de",
+   "drivers": [],
+   "teams": [
+    "aston_martin"
+   ],
+   "team": "aston_martin",
+   "category": "Technik",
+   "firstSeen": "2026-12-21T21:07:08.214Z"
+  },
   {
    "title": "The story behind 12 striking images from the 2026 season",
    "summary": "After F1 photographer Alex O’Connor spent the year documenting the highs and lows of an exhilarating season, we asked him to give us the lowdown on some of his favourite images.",
@@ -848,112 +964,6 @@
    "sourceId": "f1com",
    "lang": "en",
    "drivers": [],
-   "teams": [
-    "ferrari"
-   ],
-   "team": "ferrari",
-   "category": "News",
-   "firstSeen": "2026-12-16T18:58:12.914Z"
-  },
-  {
-   "title": "Why Antonelli felt his first win unlocked a new level",
-   "summary": "In the latest episode of F1's Beyond The Grid podcast, Kimi Antonelli looked back at how his first Grand Prix victory kickstarted his title-winning 2026 campaign.",
-   "url": "https://www.formula1.com/en/latest/article/it-was-a-big-relief-why-antonelli-felt-his-first-win-was-like-unlocking-a-new-video-game-level.3Q2AYUIWDAmXXuRTp3f8M2",
-   "date": "2026-12-16T18:56:12.914Z",
-   "source": "Formula1.com",
-   "sourceId": "f1com",
-   "lang": "en",
-   "drivers": [
-    "antonelli"
-   ],
-   "teams": [],
-   "team": "mercedes",
-   "category": "Rennen",
-   "firstSeen": "2026-12-16T18:58:12.914Z"
-  },
-  {
-   "title": "F1 fashion picks for the Christmas wardrobe wish list",
-   "summary": "Fashion editors, celebrity stylists and content creators reveal their favourite F1 merchandise and share their tips on how to wear it.",
-   "url": "https://www.formula1.com/en/latest/article/from-racing-jackets-to-everyday-essentials-whats-on-a-fashion-experts-f1-christmas-wish-list.68HU7E72p63e49f1YyaYjH",
-   "date": "2026-12-16T18:55:12.914Z",
-   "source": "Formula1.com",
-   "sourceId": "f1com",
-   "lang": "en",
-   "drivers": [],
-   "teams": [],
-   "team": null,
-   "category": "News",
-   "firstSeen": "2026-12-16T18:58:12.914Z"
-  },
-  {
-   "title": "LEGO continue with Kosterman for 2027 F1 ACADEMY season",
-   "summary": "Esmee Kosterman will return for a sophomore F1 ACADEMY season in 2027.",
-   "url": "https://www.formula1.com/en/latest/article/lego-continue-with-esmee-kosterman-for-2027-f1-academy-season.37oZ5GeAt8yiUgZgkQ0JaQ",
-   "date": "2026-12-16T18:54:12.914Z",
-   "source": "Formula1.com",
-   "sourceId": "f1com",
-   "lang": "en",
-   "drivers": [],
-   "teams": [],
-   "team": null,
-   "category": "News",
-   "firstSeen": "2026-12-16T18:58:12.914Z"
-  },
-  {
-   "title": "The ultimate F1 Christmas gift guide for 2026",
-   "summary": "From official teamwear and LEGO sets to replica helmets, racing games and unforgettable Grand Prix experiences, we've rounded up a selection of gifts for the F1 fans in your life.",
-   "url": "https://www.formula1.com/en/latest/article/the-ultimate-f1-gift-guide-for-2026-the-best-christmas-presents-for-every-type-of-fan.2KNzqLefQm5nd2cpS1SFUD",
-   "date": "2026-12-16T18:53:12.914Z",
-   "source": "Formula1.com",
-   "sourceId": "f1com",
-   "lang": "en",
-   "drivers": [],
-   "teams": [],
-   "team": null,
-   "category": "Rennen",
-   "firstSeen": "2026-12-16T18:58:12.914Z"
-  },
-  {
-   "title": "QUIZ: 10 questions on Kimi Antonelli’s title-winning season",
-   "summary": "Kimi Antonelli became the youngest World Champion in Formula 1 history in 2026, but how much can you recall about his title-winning year?",
-   "url": "https://www.formula1.com/en/latest/article/quiz-how-much-can-you-remember-about-kimi-antonellis-title-winning-season.1qqQIIS1JIgAUk01zupx2Q",
-   "date": "2026-12-16T18:52:12.914Z",
-   "source": "Formula1.com",
-   "sourceId": "f1com",
-   "lang": "en",
-   "drivers": [
-    "antonelli"
-   ],
-   "teams": [],
-   "team": "mercedes",
-   "category": "News",
-   "firstSeen": "2026-12-16T18:58:12.914Z"
-  },
-  {
-   "title": "2026 F1 Allwyn Global Community Award Champion crowned",
-   "summary": "Following a two-week global fan vote, Canada’s La Tablée des Chefs has been named the 2026 Global Champion.",
-   "url": "https://www.formula1.com/en/latest/article/la-tablee-des-chefs-crowned-the-2026-f1-allwyn-global-community-award-champion.ctK916zwI87X2TX70v7W0",
-   "date": "2026-12-16T18:51:12.914Z",
-   "source": "Formula1.com",
-   "sourceId": "f1com",
-   "lang": "en",
-   "drivers": [],
-   "teams": [],
-   "team": null,
-   "category": "News",
-   "firstSeen": "2026-12-16T18:58:12.914Z"
-  },
-  {
-   "title": "Leclerc pays tribute to Vasseur following resignation",
-   "summary": "Responding to the news that Fred Vasseur has left his role as Team Principal of Ferrari, Charles Leclerc has thanked him for their personal and professional relationship.",
-   "url": "https://www.formula1.com/en/latest/article/you-have-always-believed-in-me-leclerc-pays-tribute-to-vasseur-following-resignation.3akXh1JbZFh2dHrKp99k0j",
-   "date": "2026-12-16T18:50:12.914Z",
-   "source": "Formula1.com",
-   "sourceId": "f1com",
-   "lang": "en",
-   "drivers": [
-    "leclerc"
-   ],
    "teams": [
     "ferrari"
    ],
