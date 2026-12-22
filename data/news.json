@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-21T21:07:08.225Z",
+ "updatedAt": "2026-12-22T11:42:43.429Z",
  "feeds": {
   "formel1de": {
    "ok": true
@@ -9,6 +9,104 @@
   }
  },
  "items": [
+  {
+   "title": "How the pecking order changed throughout 2026",
+   "summary": "F1.com delves into the data to determine how the teams shuffled around over the course of the riveting 2026 season.",
+   "url": "https://www.formula1.com/en/latest/article/in-numbers-how-the-pecking-order-changed-throughout-2026.4fnxM1Val3mqI2T9sOUMDf",
+   "date": "2026-12-22T11:42:43.283Z",
+   "source": "Formula1.com",
+   "sourceId": "f1com",
+   "lang": "en",
+   "drivers": [],
+   "teams": [],
+   "team": null,
+   "category": "News",
+   "firstSeen": "2026-12-22T11:42:43.283Z"
+  },
+  {
+   "title": "Toto Wolff: 2026 musste nach schwierigen Saisons \"unser Jahr\" werden",
+   "summary": "Mercedes beendete 2026 eine lange Durststrecke und gewann erstmals seit 2020 sowohl die Konstrukteurs- als auch die Fahrer-Weltmeisterschaft in der Formel 1",
+   "url": "https://www.formel1.de/nc/150399",
+   "date": "2026-12-22T11:02:05.000Z",
+   "source": "Formel1.de",
+   "sourceId": "formel1de",
+   "lang": "de",
+   "drivers": [],
+   "teams": [
+    "mercedes"
+   ],
+   "team": "mercedes",
+   "category": "News",
+   "firstSeen": "2026-12-22T11:42:43.283Z"
+  },
+  {
+   "title": "Formel-1-Experte: Hamilton und Leclerc haben sich \"wie Kinder\" verhalten",
+   "summary": "Formel-1-Experte Jacques Villeneuve bezeichnet Lewis Hamilton und Charles Leclerc nach dem überraschenden Ferrari-Abgang von Frederic Vasseur als \"Kinder\"",
+   "url": "https://www.formel1.de/nc/150398",
+   "date": "2026-12-22T09:41:04.000Z",
+   "source": "Formel1.de",
+   "sourceId": "formel1de",
+   "lang": "de",
+   "drivers": [
+    "hamilton",
+    "leclerc"
+   ],
+   "teams": [
+    "ferrari"
+   ],
+   "team": "ferrari",
+   "category": "News",
+   "firstSeen": "2026-12-22T11:42:43.283Z"
+  },
+  {
+   "title": "Später Start, starke Updates: Racing Bulls' Weg zur besten F1-Saison",
+   "summary": "Racing Bulls startete spät mit der Entwicklung des VCARB 03 - Ein grosses Update in Kanada brachte das Team 2026 in der Formel 1 auf Kurs",
+   "url": "https://www.formel1.de/nc/150397",
+   "date": "2026-12-22T08:17:04.000Z",
+   "source": "Formel1.de",
+   "sourceId": "formel1de",
+   "lang": "de",
+   "drivers": [],
+   "teams": [
+    "rb"
+   ],
+   "team": "rb",
+   "category": "Technik",
+   "firstSeen": "2026-12-22T11:42:43.283Z"
+  },
+  {
+   "title": "Nach Lambiase-Abschied: Verstappen nimmt neuem Renningenieur den Druck",
+   "summary": "Vor der Formel-1-Saison 2027 stärkt Max Verstappen seinem neuen Renningenieur Tom Hart den Rücken und nimmt ihm den Druck, Gianpiero Lambiase zu kopieren",
+   "url": "https://www.formel1.de/nc/150396",
+   "date": "2026-12-22T07:01:04.000Z",
+   "source": "Formel1.de",
+   "sourceId": "formel1de",
+   "lang": "de",
+   "drivers": [
+    "max_verstappen"
+   ],
+   "teams": [],
+   "team": "red_bull",
+   "category": "News",
+   "firstSeen": "2026-12-22T11:42:43.283Z"
+  },
+  {
+   "title": "Meinung: Warum die Niederlage gegen Haas für Audi so schmerzhaft ist",
+   "summary": "Weniger Punkte als Sauber, hinter Kundenteam Haas und ohne kontinuierlichen Aufwärtstrend: Audi hat im ersten Formel-1-Jahr nur die Minimalanforderung erfüllt",
+   "url": "https://www.formel1.de/nc/150395",
+   "date": "2026-12-22T05:23:05.000Z",
+   "source": "Formel1.de",
+   "sourceId": "formel1de",
+   "lang": "de",
+   "drivers": [],
+   "teams": [
+    "audi",
+    "haas"
+   ],
+   "team": "audi",
+   "category": "News",
+   "firstSeen": "2026-12-22T11:42:43.283Z"
+  },
   {
    "title": "Cadillac’s best and worst moments from 2026",
    "summary": "Cadillac's first season in F1 brought plenty of highs and lows, as well as several learnings for the future.",
@@ -873,103 +971,6 @@
    "team": "ferrari",
    "category": "News",
    "firstSeen": "2026-12-17T11:00:12.582Z"
-  },
-  {
-   "title": "Cadillac atmet auf: TWG von strafrechtlichen Ermittlungen entlastet",
-   "summary": "Cadillac kann nach der Einstellung der strafrechtlichen Ermittlungen gegen Mark Walter und TWG Global finanziell und operativ unbeschwert in die Saison 2027 gehen",
-   "url": "https://www.formel1.de/nc/150358",
-   "date": "2026-12-17T09:09:04.000Z",
-   "source": "Formel1.de",
-   "sourceId": "formel1de",
-   "lang": "de",
-   "drivers": [],
-   "teams": [
-    "cadillac"
-   ],
-   "team": "cadillac",
-   "category": "Business",
-   "firstSeen": "2026-12-17T11:00:12.582Z"
-  },
-  {
-   "title": "Welche Sender die Formel-1-Rennen 2027 live übertragen",
-   "summary": "Alle Informationen zur Formel 1 2027 im TV und Livestream: Wie Du die Saison mit Audi, Ferrari, McLaren, Mercedes, Red Bull und Cadillac live verfolgen kannst!",
-   "url": "https://www.formel1.de/nc/123413",
-   "date": "2026-12-17T07:38:39.000Z",
-   "source": "Formel1.de",
-   "sourceId": "formel1de",
-   "lang": "de",
-   "drivers": [],
-   "teams": [
-    "mercedes",
-    "red_bull",
-    "cadillac",
-    "ferrari",
-    "mclaren",
-    "audi"
-   ],
-   "team": "mercedes",
-   "category": "Rennen",
-   "firstSeen": "2026-12-17T11:00:12.582Z"
-  },
-  {
-   "title": "Formel 1 im TV: Wer 2027 bei Sky und RTL vor der Kamera steht",
-   "summary": "Wie angekündigt wird es bei RTL und Sky in der Saison 2027 nur noch ein Team geben, das die Formel 1 präsentiert - Viele langjährige RTL-Gesichter sind nicht mehr dabei",
-   "url": "https://www.formel1.de/nc/150357",
-   "date": "2026-12-17T06:44:52.000Z",
-   "source": "Formel1.de",
-   "sourceId": "formel1de",
-   "lang": "de",
-   "drivers": [],
-   "teams": [],
-   "team": null,
-   "category": "Business",
-   "firstSeen": "2026-12-17T11:00:12.582Z"
-  },
-  {
-   "title": "Formel-1-Zuschauerzahlen 2026: Alle Rekorde und Entwicklungen",
-   "summary": "Drei Rennstrecken vereinen inzwischen die zehn höchsten erfassten Zuschauerzahlen der Formel 1 auf sich: Die Besucherrekorde und Entwicklungen der Saison 2026",
-   "url": "https://www.formel1.de/nc/150356",
-   "date": "2026-12-17T05:20:04.000Z",
-   "source": "Formel1.de",
-   "sourceId": "formel1de",
-   "lang": "de",
-   "drivers": [],
-   "teams": [],
-   "team": null,
-   "category": "News",
-   "firstSeen": "2026-12-17T11:00:12.582Z"
-  },
-  {
-   "title": "Ferrari reveal launch date and name of 2027 challenger",
-   "summary": "The launch date and name for Ferrari's 2027 challenger has been revealed.",
-   "url": "https://www.formula1.com/en/latest/article/ferrari-ceo-benedetto-vigna-reveals-launch-date-and-name-of-2027-challenger.1NgILRLBj14c3CQuhAiMQk",
-   "date": "2026-12-16T18:58:12.914Z",
-   "source": "Formula1.com",
-   "sourceId": "f1com",
-   "lang": "en",
-   "drivers": [],
-   "teams": [
-    "ferrari"
-   ],
-   "team": "ferrari",
-   "category": "News",
-   "firstSeen": "2026-12-16T18:58:12.914Z"
-  },
-  {
-   "title": "Ferrari name key qualities required for new Team Principal",
-   "summary": "Ferrari’s CEO and interim Team Principal Benedetto Vigna has addressed the media for the first time since the shock departure of Fred Vasseur on Monday.",
-   "url": "https://www.formula1.com/en/latest/article/ferrari-name-key-qualities-required-for-new-team-principal.3em0QYxwGAoJ9fRkTkANBe",
-   "date": "2026-12-16T18:57:12.914Z",
-   "source": "Formula1.com",
-   "sourceId": "f1com",
-   "lang": "en",
-   "drivers": [],
-   "teams": [
-    "ferrari"
-   ],
-   "team": "ferrari",
-   "category": "News",
-   "firstSeen": "2026-12-16T18:58:12.914Z"
   }
  ]
 }
