@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-22T11:42:43.429Z",
+ "updatedAt": "2026-12-22T19:24:10.506Z",
  "feeds": {
   "formel1de": {
    "ok": true
@@ -9,6 +9,159 @@
   }
  },
  "items": [
+  {
+   "title": "Our writers on the best drivers and stories from 2026",
+   "summary": "As the year draws to a close, we asked our writers to give us their take on the 2026 season – from which names performed best to who needs to up their game in 2027.",
+   "url": "https://www.formula1.com/en/latest/article/our-writers-pick-their-best-drivers-and-favourite-stories-from-2026-and-who-needs-to-improve-in-2027.PFzIkzHKi5GIa7DLVpumZ",
+   "date": "2026-12-22T19:24:10.349Z",
+   "source": "Formula1.com",
+   "sourceId": "f1com",
+   "lang": "en",
+   "drivers": [],
+   "teams": [],
+   "team": null,
+   "category": "News",
+   "firstSeen": "2026-12-22T19:24:10.349Z"
+  },
+  {
+   "title": "Aston Martin’s best and worst moments from 2026",
+   "summary": "The Silverstone-based team have had a challenging season, finishing 10th in the 2026 Constructors' Championship.",
+   "url": "https://www.formula1.com/en/latest/article/end-of-year-report-aston-martins-best-and-worst-moments-from-2026-and-driver-head-to-heads.0Di7U9yAXgoFIqQ2UjvU6",
+   "date": "2026-12-22T19:23:10.349Z",
+   "source": "Formula1.com",
+   "sourceId": "f1com",
+   "lang": "en",
+   "drivers": [],
+   "teams": [
+    "aston_martin"
+   ],
+   "team": "aston_martin",
+   "category": "News",
+   "firstSeen": "2026-12-22T19:24:10.349Z"
+  },
+  {
+   "title": "F1-Experte: Habe gezweifelt, ob Lewis Hamilton noch einmal gewinnen kann",
+   "summary": "Jolyon Palmer war sich nach Lewis Hamiltons schwierigem Ferrari-Einstieg nicht sicher, ob der siebenmalige Weltmeister in der Formel 1 noch gewinnen kann",
+   "url": "https://www.formel1.de/nc/150405",
+   "date": "2026-12-22T18:51:04.000Z",
+   "source": "Formel1.de",
+   "sourceId": "formel1de",
+   "lang": "de",
+   "drivers": [
+    "hamilton"
+   ],
+   "teams": [
+    "ferrari"
+   ],
+   "team": "ferrari",
+   "category": "News",
+   "firstSeen": "2026-12-22T19:24:10.349Z"
+  },
+  {
+   "title": "Formel-1-Experte: Darum wird Christian Horner nicht Ferrari-Teamchef",
+   "summary": "Formel-1-Experte Martin Brundle nennt Ferrari einen \"vergifteten Kelch\" und bezweifelt, dass Christian Horner den Job als Teamchef wirklich haben will",
+   "url": "https://www.formel1.de/nc/150404",
+   "date": "2026-12-22T17:34:04.000Z",
+   "source": "Formel1.de",
+   "sourceId": "formel1de",
+   "lang": "de",
+   "drivers": [],
+   "teams": [
+    "ferrari"
+   ],
+   "team": "ferrari",
+   "category": "News",
+   "firstSeen": "2026-12-22T19:24:10.349Z"
+  },
+  {
+   "title": "Sergio Perez: Nach meinem Abschied hat man gesehen, was ich geleistet habe",
+   "summary": "Sergio Perez fühlt sich durch die Probleme seiner Nachfolger bei Red Bull bestätigt - Warum er sich trotz null WM-Punkten für so gut wie nie zuvor hält",
+   "url": "https://www.formel1.de/nc/150403",
+   "date": "2026-12-22T16:11:04.000Z",
+   "source": "Formel1.de",
+   "sourceId": "formel1de",
+   "lang": "de",
+   "drivers": [
+    "perez"
+   ],
+   "teams": [
+    "red_bull"
+   ],
+   "team": "cadillac",
+   "category": "Transfer",
+   "firstSeen": "2026-12-22T19:24:10.349Z"
+  },
+  {
+   "title": "Oscar Piastri: Warum Miami die ersten Warnsignale für seinen Fahrstil lieferte",
+   "summary": "Im Gespräch verrät Oscar Piastri, dass eines seiner stärksten Wochenenden 2026 tatsächlich die ersten Warnsignale für seine späteren Schwierigkeiten lieferte",
+   "url": "https://www.formel1.de/nc/150402",
+   "date": "2026-12-22T15:00:04.000Z",
+   "source": "Formel1.de",
+   "sourceId": "formel1de",
+   "lang": "de",
+   "drivers": [
+    "piastri"
+   ],
+   "teams": [],
+   "team": "mclaren",
+   "category": "News",
+   "firstSeen": "2026-12-22T19:24:10.349Z"
+  },
+  {
+   "title": "Audi, Ferrari, Mercedes & Co: Wann die neuen F1-Autos 2027 kommen",
+   "summary": "Nichts verpassen: Alle Termine, Fotos, Infos der Design- und Autovorstellungen von Audi, Ferrari, McLaren, Mercedes, Red Bull und Co. für die Formel-1-Saison 2027",
+   "url": "https://www.formel1.de/nc/150351",
+   "date": "2026-12-22T14:10:14.000Z",
+   "source": "Formel1.de",
+   "sourceId": "formel1de",
+   "lang": "de",
+   "drivers": [],
+   "teams": [
+    "mercedes",
+    "red_bull",
+    "ferrari",
+    "mclaren",
+    "audi"
+   ],
+   "team": "mercedes",
+   "category": "News",
+   "firstSeen": "2026-12-22T19:24:10.349Z"
+  },
+  {
+   "title": "Fast unbemerkt: Diesen Formel-1-Rekord stellte Max Verstappen 2026 ein",
+   "summary": "Max Verstappen schaffte es 2026 bereits zum achten Mal in Folge in die Top 3 der Fahrer-Weltmeisterschaft - Das gelang vor ihm nur einem anderen Formel-1-Fahrer",
+   "url": "https://www.formel1.de/nc/150401",
+   "date": "2026-12-22T13:48:05.000Z",
+   "source": "Formel1.de",
+   "sourceId": "formel1de",
+   "lang": "de",
+   "drivers": [
+    "max_verstappen"
+   ],
+   "teams": [],
+   "team": "red_bull",
+   "category": "News",
+   "firstSeen": "2026-12-22T19:24:10.349Z"
+  },
+  {
+   "title": "Analyse: So haben sich die Formel-1-Kräfteverhältnisse 2026 verschoben",
+   "summary": "Die Analyse der von Mercedes, Ferrari, Red Bull und McLaren 2026 erzielten Punkte zeigt, wie sich die Kräfteverhältnisse im Laufe der Saison entwickelt haben",
+   "url": "https://www.formel1.de/nc/150400",
+   "date": "2026-12-22T12:37:05.000Z",
+   "source": "Formel1.de",
+   "sourceId": "formel1de",
+   "lang": "de",
+   "drivers": [],
+   "teams": [
+    "mercedes",
+    "red_bull",
+    "ferrari",
+    "mclaren"
+   ],
+   "team": "mercedes",
+   "category": "News",
+   "firstSeen": "2026-12-22T19:24:10.349Z"
+  },
   {
    "title": "How the pecking order changed throughout 2026",
    "summary": "F1.com delves into the data to determine how the teams shuffled around over the course of the riveting 2026 season.",
@@ -826,151 +979,6 @@
    "team": null,
    "category": "News",
    "firstSeen": "2026-12-17T22:10:50.043Z"
-  },
-  {
-   "title": "Inside the Ferrari media summit days after Vasseur’s departure",
-   "summary": "F1.com takes you behind the scenes of Ferrari’s annual media lunch, which in 2026 came just days after Team Principal Fred Vasseur’s resignation.",
-   "url": "https://www.formula1.com/en/latest/article/behind-the-scenes-of-the-ferrari-media-summit-that-came-days-after-vasseurs-departure.5tzRAftMbNnAGiBueUe6Et",
-   "date": "2026-12-17T17:56:39.695Z",
-   "source": "Formula1.com",
-   "sourceId": "f1com",
-   "lang": "en",
-   "drivers": [],
-   "teams": [
-    "ferrari"
-   ],
-   "team": "ferrari",
-   "category": "News",
-   "firstSeen": "2026-12-17T17:56:39.695Z"
-  },
-  {
-   "title": "Vigna outlines Ferrari’s plan for greater harmony",
-   "summary": "Ferrari’s CEO and interim Team Principal Benedetto Vigna has reflected on how to move forward in the intra-team battle between Lewis Hamilton and Charles Leclerc.",
-   "url": "https://www.formula1.com/en/latest/article/two-is-important-but-1-600-is-more-important-vigna-on-achieving-greater-harmony-between-ferrari-drivers.pFhnFioC2g1kbZvTsgRDO",
-   "date": "2026-12-17T17:55:39.695Z",
-   "source": "Formula1.com",
-   "sourceId": "f1com",
-   "lang": "en",
-   "drivers": [
-    "hamilton",
-    "leclerc"
-   ],
-   "teams": [
-    "ferrari"
-   ],
-   "team": "ferrari",
-   "category": "News",
-   "firstSeen": "2026-12-17T17:56:39.695Z"
-  },
-  {
-   "title": "\"Nicht herabgewürdigt\": Wie Vettels Freundlichkeit Ricciardo inspirierte",
-   "summary": "Während Red Bull zu Beginn der neuen Formel-1-Ära 2014 zu kämpfen hatte, blieb der amtierende Champion Sebastian Vettel in seiner Arbeitsweise stets konstruktiv",
-   "url": "https://www.formel1.de/nc/150363",
-   "date": "2026-12-17T16:59:04.000Z",
-   "source": "Formel1.de",
-   "sourceId": "formel1de",
-   "lang": "de",
-   "drivers": [],
-   "teams": [
-    "red_bull"
-   ],
-   "team": "red_bull",
-   "category": "News",
-   "firstSeen": "2026-12-17T17:56:39.695Z"
-  },
-  {
-   "title": "Red Bull: Laurent Mekies gibt Zeitplan-Update zu neuem Windkanal",
-   "summary": "Red-Bull-Teamchef Laurent Mekies verrät, dass der neue Windkanal in Milton Keynes erst im zweiten bis vierten Quartal 2027 in Betrieb gehen wird",
-   "url": "https://www.formel1.de/nc/150362",
-   "date": "2026-12-17T15:23:05.000Z",
-   "source": "Formel1.de",
-   "sourceId": "formel1de",
-   "lang": "de",
-   "drivers": [],
-   "teams": [
-    "red_bull"
-   ],
-   "team": "red_bull",
-   "category": "Technik",
-   "firstSeen": "2026-12-17T17:56:39.695Z"
-  },
-  {
-   "title": "Ferrari SF-27: Crashtests bestanden, Chassis bereits homologiert",
-   "summary": "Während die Wahl des neuen Teamchefs noch aussteht, soll der Ferrari SF-27 die FIA-Crashtests bei CSI in Bollate auf Anhieb bestanden haben",
-   "url": "https://www.formel1.de/nc/150361",
-   "date": "2026-12-17T13:54:05.000Z",
-   "source": "Formel1.de",
-   "sourceId": "formel1de",
-   "lang": "de",
-   "drivers": [],
-   "teams": [
-    "ferrari"
-   ],
-   "team": "ferrari",
-   "category": "Regeln",
-   "firstSeen": "2026-12-17T17:56:39.695Z"
-  },
-  {
-   "title": "CEO nennt drei Bereiche, in denen sich Ferrari 2027 verbessern muss",
-   "summary": "Ferrari-CEO und Interims-Teamchef Benedetto Vigna verrät, an welchen Bereichen das Team in der kommenden Formel-1-Saison 2027 arbeiten muss",
-   "url": "https://www.formel1.de/nc/150360",
-   "date": "2026-12-17T12:02:04.000Z",
-   "source": "Formel1.de",
-   "sourceId": "formel1de",
-   "lang": "de",
-   "drivers": [],
-   "teams": [
-    "ferrari"
-   ],
-   "team": "ferrari",
-   "category": "News",
-   "firstSeen": "2026-12-17T17:56:39.695Z"
-  },
-  {
-   "title": "Haas recruit Kokoro Sato for 2027 F1 ACADEMY season",
-   "summary": "Haas have signed Toyota-supported Kokoro Sato for the next F1 ACADEMY campaign.",
-   "url": "https://www.formula1.com/en/latest/article/haas-recruit-kokoro-sato-for-2027-f1-academy-season.1g8zOf17gIuZDCIOOGp8ZB",
-   "date": "2026-12-17T11:00:12.582Z",
-   "source": "Formula1.com",
-   "sourceId": "f1com",
-   "lang": "en",
-   "drivers": [],
-   "teams": [
-    "haas"
-   ],
-   "team": "haas",
-   "category": "News",
-   "firstSeen": "2026-12-17T11:00:12.582Z"
-  },
-  {
-   "title": "The biggest F1 betting upsets in 2026",
-   "summary": "We look at the stunning drives that defied bookmakers' odds last season.",
-   "url": "https://www.formula1.com/en/latest/article/the-biggest-formula-1-betting-upsets-in-2026-and-which-races-could-provide-a-shock-in-2027.6TXNVFlWqaRb1hNU2ZdouY",
-   "date": "2026-12-17T10:59:12.582Z",
-   "source": "Formula1.com",
-   "sourceId": "f1com",
-   "lang": "en",
-   "drivers": [],
-   "teams": [],
-   "team": null,
-   "category": "News",
-   "firstSeen": "2026-12-17T11:00:12.582Z"
-  },
-  {
-   "title": "5 Dinge, die wir beim ersten Termin nach dem Vasseur-Abschied gelernt haben",
-   "summary": "Zwei Tage nach Frederic Vasseurs überraschendem Abschied von Ferrari beantwortete CEO Benedetto Vigna beim Weihnachtsessen die Fragen der Medien",
-   "url": "https://www.formel1.de/nc/150359",
-   "date": "2026-12-17T10:35:05.000Z",
-   "source": "Formel1.de",
-   "sourceId": "formel1de",
-   "lang": "de",
-   "drivers": [],
-   "teams": [
-    "ferrari"
-   ],
-   "team": "ferrari",
-   "category": "News",
-   "firstSeen": "2026-12-17T11:00:12.582Z"
   }
  ]
 }
