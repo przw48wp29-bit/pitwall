@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-22T19:24:10.506Z",
+ "updatedAt": "2026-12-23T11:33:45.202Z",
  "feeds": {
   "formel1de": {
    "ok": true
@@ -9,6 +9,101 @@
   }
  },
  "items": [
+  {
+   "title": "5 of the most dramatic intra-team battle moments of 2026",
+   "summary": "F1.com looks back at some of the most nail-biting moments to occur between team mates during the 2026 season.",
+   "url": "https://www.formula1.com/en/latest/article/from-mercedes-duel-for-the-lead-to-ferraris-tense-clashes-5-of-the-most-dramatic-intra-team-battle-moments-of-2026.6eFzFb5OaL3udzRlaLlzNA",
+   "date": "2026-12-23T11:33:45.187Z",
+   "source": "Formula1.com",
+   "sourceId": "f1com",
+   "lang": "en",
+   "drivers": [],
+   "teams": [],
+   "team": null,
+   "category": "News",
+   "firstSeen": "2026-12-23T11:33:45.187Z"
+  },
+  {
+   "title": "Alpine announce 2027 season launch date",
+   "summary": "Alpine have joined the likes of Ferrari and Williams in announcing their launch date ahead of the 2027 season.",
+   "url": "https://www.formula1.com/en/latest/article/alpine-announce-2027-season-launch-date-as-they-welcome-gucci-as-title-partner.4L2GWWhQCgY6lv0jqrvBZB",
+   "date": "2026-12-23T11:32:45.187Z",
+   "source": "Formula1.com",
+   "sourceId": "f1com",
+   "lang": "en",
+   "drivers": [],
+   "teams": [
+    "williams",
+    "ferrari",
+    "alpine"
+   ],
+   "team": "alpine",
+   "category": "News",
+   "firstSeen": "2026-12-23T11:33:45.187Z"
+  },
+  {
+   "title": "Offizielle FIA-Teilnehmerliste: Das ändert sich in der Formel 1 2027",
+   "summary": "Die offizielle Formel-1-Teilnehmerliste 2027 bringt neue Startnummern, einen neuen Teamnamen und eine personelle Konstellation von historischem Seltenheitswert",
+   "url": "https://www.formel1.de/nc/150409",
+   "date": "2026-12-23T10:14:04.000Z",
+   "source": "Formel1.de",
+   "sourceId": "formel1de",
+   "lang": "de",
+   "drivers": [],
+   "teams": [],
+   "team": null,
+   "category": "Regeln",
+   "firstSeen": "2026-12-23T11:33:45.187Z"
+  },
+  {
+   "title": "Red Bull: Die entscheidenden Faktoren für den Formel-1-Aufschwung 2026",
+   "summary": "Technikchef Pierre Wache erklärt die Gründe für Red Bulls Aufschwung in der Formel-1-Saison 2026, der das Team in der WM am Ende noch vor McLaren brachte",
+   "url": "https://www.formel1.de/nc/150408",
+   "date": "2026-12-23T08:51:04.000Z",
+   "source": "Formel1.de",
+   "sourceId": "formel1de",
+   "lang": "de",
+   "drivers": [],
+   "teams": [
+    "red_bull",
+    "mclaren"
+   ],
+   "team": "red_bull",
+   "category": "Technik",
+   "firstSeen": "2026-12-23T11:33:45.187Z"
+  },
+  {
+   "title": "Fotostrecke: Zehn überraschende Statistiken zur Formel-1-Saison 2026",
+   "summary": "Bei vielen Statistiken zur Formel-1-Saison 2026 lohnt es sich, etwas genauer hinzuschauen - Welche Zahlen auf den ersten Blick überraschend sind",
+   "url": "https://www.formel1.de/nc/150407",
+   "date": "2026-12-23T07:13:38.000Z",
+   "source": "Formel1.de",
+   "sourceId": "formel1de",
+   "lang": "de",
+   "drivers": [],
+   "teams": [],
+   "team": null,
+   "category": "News",
+   "firstSeen": "2026-12-23T11:33:45.187Z"
+  },
+  {
+   "title": "Hamilton hebt ab: Grosse Enthüllung nach Kampfjet-Flug mit der US Air Force",
+   "summary": "Lewis Hamilton erlebte vor dem US-Grand-Prix mehr als neun G in einem F-16 Kampfjet: Ein Video vom Flug hat der Ferrari-Pilot angekündigt",
+   "url": "https://www.formel1.de/nc/150406",
+   "date": "2026-12-23T05:22:04.000Z",
+   "source": "Formel1.de",
+   "sourceId": "formel1de",
+   "lang": "de",
+   "drivers": [
+    "hamilton"
+   ],
+   "teams": [
+    "ferrari"
+   ],
+   "team": "ferrari",
+   "category": "News",
+   "firstSeen": "2026-12-23T11:33:45.187Z"
+  },
   {
    "title": "Our writers on the best drivers and stories from 2026",
    "summary": "As the year draws to a close, we asked our writers to give us their take on the 2026 season – from which names performed best to who needs to up their game in 2027.",
@@ -883,102 +978,6 @@
    "team": "ferrari",
    "category": "News",
    "firstSeen": "2026-12-18T17:44:21.913Z"
-  },
-  {
-   "title": "Ferrari announce another senior departure after Vasseur exit",
-   "summary": "Ferrari’s Head of Track Engineering, Matteo Togninalli, has left the team days after Fred Vasseur resigned with immediate effect.",
-   "url": "https://www.formula1.com/en/latest/article/ferrari-announce-another-senior-departure-in-the-wake-of-vasseurs-resignation.4X6FSLAq0doHVRa0GbZKqf",
-   "date": "2026-12-18T10:37:10.355Z",
-   "source": "Formula1.com",
-   "sourceId": "f1com",
-   "lang": "en",
-   "drivers": [],
-   "teams": [
-    "ferrari"
-   ],
-   "team": "ferrari",
-   "category": "News",
-   "firstSeen": "2026-12-18T10:37:10.355Z"
-  },
-  {
-   "title": "Warum Audi einen Teil der Saison 2027 \"opfern\" könnte",
-   "summary": "Teamchef Mattia Binotto spricht über den Audi-Fahrplan der nächsten Jahre und erklärt, warum grössere Sprünge nach vorne in der Saison 2027 unrealistisch sind",
-   "url": "https://www.formel1.de/nc/150368",
-   "date": "2026-12-18T09:45:05.000Z",
-   "source": "Formel1.de",
-   "sourceId": "formel1de",
-   "lang": "de",
-   "drivers": [],
-   "teams": [
-    "audi"
-   ],
-   "team": "audi",
-   "category": "News",
-   "firstSeen": "2026-12-18T10:37:10.355Z"
-  },
-  {
-   "title": "Matteo Togninalli verlässt Ferrari kurz nach Frederic Vasseur",
-   "summary": "Nach Teamchef Frederic Vasseur verlässt auch Matteo Togninalli Ferrari - Die Scuderia hat die Trennung am Freitagmorgen bekanntgegeben",
-   "url": "https://www.formel1.de/nc/150367",
-   "date": "2026-12-18T08:21:57.000Z",
-   "source": "Formel1.de",
-   "sourceId": "formel1de",
-   "lang": "de",
-   "drivers": [],
-   "teams": [
-    "ferrari"
-   ],
-   "team": "ferrari",
-   "category": "News",
-   "firstSeen": "2026-12-18T10:37:10.355Z"
-  },
-  {
-   "title": "George Russells schmerzhafte Lektionen am \"Tiefpunkt des Zyklus\"",
-   "summary": "Nach der schwierigsten Saison seiner Karriere durchwühlt George Russell die Trümmer eines charakterbildenden Formel-1-Jahres auf der Suche nach Goldstücken",
-   "url": "https://www.formel1.de/nc/150366",
-   "date": "2026-12-18T07:13:04.000Z",
-   "source": "Formel1.de",
-   "sourceId": "formel1de",
-   "lang": "de",
-   "drivers": [
-    "russell"
-   ],
-   "teams": [],
-   "team": "mercedes",
-   "category": "News",
-   "firstSeen": "2026-12-18T10:37:10.355Z"
-  },
-  {
-   "title": "Lewis Hamilton fuhr mit seinem Ferrari F40 in Monza nur 200 Meter",
-   "summary": "Lewis Hamiltons Auftritt mit dem Ferrari F40 beim Italien-Grand-Prix wirkte wie eine grosse Ankunft: Tatsächlich fuhr der Formel-1-Star nur rund 200 Meter selbst",
-   "url": "https://www.formel1.de/nc/150365",
-   "date": "2026-12-18T05:42:04.000Z",
-   "source": "Formel1.de",
-   "sourceId": "formel1de",
-   "lang": "de",
-   "drivers": [
-    "hamilton"
-   ],
-   "teams": [
-    "ferrari"
-   ],
-   "team": "ferrari",
-   "category": "News",
-   "firstSeen": "2026-12-18T10:37:10.355Z"
-  },
-  {
-   "title": "Hinter den Kulissen bei Ferraris bemerkenswertem Weihnachtsessen",
-   "summary": "Zwei Tage nach Frederic Vasseurs Abschied musste CEO Benedetto Vigna bei Ferraris Weihnachtsessen mit den Medien eine Flut von Fragen beantworten",
-   "url": "https://www.formel1.de/nc/150364",
-   "date": "2026-12-17T18:23:04.000Z",
-   "source": "Formel1.de",
-   "sourceId": "formel1de",
-   "lang": "de",
-   "drivers": [],
-   "teams": [],
-   "team": null,
-   "category": "News",
-   "firstSeen": "2026-12-17T22:10:50.043Z"
   }
  ]
 }
