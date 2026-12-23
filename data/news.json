@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-23T11:33:45.202Z",
+ "updatedAt": "2026-12-23T19:04:02.408Z",
  "feeds": {
   "formel1de": {
    "ok": true
@@ -9,6 +9,133 @@
   }
  },
  "items": [
+  {
+   "title": "Williams’ best and worst moments from 2026",
+   "summary": "Williams' endured a challenging season in 2026 after a promising fifth-placed finish the year before. But was it just a blip?",
+   "url": "https://www.formula1.com/en/latest/article/end-of-year-report-williams-best-and-worst-moments-from-2026-and-driver-head-to-heads.5xfWGZSoNgG52luNcwFZdu",
+   "date": "2026-12-23T19:04:02.333Z",
+   "source": "Formula1.com",
+   "sourceId": "f1com",
+   "lang": "en",
+   "drivers": [],
+   "teams": [
+    "williams"
+   ],
+   "team": "williams",
+   "category": "News",
+   "firstSeen": "2026-12-23T19:04:02.333Z"
+  },
+  {
+   "title": "Did pole position prove profitable for bettors in 2026?",
+   "summary": "We look at the drivers who made the most of starting at the front of the grid - and those who didn't.",
+   "url": "https://www.formula1.com/en/latest/article/did-f1-bettors-make-a-profit-on-the-drivers-who-started-on-pole-this-season.3byPLP41CMPtQTDfQGS5ej",
+   "date": "2026-12-23T19:03:02.333Z",
+   "source": "Formula1.com",
+   "sourceId": "f1com",
+   "lang": "en",
+   "drivers": [],
+   "teams": [],
+   "team": null,
+   "category": "Rennen",
+   "firstSeen": "2026-12-23T19:04:02.333Z"
+  },
+  {
+   "title": "Trotz Nachteil: Warum Laurent Mekies den Red-Bull-Kurs 2025 nicht bereut",
+   "summary": "Red-Bull-Teamchef Laurent Mekies sagt, die Unterstützung von Max Verstappens Titelkampf 2025 gehöre zur DNA seines Teams - auch wenn das seinen Preis hatte",
+   "url": "https://www.formel1.de/nc/150415",
+   "date": "2026-12-23T18:55:04.000Z",
+   "source": "Formel1.de",
+   "sourceId": "formel1de",
+   "lang": "de",
+   "drivers": [],
+   "teams": [
+    "red_bull"
+   ],
+   "team": "red_bull",
+   "category": "News",
+   "firstSeen": "2026-12-23T19:04:02.333Z"
+  },
+  {
+   "title": "Formel-1-TV-Quoten 2026: Verluste in Deutschland und Österreich",
+   "summary": "Sky, RTL, ServusTV und ORF haben in der Formel-1-Saison 2026 weniger TV-Zuschauer erreicht als im Vorjahr - Wie die Zahlen im langfristigen Vergleich einzuordnen sind",
+   "url": "https://www.formel1.de/nc/150414",
+   "date": "2026-12-23T17:42:04.000Z",
+   "source": "Formel1.de",
+   "sourceId": "formel1de",
+   "lang": "de",
+   "drivers": [],
+   "teams": [],
+   "team": null,
+   "category": "Business",
+   "firstSeen": "2026-12-23T19:04:02.333Z"
+  },
+  {
+   "title": "Jody Scheckter nach Hamilton-Leclerc-Ärger: \"Würde einen feuern!\"",
+   "summary": "Jody Scheckter sagt, Ferrari müsse wegen der Kollisionen zwischen Lewis Hamilton und Charles Leclerc einen der beiden Fahrer entlassen - \"und es wäre nicht Lewis\"",
+   "url": "https://www.formel1.de/nc/150413",
+   "date": "2026-12-23T16:28:04.000Z",
+   "source": "Formel1.de",
+   "sourceId": "formel1de",
+   "lang": "de",
+   "drivers": [
+    "hamilton",
+    "leclerc"
+   ],
+   "teams": [
+    "ferrari"
+   ],
+   "team": "ferrari",
+   "category": "News",
+   "firstSeen": "2026-12-23T19:04:02.333Z"
+  },
+  {
+   "title": "Haas: Warum der siebte WM-Platz nur die halbe Geschichte der Saison erzählt",
+   "summary": "Haas-Technikchef Andrea De Zordo ist überzeugt, dass die Reaktion des Teams auf die Schwierigkeiten zur Saisonmitte mindestens so wichtig wie der siebte WM-Platz war",
+   "url": "https://www.formel1.de/nc/150412",
+   "date": "2026-12-23T15:17:04.000Z",
+   "source": "Formel1.de",
+   "sourceId": "formel1de",
+   "lang": "de",
+   "drivers": [],
+   "teams": [
+    "haas"
+   ],
+   "team": "haas",
+   "category": "Technik",
+   "firstSeen": "2026-12-23T19:04:02.333Z"
+  },
+  {
+   "title": "Meinung: Warum Christian Horner für Ferrari die erste Wahl sein sollte",
+   "summary": "Christian Horner hat wohl die stärksten Referenzen aller Kandidaten für die Nachfolge von Frederic Vasseur - und das nicht nur wegen seiner 14 Weltmeistertitel",
+   "url": "https://www.formel1.de/nc/150411",
+   "date": "2026-12-23T13:52:04.000Z",
+   "source": "Formel1.de",
+   "sourceId": "formel1de",
+   "lang": "de",
+   "drivers": [],
+   "teams": [
+    "ferrari"
+   ],
+   "team": "ferrari",
+   "category": "News",
+   "firstSeen": "2026-12-23T19:04:02.333Z"
+  },
+  {
+   "title": "Kurios: Formel-2-Champion 2026 älter als der Formel-1-Weltmeister",
+   "summary": "Formel-1-Weltmeister Kimi Antonelli ist jünger als Formel-2-Champion Alexander Dunne - Auch in der Vergangenheit gab es dieses Szenario bereits mehrfach",
+   "url": "https://www.formel1.de/nc/150410",
+   "date": "2026-12-23T12:03:04.000Z",
+   "source": "Formel1.de",
+   "sourceId": "formel1de",
+   "lang": "de",
+   "drivers": [
+    "antonelli"
+   ],
+   "teams": [],
+   "team": "mercedes",
+   "category": "News",
+   "firstSeen": "2026-12-23T19:04:02.333Z"
+  },
   {
    "title": "5 of the most dramatic intra-team battle moments of 2026",
    "summary": "F1.com looks back at some of the most nail-biting moments to occur between team mates during the 2026 season.",
@@ -855,128 +982,6 @@
    "teams": [],
    "team": null,
    "category": "Rennen",
-   "firstSeen": "2026-12-18T17:44:21.913Z"
-  },
-  {
-   "title": "Every World Champion Pete ‘Bono’ Bonnington has worked with",
-   "summary": "Acclaimed race engineer Pete ‘Bono’ Bonnington added another drivers’ title to his tally in 2026 with Kimi Antonelli, but the Italian is far from the only World Champion he’s worked alongside.",
-   "url": "https://www.formula1.com/en/latest/article/every-world-champion-pete-bono-bonnington-has-worked-with.6kt5Zp1ajqdTqOFZrIj7Uw",
-   "date": "2026-12-18T17:42:21.913Z",
-   "source": "Formula1.com",
-   "sourceId": "f1com",
-   "lang": "en",
-   "drivers": [
-    "antonelli"
-   ],
-   "teams": [],
-   "team": "mercedes",
-   "category": "Rennen",
-   "firstSeen": "2026-12-18T17:44:21.913Z"
-  },
-  {
-   "title": "Vasseur issues first reaction after Ferrari resignation",
-   "summary": "Fred Vasseur has spoken out for the first time following his unexpected resignation from his role as Ferrari Team Principal.",
-   "url": "https://www.formula1.com/en/latest/article/it-has-been-a-privilege-vasseur-issues-first-reaction-after-ferrari-resignation.6QFT3hixK8yIhX2qL3fIR6",
-   "date": "2026-12-18T17:41:21.913Z",
-   "source": "Formula1.com",
-   "sourceId": "f1com",
-   "lang": "en",
-   "drivers": [],
-   "teams": [
-    "ferrari"
-   ],
-   "team": "ferrari",
-   "category": "News",
-   "firstSeen": "2026-12-18T17:44:21.913Z"
-  },
-  {
-   "title": "Toto Wolff: Kritiker der neuen Regeln 2026 sind \"leiser\" geworden",
-   "summary": "Die Formel 1 führte in diesem Jahr eine umfassende Regelreform ein, bei der die Powerunits deutlich elektrischer wurden, was zu Beginn zu viel Kritik führte",
-   "url": "https://www.formel1.de/nc/150374",
-   "date": "2026-12-18T17:33:04.000Z",
-   "source": "Formel1.de",
-   "sourceId": "formel1de",
-   "lang": "de",
-   "drivers": [],
-   "teams": [],
-   "team": null,
-   "category": "Regeln",
-   "firstSeen": "2026-12-18T17:44:21.913Z"
-  },
-  {
-   "title": "Formel-1-Antriebe 2027: Alle Motorenpartner und Vertragslaufzeiten",
-   "summary": "Fünf Antriebshersteller für elf Formel-1-Teams: Welche Rennställe in der Saison 2027 mit welchen Motoren fahren und wie lange die Verträge laufen",
-   "url": "https://www.formel1.de/nc/150373",
-   "date": "2026-12-18T16:02:04.000Z",
-   "source": "Formel1.de",
-   "sourceId": "formel1de",
-   "lang": "de",
-   "drivers": [],
-   "teams": [],
-   "team": null,
-   "category": "Transfer",
-   "firstSeen": "2026-12-18T17:44:21.913Z"
-  },
-  {
-   "title": "Frederic Vasseurs erste Worte nach dem Ferrari-Aus: Was er den Tifosi sagt",
-   "summary": "Frederic Vasseur dankt Mitarbeitern, Partnern und Fans für die gemeinsame Zeit bei Ferrari - zu den Gründen für seinen Rücktritt äussert er sich nicht",
-   "url": "https://www.formel1.de/nc/150372",
-   "date": "2026-12-18T15:10:00.000Z",
-   "source": "Formel1.de",
-   "sourceId": "formel1de",
-   "lang": "de",
-   "drivers": [],
-   "teams": [
-    "ferrari"
-   ],
-   "team": "ferrari",
-   "category": "News",
-   "firstSeen": "2026-12-18T17:44:21.913Z"
-  },
-  {
-   "title": "Formel 1 2026: Welche Teams ihre Ziele erreicht haben - und welche nicht",
-   "summary": "Vom Kampf um die Weltmeisterschaft bis zu den ersten WM-Punkten: Welche Ziele sich die elf Formel-1-Teams für 2026 gesetzt hatten - und was daraus geworden ist",
-   "url": "https://www.formel1.de/nc/150371",
-   "date": "2026-12-18T14:28:04.000Z",
-   "source": "Formel1.de",
-   "sourceId": "formel1de",
-   "lang": "de",
-   "drivers": [],
-   "teams": [],
-   "team": null,
-   "category": "News",
-   "firstSeen": "2026-12-18T17:44:21.913Z"
-  },
-  {
-   "title": "Audi sichert sich FREC-Champion für Nachwuchsprogramm",
-   "summary": "Nach Emma Felbermayr und Freddie Slater hat Audi mit FREC-Champion Emanuele Olivieri nun einen weiteren Fahrer für das eigene Nachwuchsprogramm verpflichtet",
-   "url": "https://www.formel1.de/nc/150370",
-   "date": "2026-12-18T12:56:04.000Z",
-   "source": "Formel1.de",
-   "sourceId": "formel1de",
-   "lang": "de",
-   "drivers": [],
-   "teams": [
-    "audi"
-   ],
-   "team": "audi",
-   "category": "News",
-   "firstSeen": "2026-12-18T17:44:21.913Z"
-  },
-  {
-   "title": "Horner, Rivola, Stella? Diese Frage muss sich Ferrari jetzt stellen",
-   "summary": "Beim neuen Ferrari-Teamchef sollte es nicht um Namen gehen, sondern um eine Frage: Welche Art von Führungspersönlichkeit braucht die Scuderia?",
-   "url": "https://www.formel1.de/nc/150369",
-   "date": "2026-12-18T11:22:04.000Z",
-   "source": "Formel1.de",
-   "sourceId": "formel1de",
-   "lang": "de",
-   "drivers": [],
-   "teams": [
-    "ferrari"
-   ],
-   "team": "ferrari",
-   "category": "News",
    "firstSeen": "2026-12-18T17:44:21.913Z"
   }
  ]
