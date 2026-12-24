@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-23T19:04:02.408Z",
+ "updatedAt": "2026-12-24T11:36:46.539Z",
  "feeds": {
   "formel1de": {
    "ok": true
@@ -9,6 +9,74 @@
   }
  },
  "items": [
+  {
+   "title": "Das \"Rat Pack\" der Formel 1: Eine Weihnachtstradition seit fast 40 Jahren",
+   "summary": "Einst träumten sie gemeinsam von der Formel 1, heute treffen sie sich jedes Jahr vor Weihnachten: Wie aus sechs Nachwuchsfahrern das \"Rat Pack\" wurde",
+   "url": "https://www.formel1.de/nc/150418",
+   "date": "2026-12-24T10:24:04.000Z",
+   "source": "Formel1.de",
+   "sourceId": "formel1de",
+   "lang": "de",
+   "drivers": [],
+   "teams": [],
+   "team": null,
+   "category": "News",
+   "firstSeen": "2026-12-24T11:36:46.401Z"
+  },
+  {
+   "title": "Erst 2:21, dann 27:11: Wie Audi den Kampf gegen Haas wirklich verloren hat",
+   "summary": "Audi hat den siebten Platz in der Konstrukteurs-WM laut Allan McNish schon zu Saisonbeginn verloren - Auswertung der Ergebnisse liefert interessante Erkenntnisse",
+   "url": "https://www.formel1.de/nc/150417",
+   "date": "2026-12-24T08:53:04.000Z",
+   "source": "Formel1.de",
+   "sourceId": "formel1de",
+   "lang": "de",
+   "drivers": [],
+   "teams": [
+    "haas",
+    "audi"
+   ],
+   "team": "haas",
+   "category": "News",
+   "firstSeen": "2026-12-24T11:36:46.401Z"
+  },
+  {
+   "title": "Welche TV-Sender die Formel-1-Rennen 2027 live übertragen",
+   "summary": "Alle Informationen zur Formel 1 2027 im TV und Livestream: Wie Du die Saison mit Audi, Ferrari, McLaren, Mercedes, Red Bull und Cadillac live verfolgen kannst!",
+   "url": "https://www.formel1.de/nc/123413",
+   "date": "2026-12-24T07:24:11.000Z",
+   "source": "Formel1.de",
+   "sourceId": "formel1de",
+   "lang": "de",
+   "drivers": [],
+   "teams": [
+    "mercedes",
+    "red_bull",
+    "cadillac",
+    "ferrari",
+    "mclaren",
+    "audi"
+   ],
+   "team": "mercedes",
+   "category": "Rennen",
+   "firstSeen": "2026-12-24T11:36:46.401Z"
+  },
+  {
+   "title": "Schumacher arbeitete härter als alle anderen? Irvine hält das für Unsinn",
+   "summary": "Eddie Irvine hält Michael Schumachers Arbeitsmoral nicht für den Grund seiner Erfolge: Der frühere Ferrari-Teamkollege führt sie vor allem auf sein Talent zurück",
+   "url": "https://www.formel1.de/nc/150416",
+   "date": "2026-12-24T06:24:04.000Z",
+   "source": "Formel1.de",
+   "sourceId": "formel1de",
+   "lang": "de",
+   "drivers": [],
+   "teams": [
+    "ferrari"
+   ],
+   "team": "ferrari",
+   "category": "News",
+   "firstSeen": "2026-12-24T11:36:46.401Z"
+  },
   {
    "title": "Williams’ best and worst moments from 2026",
    "summary": "Williams' endured a challenging season in 2026 after a promising fifth-placed finish the year before. But was it just a blip?",
@@ -914,75 +982,6 @@
    "team": "cadillac",
    "category": "News",
    "firstSeen": "2026-12-19T10:06:24.530Z"
-  },
-  {
-   "title": "Die Formel-1-Weltmeistersaison 2026 von Kimi Antonelli in Zahlen",
-   "summary": "Wir blicken auf die Bestmarken, die Kimi Antonelli in der Formel-1-Saison 2026 aufgestellt hat, und auf weitere Zahlen aus seinem ersten Weltmeisterjahr",
-   "url": "https://www.formel1.de/nc/150376",
-   "date": "2026-12-19T06:58:04.000Z",
-   "source": "Formel1.de",
-   "sourceId": "formel1de",
-   "lang": "de",
-   "drivers": [
-    "antonelli"
-   ],
-   "teams": [],
-   "team": "mercedes",
-   "category": "News",
-   "firstSeen": "2026-12-19T10:06:24.530Z"
-  },
-  {
-   "title": "Ferrari stellt klar: Fahrer reden bei Vasseur-Nachfolge nicht mit",
-   "summary": "Bei der Wahl eines neuen Formel-1-Teamchefs werden die beiden Ferrari-Piloten Lewis Hamilton und Charles Leclerc keinerlei Mitspracherecht haben",
-   "url": "https://www.formel1.de/nc/150375",
-   "date": "2026-12-18T18:57:04.000Z",
-   "source": "Formel1.de",
-   "sourceId": "formel1de",
-   "lang": "de",
-   "drivers": [
-    "hamilton",
-    "leclerc"
-   ],
-   "teams": [
-    "ferrari"
-   ],
-   "team": "ferrari",
-   "category": "News",
-   "firstSeen": "2026-12-18T22:05:50.191Z"
-  },
-  {
-   "title": "Eddie Irvine on Ferrari, Leclerc vs Hamilton and Antonelli",
-   "summary": "Eddie Irvine is an F1 cult hero, having battled his way to a race seat at Ferrari, reached the top step of the podium, and come agonisingly close to winning the sport’s ultimate prize: the Drivers’ World Championship title.",
-   "url": "https://www.formula1.com/en/latest/article/exclusive-eddie-irvine-on-ferrari-leclerc-vs-hamilton-and-antonellis-insane-talent.3xczFJq3qIhQRBDLnohlAl",
-   "date": "2026-12-18T17:44:21.913Z",
-   "source": "Formula1.com",
-   "sourceId": "f1com",
-   "lang": "en",
-   "drivers": [
-    "leclerc",
-    "hamilton",
-    "antonelli"
-   ],
-   "teams": [
-    "ferrari"
-   ],
-   "team": "ferrari",
-   "category": "Transfer",
-   "firstSeen": "2026-12-18T17:44:21.913Z"
-  },
-  {
-   "title": "REVEALED: Your favourite race from a thrilling 2026 F1 season",
-   "summary": "Your favourite race from the 2026 F1 season has been revealed.",
-   "url": "https://www.formula1.com/en/latest/article/revealed-your-favourite-race-from-a-thrilling-2026-f1-season.3hHl66lWFif27RBIbuWikx",
-   "date": "2026-12-18T17:43:21.913Z",
-   "source": "Formula1.com",
-   "sourceId": "f1com",
-   "lang": "en",
-   "drivers": [],
-   "teams": [],
-   "team": null,
-   "category": "Rennen",
-   "firstSeen": "2026-12-18T17:44:21.913Z"
   }
  ]
 }
