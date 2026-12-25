@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-24T18:50:44.410Z",
+ "updatedAt": "2026-12-25T11:36:13.109Z",
  "feeds": {
   "formel1de": {
    "ok": true
@@ -9,6 +9,72 @@
   }
  },
  "items": [
+  {
+   "title": "Haas’ best and worst moments from 2026",
+   "summary": "It was a season of ups and downs for Haas in 2026.",
+   "url": "https://www.formula1.com/en/latest/article/end-of-year-report-haas-best-and-worst-moments-from-2026-and-driver-head-to-heads.4hszpYZAH0ulQJtu9GrCgU",
+   "date": "2026-12-25T11:36:13.097Z",
+   "source": "Formula1.com",
+   "sourceId": "f1com",
+   "lang": "en",
+   "drivers": [],
+   "teams": [
+    "haas"
+   ],
+   "team": "haas",
+   "category": "News",
+   "firstSeen": "2026-12-25T11:36:13.097Z"
+  },
+  {
+   "title": "10 of the best F1 Secret Santa gifts",
+   "summary": "Take a look at some of the best F1 Secret Santa gifts over the years, including memorable presents from Max Verstappen, Charles Leclerc and Lando Norris.",
+   "url": "https://www.formula1.com/en/latest/article/norris-verstappen-alonso-and-more-10-of-the-best-f1-secret-santa-gifts.59rJiMO85ZywEUCQsvMfsf",
+   "date": "2026-12-25T11:35:13.097Z",
+   "source": "Formula1.com",
+   "sourceId": "f1com",
+   "lang": "en",
+   "drivers": [
+    "max_verstappen",
+    "leclerc",
+    "norris"
+   ],
+   "teams": [],
+   "team": "red_bull",
+   "category": "News",
+   "firstSeen": "2026-12-25T11:36:13.097Z"
+  },
+  {
+   "title": "Irvine sieht Schumacher-Züge in Verstappen: \"Jede Runde ein Monster\"",
+   "summary": "Eddie Irvine hält Max Verstappen für den herausragenden Fahrer der Formel 1 und stellt ihn auf eine Stufe mit seinem früheren Teamkollegen Michael Schumacher",
+   "url": "https://www.formel1.de/nc/150422",
+   "date": "2026-12-25T10:27:04.000Z",
+   "source": "Formel1.de",
+   "sourceId": "formel1de",
+   "lang": "de",
+   "drivers": [
+    "max_verstappen"
+   ],
+   "teams": [],
+   "team": "red_bull",
+   "category": "News",
+   "firstSeen": "2026-12-25T11:36:13.097Z"
+  },
+  {
+   "title": "Von Farina bis Antonelli: Die Geschichte hinter dem WM-Pokal der Formel 1",
+   "summary": "Richard Fox entwarf 1995 die Weltmeisterpokale der Formel 1 - Jetzt trägt die Fahrertrophäe auch Kimi Antonellis Namen",
+   "url": "https://www.formel1.de/nc/150421",
+   "date": "2026-12-25T07:52:13.000Z",
+   "source": "Formel1.de",
+   "sourceId": "formel1de",
+   "lang": "de",
+   "drivers": [
+    "antonelli"
+   ],
+   "teams": [],
+   "team": "mercedes",
+   "category": "News",
+   "firstSeen": "2026-12-25T11:36:13.097Z"
+  },
   {
    "title": "Audi’s best and worst moments from 2026",
    "summary": "Audi hit the ground running in their debut season, narrowly missing out on P7 in the Teams’ Championship as they began to build the foundations for a future title challenge.",
@@ -919,70 +985,6 @@
    "team": null,
    "category": "Regeln",
    "firstSeen": "2026-12-20T10:12:09.322Z"
-  },
-  {
-   "title": "Warum Toto Wolff keine Stallregie mag: \"Wirft Schatten auf eine Meisterschaft\"",
-   "summary": "Obwohl auch Mercedes in der Formel 1 manchmal eine Teamorder einsetzt, vermeidet es Toto Wolff nach Möglichkeit - Der Teamchef erklärt seine Beweggründe",
-   "url": "https://www.formel1.de/nc/150381",
-   "date": "2026-12-20T06:42:04.000Z",
-   "source": "Formel1.de",
-   "sourceId": "formel1de",
-   "lang": "de",
-   "drivers": [],
-   "teams": [
-    "mercedes"
-   ],
-   "team": "mercedes",
-   "category": "News",
-   "firstSeen": "2026-12-20T10:12:09.322Z"
-  },
-  {
-   "title": "Which drivers made the most profit for bettors in 2026?",
-   "summary": "We look at how much profit bettors would have earned backing each driver in every race.",
-   "url": "https://www.formula1.com/en/latest/article/which-f1-drivers-were-the-most-profitable-for-bettors-in-2026-race-markets.1XhDF8cR4Qz4viWhxRDACs",
-   "date": "2026-12-19T19:51:34.591Z",
-   "source": "Formula1.com",
-   "sourceId": "f1com",
-   "lang": "en",
-   "drivers": [],
-   "teams": [],
-   "team": null,
-   "category": "Rennen",
-   "firstSeen": "2026-12-19T19:51:34.591Z"
-  },
-  {
-   "title": "Check out the best photos from Antonelli’s Imola homecoming",
-   "summary": "Newly-crowned F1 World Champion Kimi Antonelli put on one more show for fans on Saturday as he returned to Italy for a special homecoming.",
-   "url": "https://www.formula1.com/en/latest/article/gallery-check-out-the-best-photos-from-antonellis-special-imola-homecoming.5F9bCwv3jm4JHz9Z5XhSQV",
-   "date": "2026-12-19T19:50:34.591Z",
-   "source": "Formula1.com",
-   "sourceId": "f1com",
-   "lang": "en",
-   "drivers": [
-    "antonelli"
-   ],
-   "teams": [],
-   "team": "mercedes",
-   "category": "News",
-   "firstSeen": "2026-12-19T19:51:34.591Z"
-  },
-  {
-   "title": "Nico Rosberg: Was George Russell braucht, um 2027 zurückzuschlagen",
-   "summary": "Nico Rosberg kennt die Situation von George Russell aus eigener Erfahrung und erklärt, warum der Mercedes-Pilot eine Chance hat, noch einmal zurückzuschlagen",
-   "url": "https://www.formel1.de/nc/150380",
-   "date": "2026-12-19T16:12:04.000Z",
-   "source": "Formel1.de",
-   "sourceId": "formel1de",
-   "lang": "de",
-   "drivers": [
-    "russell"
-   ],
-   "teams": [
-    "mercedes"
-   ],
-   "team": "mercedes",
-   "category": "News",
-   "firstSeen": "2026-12-19T19:51:34.591Z"
   }
  ]
 }
