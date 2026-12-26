@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-26T17:42:29.579Z",
+ "updatedAt": "2026-12-26T21:57:09.492Z",
  "feeds": {
   "formel1de": {
    "ok": true
@@ -9,6 +9,22 @@
   }
  },
  "items": [
+  {
+   "title": "Kimi Antonelli ist der jüngste Formel-1-Weltmeister - aber nicht der schnellste",
+   "summary": "Kimi Antonelli brauchte 43 Grand-Prix-Starts bis zu seinem ersten WM-Titel in der Formel 1 - In der Geschichte der Königsklasse schafften es zwölf Fahrer schneller",
+   "url": "https://www.formel1.de/nc/150432",
+   "date": "2026-12-26T17:45:04.000Z",
+   "source": "Formel1.de",
+   "sourceId": "formel1de",
+   "lang": "de",
+   "drivers": [
+    "antonelli"
+   ],
+   "teams": [],
+   "team": "mercedes",
+   "category": "News",
+   "firstSeen": "2026-12-26T21:57:09.478Z"
+  },
   {
    "title": "118 überzählige Komponenten: Die Motorenbilanz der Formel 1 2026",
    "summary": "Mercedes überzeugt, Honda hat erheblichen Nachholbedarf: Was der Verbrauch an Antriebskomponenten über die erste Saison unter dem neuen Reglement verrät",
@@ -973,20 +989,6 @@
    "team": "aston_martin",
    "category": "Technik",
    "firstSeen": "2026-12-21T21:07:08.214Z"
-  },
-  {
-   "title": "The story behind 12 striking images from the 2026 season",
-   "summary": "After F1 photographer Alex O’Connor spent the year documenting the highs and lows of an exhilarating season, we asked him to give us the lowdown on some of his favourite images.",
-   "url": "https://www.formula1.com/en/latest/article/the-story-behind-12-of-the-most-striking-images-from-the-2026-season.2wPp4sweK5lPh6jn3WBS0T",
-   "date": "2026-12-21T11:55:00.075Z",
-   "source": "Formula1.com",
-   "sourceId": "f1com",
-   "lang": "en",
-   "drivers": [],
-   "teams": [],
-   "team": null,
-   "category": "News",
-   "firstSeen": "2026-12-21T11:55:00.075Z"
   }
  ]
 }
