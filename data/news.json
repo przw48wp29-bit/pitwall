@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-25T18:45:52.936Z",
+ "updatedAt": "2026-12-26T11:01:17.726Z",
  "feeds": {
   "formel1de": {
    "ok": true
@@ -9,6 +9,84 @@
   }
  },
  "items": [
+  {
+   "title": "Alpine’s best and worst moments from 2026",
+   "summary": "Alpine enjoyed a marked improvement in 2026, rising up to finish sixth after their disappointing 2025.",
+   "url": "https://www.formula1.com/en/latest/article/end-of-year-report-alpines-best-and-worst-moments-from-2026-and-driver-head-to-heads.n2aoMfyFPeWg06ydYlIlf",
+   "date": "2026-12-26T11:01:17.709Z",
+   "source": "Formula1.com",
+   "sourceId": "f1com",
+   "lang": "en",
+   "drivers": [],
+   "teams": [
+    "alpine"
+   ],
+   "team": "alpine",
+   "category": "News",
+   "firstSeen": "2026-12-26T11:01:17.709Z"
+  },
+  {
+   "title": "The incredible stats behind the 2026 F1 season",
+   "summary": "From Kimi Antonelli’s championship triumph to the overtaking extravaganza in Las Vegas, we’ve rounded up the best statistics from the 2026 Formula 1 season.",
+   "url": "https://www.formula1.com/en/latest/article/in-numbers-the-incredible-statistics-behind-the-2026-f1-season.U4I9VvGOuxwQ07N7Ml1Rr",
+   "date": "2026-12-26T11:00:17.709Z",
+   "source": "Formula1.com",
+   "sourceId": "f1com",
+   "lang": "en",
+   "drivers": [
+    "antonelli"
+   ],
+   "teams": [],
+   "team": "mercedes",
+   "category": "News",
+   "firstSeen": "2026-12-26T11:01:17.709Z"
+  },
+  {
+   "title": "FIA gesteht: Neue Formel-1-Regeln \"deutlich komplexer, als uns lieb ist\"",
+   "summary": "Nikolas Tombazis betont, dass die Formel-1-Saison 2026 \"ziemlich gut\" war, räumt aber ein, dass die Regeln in Bezug auf das Energiemanagement zu komplex sind",
+   "url": "https://www.formel1.de/nc/150427",
+   "date": "2026-12-26T10:00:04.000Z",
+   "source": "Formel1.de",
+   "sourceId": "formel1de",
+   "lang": "de",
+   "drivers": [],
+   "teams": [],
+   "team": null,
+   "category": "Regeln",
+   "firstSeen": "2026-12-26T11:01:17.709Z"
+  },
+  {
+   "title": "\"Max und Red Bull\": Warum Günther Steiner auf Verstappen für 2027 setzt",
+   "summary": "Günther Steiner traut Red Bull und Max Verstappen 2027 viel zu: Den Führungsumbau nach Horner und Marko sieht er als Chance",
+   "url": "https://www.formel1.de/nc/150426",
+   "date": "2026-12-26T08:19:04.000Z",
+   "source": "Formel1.de",
+   "sourceId": "formel1de",
+   "lang": "de",
+   "drivers": [
+    "max_verstappen"
+   ],
+   "teams": [
+    "red_bull"
+   ],
+   "team": "red_bull",
+   "category": "News",
+   "firstSeen": "2026-12-26T11:01:17.709Z"
+  },
+  {
+   "title": "Formel-1-Legende Jackie Stewart: Diese zwei Fahrer waren \"definitiv die besten\"",
+   "summary": "Für den dreimaligen Formel-1-Weltmeister Jackie Stewart gibt es zwei herausragende Rennfahrer in der Motorsport-Geschichte - Michael Schumacher zählt nicht dazu",
+   "url": "https://www.formel1.de/nc/150425",
+   "date": "2026-12-26T07:25:04.000Z",
+   "source": "Formel1.de",
+   "sourceId": "formel1de",
+   "lang": "de",
+   "drivers": [],
+   "teams": [],
+   "team": null,
+   "category": "News",
+   "firstSeen": "2026-12-26T11:01:17.709Z"
+  },
   {
    "title": "\"Unprofessionell\": Welchen Funkspruch an Max Verstappen Lambiase bereut",
    "summary": "Gianpiero Lambiase nennt einen Funkspruch an Max Verstappen in Ungarn 2024 unprofessionell - Was die Grundlage für das Vertrauen legte",
@@ -909,84 +987,6 @@
    "team": "red_bull",
    "category": "News",
    "firstSeen": "2026-12-21T11:55:00.075Z"
-  },
-  {
-   "title": "Steiner rät Oscar Piastri: Trotz McLaren-Vertrag F1-Markt im Blick behalten",
-   "summary": "Günther Steiner glaubt, Oscar Piastri müsse sich trotz seines McLaren-Vertrags nach anderen Möglichkeiten in der Formel 1 umsehen",
-   "url": "https://www.formel1.de/nc/150386",
-   "date": "2026-12-21T07:12:04.000Z",
-   "source": "Formel1.de",
-   "sourceId": "formel1de",
-   "lang": "de",
-   "drivers": [
-    "piastri"
-   ],
-   "teams": [
-    "mclaren"
-   ],
-   "team": "mclaren",
-   "category": "Transfer",
-   "firstSeen": "2026-12-21T11:55:00.075Z"
-  },
-  {
-   "title": "Audi-Teamchef verrät: Erster Formel-1-Shakedown war \"eine Katastrophe\"",
-   "summary": "Audi-Teamchef Mattia Binotto blickt auf den Shakedown im Januar zurück und erklärt, warum beim neuen Werksteam anschliessend grosse Zweifel bestanden",
-   "url": "https://www.formel1.de/nc/150385",
-   "date": "2026-12-21T05:51:04.000Z",
-   "source": "Formel1.de",
-   "sourceId": "formel1de",
-   "lang": "de",
-   "drivers": [],
-   "teams": [
-    "audi"
-   ],
-   "team": "audi",
-   "category": "News",
-   "firstSeen": "2026-12-21T11:55:00.075Z"
-  },
-  {
-   "title": "Gerhard Berger: Wäre nach der Formel 1 beinahe für Volkswagen Dakar gefahren",
-   "summary": "Gerhard Berger hätte nach seiner Formel-1-Karriere beinahe die Rallye Dakar bestritten - Warum ihn VW nach Marokko einlud und er letztlich doch absagte",
-   "url": "https://www.formel1.de/nc/150384",
-   "date": "2026-12-20T15:48:04.000Z",
-   "source": "Formel1.de",
-   "sourceId": "formel1de",
-   "lang": "de",
-   "drivers": [],
-   "teams": [],
-   "team": null,
-   "category": "News",
-   "firstSeen": "2026-12-20T20:08:14.628Z"
-  },
-  {
-   "title": "What Antonelli’s breakthrough F1 title win means to Italy",
-   "summary": "Kimi Antonelli wrote his name into the history books in 2026 by becoming F1’s youngest-ever World Champion at just 20 years of age, and only the third Italian driver to claim the sport’s ultimate prize.",
-   "url": "https://www.formula1.com/en/latest/article/how-antonelli-turned-rookie-tears-into-an-f1-world-title-and-what-his-success-means-to-italy.aOqbneq3JQei9dTG7xXDH",
-   "date": "2026-12-20T15:42:22.099Z",
-   "source": "Formula1.com",
-   "sourceId": "f1com",
-   "lang": "en",
-   "drivers": [
-    "antonelli"
-   ],
-   "teams": [],
-   "team": "mercedes",
-   "category": "Rennen",
-   "firstSeen": "2026-12-20T15:42:22.099Z"
-  },
-  {
-   "title": "Why each F1 driver chose their racing number",
-   "summary": "From honouring childhood idols to marking karting success, discover why each of the 22 current drivers selected their number.",
-   "url": "https://www.formula1.com/en/latest/article/why-each-f1-driver-chose-their-racing-number.7msNT4IyCBFVPHE8VnTRj2",
-   "date": "2026-12-20T15:41:22.099Z",
-   "source": "Formula1.com",
-   "sourceId": "f1com",
-   "lang": "en",
-   "drivers": [],
-   "teams": [],
-   "team": null,
-   "category": "News",
-   "firstSeen": "2026-12-20T15:42:22.099Z"
   }
  ]
 }
