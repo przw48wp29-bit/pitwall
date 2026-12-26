@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-26T11:01:17.726Z",
+ "updatedAt": "2026-12-26T17:42:29.579Z",
  "feeds": {
   "formel1de": {
    "ok": true
@@ -9,6 +9,73 @@
   }
  },
  "items": [
+  {
+   "title": "118 überzählige Komponenten: Die Motorenbilanz der Formel 1 2026",
+   "summary": "Mercedes überzeugt, Honda hat erheblichen Nachholbedarf: Was der Verbrauch an Antriebskomponenten über die erste Saison unter dem neuen Reglement verrät",
+   "url": "https://www.formel1.de/nc/150431",
+   "date": "2026-12-26T16:29:04.000Z",
+   "source": "Formel1.de",
+   "sourceId": "formel1de",
+   "lang": "de",
+   "drivers": [],
+   "teams": [
+    "mercedes"
+   ],
+   "team": "mercedes",
+   "category": "Regeln",
+   "firstSeen": "2026-12-26T17:42:29.558Z"
+  },
+  {
+   "title": "Die strukturelle Trennung, die Marcin Budkowski bei Cadillac angeht",
+   "summary": "Verbesserungen der Zusammenarbeit zwischen Strecke und Fabrik gehören zu den wichtigsten Punkten auf der langen Liste von Cadillac-Teamchef Marcin Budkowski",
+   "url": "https://www.formel1.de/nc/150430",
+   "date": "2026-12-26T15:12:05.000Z",
+   "source": "Formel1.de",
+   "sourceId": "formel1de",
+   "lang": "de",
+   "drivers": [],
+   "teams": [
+    "cadillac"
+   ],
+   "team": "cadillac",
+   "category": "News",
+   "firstSeen": "2026-12-26T17:42:29.558Z"
+  },
+  {
+   "title": "Entscheidung im Januar: Ferrari lässt sich Zeit bei Teamchef-Entscheidung",
+   "summary": "Ferrari-Präsident John Elkann sondiert Christian Horner, CEO Benedetto Vigna prüft weitere Kandidaten wie Massimo Rivola für die technisch-sportliche Führung",
+   "url": "https://www.formel1.de/nc/150429",
+   "date": "2026-12-26T13:33:04.000Z",
+   "source": "Formel1.de",
+   "sourceId": "formel1de",
+   "lang": "de",
+   "drivers": [],
+   "teams": [
+    "ferrari"
+   ],
+   "team": "ferrari",
+   "category": "News",
+   "firstSeen": "2026-12-26T17:42:29.558Z"
+  },
+  {
+   "title": "Formel-1-Experten: Verstappen war 2026 besser als Weltmeister Antonelli",
+   "summary": "Obwohl Max Verstappen den WM-Titel auch 2026 wieder verpasste, war der Red-Bull-Pilot für mehrere Experten erneut der beste Fahrer im Formel-1-Feld",
+   "url": "https://www.formel1.de/nc/150428",
+   "date": "2026-12-26T11:51:04.000Z",
+   "source": "Formel1.de",
+   "sourceId": "formel1de",
+   "lang": "de",
+   "drivers": [
+    "max_verstappen",
+    "antonelli"
+   ],
+   "teams": [
+    "red_bull"
+   ],
+   "team": "red_bull",
+   "category": "News",
+   "firstSeen": "2026-12-26T17:42:29.558Z"
+  },
   {
    "title": "Alpine’s best and worst moments from 2026",
    "summary": "Alpine enjoyed a marked improvement in 2026, rising up to finish sixth after their disappointing 2025.",
@@ -56,7 +123,7 @@
    "firstSeen": "2026-12-26T11:01:17.709Z"
   },
   {
-   "title": "\"Max und Red Bull\": Warum Günther Steiner auf Verstappen für 2027 setzt",
+   "title": "Steiner setzt für 2027 auf Red Bull - trotz eines wichtigen Nachteils",
    "summary": "Günther Steiner traut Red Bull und Max Verstappen 2027 viel zu: Den Führungsumbau nach Horner und Marko sieht er als Chance",
    "url": "https://www.formel1.de/nc/150426",
    "date": "2026-12-26T08:19:04.000Z",
@@ -918,73 +985,6 @@
    "drivers": [],
    "teams": [],
    "team": null,
-   "category": "News",
-   "firstSeen": "2026-12-21T11:55:00.075Z"
-  },
-  {
-   "title": "Nach \"Heuchler\"-Kritik von Elon Musk: Lewis Hamilton schlägt zurück",
-   "summary": "Nachdem Elon Musk ihn auf X als \"Heuchler\" bezeichnet hat, wehrt sich Lewis Hamilton auf Instagram und erklärt, worum es ihm eigentlich geht",
-   "url": "https://www.formel1.de/nc/150390",
-   "date": "2026-12-21T11:23:04.000Z",
-   "source": "Formel1.de",
-   "sourceId": "formel1de",
-   "lang": "de",
-   "drivers": [
-    "hamilton"
-   ],
-   "teams": [],
-   "team": "ferrari",
-   "category": "News",
-   "firstSeen": "2026-12-21T11:55:00.075Z"
-  },
-  {
-   "title": "Letztes Upgrade unnötig? Was Vasseur rückblickend anders machen würde",
-   "summary": "Rückblickend hätte Ferrari die SF-26-Entwicklung früher stoppen können - Doch Ex-Teamchef Frederic Vasseur weiss, warum solche Entscheidungen so schwierig sind",
-   "url": "https://www.formel1.de/nc/150389",
-   "date": "2026-12-21T10:19:04.000Z",
-   "source": "Formel1.de",
-   "sourceId": "formel1de",
-   "lang": "de",
-   "drivers": [],
-   "teams": [
-    "ferrari"
-   ],
-   "team": "ferrari",
-   "category": "Technik",
-   "firstSeen": "2026-12-21T11:55:00.075Z"
-  },
-  {
-   "title": "Vom Doppelweltmeister auf Platz 4: McLaren nennt zwei entscheidende Gründe",
-   "summary": "Warum McLaren nach zwei WM-Titeln auf Platz 4 abgestürzt ist und welchen Nachteil das Team trotz identischer Mercedes-Motoren gegenüber dem Werksteam hatte",
-   "url": "https://www.formel1.de/nc/150388",
-   "date": "2026-12-21T10:15:58.000Z",
-   "source": "Formel1.de",
-   "sourceId": "formel1de",
-   "lang": "de",
-   "drivers": [],
-   "teams": [
-    "mercedes",
-    "mclaren"
-   ],
-   "team": "mclaren",
-   "category": "News",
-   "firstSeen": "2026-12-21T11:55:00.075Z"
-  },
-  {
-   "title": "Warum Verstappen und Lambiase selbst nach Siegen noch gemeckert haben",
-   "summary": "Gianpiero Lambiase räumt ein, dass die Zusammenarbeit mit ihm und Max Verstappen für den Rest des Red-Bull-Teams manchmal ziemlich anstrengend war",
-   "url": "https://www.formel1.de/nc/150387",
-   "date": "2026-12-21T08:47:54.000Z",
-   "source": "Formel1.de",
-   "sourceId": "formel1de",
-   "lang": "de",
-   "drivers": [
-    "max_verstappen"
-   ],
-   "teams": [
-    "red_bull"
-   ],
-   "team": "red_bull",
    "category": "News",
    "firstSeen": "2026-12-21T11:55:00.075Z"
   }
