@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-27T11:12:42.894Z",
+ "updatedAt": "2026-12-27T18:06:17.633Z",
  "feeds": {
   "formel1de": {
    "ok": true
@@ -9,6 +9,68 @@
   }
  },
  "items": [
+  {
+   "title": "The F1 drivers who outperformed their odds in 2026",
+   "summary": "We look at the drivers who defied their odds and delivered for F1 betting fans.",
+   "url": "https://www.formula1.com/en/latest/article/the-f1-drivers-who-outperformed-their-betting-market-odds-in-2026.36m4zH4TfHTTopfTsaIiPI",
+   "date": "2026-12-27T18:06:17.617Z",
+   "source": "Formula1.com",
+   "sourceId": "f1com",
+   "lang": "en",
+   "drivers": [],
+   "teams": [],
+   "team": null,
+   "category": "News",
+   "firstSeen": "2026-12-27T18:06:17.617Z"
+  },
+  {
+   "title": "Oscar Piastri über 2026: \"Noch nie musste ich mich so stark umstellen\"",
+   "summary": "Oscar Piastri musste seinen Fahrstil 2026 grundlegend verändern - Der McLaren-Pilot sagt dass er sich in seiner Karriere noch nie so stark anpassen musste",
+   "url": "https://www.formel1.de/nc/150438",
+   "date": "2026-12-27T15:15:04.000Z",
+   "source": "Formel1.de",
+   "sourceId": "formel1de",
+   "lang": "de",
+   "drivers": [
+    "piastri"
+   ],
+   "teams": [
+    "mclaren"
+   ],
+   "team": "mclaren",
+   "category": "News",
+   "firstSeen": "2026-12-27T18:06:17.617Z"
+  },
+  {
+   "title": "Gianpiero Lambiase über Abu Dhabi 2021: \"Ich hatte keinen Zweifel\"",
+   "summary": "Erinnerungen an das dramatische Formel-1-Finale 2021: Gianpiero Lambiase glaubte lange an einen verlorenen Titelkampf",
+   "url": "https://www.formel1.de/nc/150437",
+   "date": "2026-12-27T13:11:05.000Z",
+   "source": "Formel1.de",
+   "sourceId": "formel1de",
+   "lang": "de",
+   "drivers": [],
+   "teams": [],
+   "team": null,
+   "category": "News",
+   "firstSeen": "2026-12-27T18:06:17.617Z"
+  },
+  {
+   "title": "So dicht stand Max Verstappen 2026 vor dem Rücktritt aus der Formel 1",
+   "summary": "Max Verstappen dachte zu Saisonbeginn ernsthaft ans Karriereende in der Formel 1 - Selbst nach den Änderungen in Miami hielten seine Zweifel noch an",
+   "url": "https://www.formel1.de/nc/150436",
+   "date": "2026-12-27T11:43:27.000Z",
+   "source": "Formel1.de",
+   "sourceId": "formel1de",
+   "lang": "de",
+   "drivers": [
+    "max_verstappen"
+   ],
+   "teams": [],
+   "team": "red_bull",
+   "category": "News",
+   "firstSeen": "2026-12-27T18:06:17.617Z"
+  },
   {
    "title": "Funniest moment and more – F1’s 2026 alternative awards",
    "summary": "F1.com reflects on some of the lighter moments in the 2026 season with the latest edition of the alternative awards.",
@@ -74,7 +136,7 @@
    "firstSeen": "2026-12-27T11:12:42.719Z"
   },
   {
-   "title": "Warum Hondas Technikvorsprung unter dem neuen F1-Reglement verpuffte",
+   "title": "Honda erklärt, warum seine Verbrennungstechnik 2026 nicht mehr funktionierte",
    "summary": "Hondas schnelle Verbrennung brachte unter dem alten Reglement Vorteile - 2026 erschwerten geringerer Kraftstofffluss und niedrigere Verdichtung den Einsatz",
    "url": "https://www.formel1.de/nc/150434",
    "date": "2026-12-27T08:19:04.000Z",
@@ -916,71 +978,6 @@
    "team": "ferrari",
    "category": "News",
    "firstSeen": "2026-12-22T11:42:43.283Z"
-  },
-  {
-   "title": "Später Start, starke Updates: Racing Bulls' Weg zur besten F1-Saison",
-   "summary": "Racing Bulls startete spät mit der Entwicklung des VCARB 03 - Ein grosses Update in Kanada brachte das Team 2026 in der Formel 1 auf Kurs",
-   "url": "https://www.formel1.de/nc/150397",
-   "date": "2026-12-22T08:17:04.000Z",
-   "source": "Formel1.de",
-   "sourceId": "formel1de",
-   "lang": "de",
-   "drivers": [],
-   "teams": [
-    "rb"
-   ],
-   "team": "rb",
-   "category": "Technik",
-   "firstSeen": "2026-12-22T11:42:43.283Z"
-  },
-  {
-   "title": "Nach Lambiase-Abschied: Verstappen nimmt neuem Renningenieur den Druck",
-   "summary": "Vor der Formel-1-Saison 2027 stärkt Max Verstappen seinem neuen Renningenieur Tom Hart den Rücken und nimmt ihm den Druck, Gianpiero Lambiase zu kopieren",
-   "url": "https://www.formel1.de/nc/150396",
-   "date": "2026-12-22T07:01:04.000Z",
-   "source": "Formel1.de",
-   "sourceId": "formel1de",
-   "lang": "de",
-   "drivers": [
-    "max_verstappen"
-   ],
-   "teams": [],
-   "team": "red_bull",
-   "category": "News",
-   "firstSeen": "2026-12-22T11:42:43.283Z"
-  },
-  {
-   "title": "Meinung: Warum die Niederlage gegen Haas für Audi so schmerzhaft ist",
-   "summary": "Weniger Punkte als Sauber, hinter Kundenteam Haas und ohne kontinuierlichen Aufwärtstrend: Audi hat im ersten Formel-1-Jahr nur die Minimalanforderung erfüllt",
-   "url": "https://www.formel1.de/nc/150395",
-   "date": "2026-12-22T05:23:05.000Z",
-   "source": "Formel1.de",
-   "sourceId": "formel1de",
-   "lang": "de",
-   "drivers": [],
-   "teams": [
-    "audi",
-    "haas"
-   ],
-   "team": "audi",
-   "category": "News",
-   "firstSeen": "2026-12-22T11:42:43.283Z"
-  },
-  {
-   "title": "Cadillac’s best and worst moments from 2026",
-   "summary": "Cadillac's first season in F1 brought plenty of highs and lows, as well as several learnings for the future.",
-   "url": "https://www.formula1.com/en/latest/article/end-of-year-report-cadillacs-best-and-worst-moments-from-2026-and-driver-head-to-heads.3b1czPNnNKFfEt6tWtxZC3",
-   "date": "2026-12-21T21:07:08.214Z",
-   "source": "Formula1.com",
-   "sourceId": "f1com",
-   "lang": "en",
-   "drivers": [],
-   "teams": [
-    "cadillac"
-   ],
-   "team": "cadillac",
-   "category": "News",
-   "firstSeen": "2026-12-21T21:07:08.214Z"
   }
  ]
 }
