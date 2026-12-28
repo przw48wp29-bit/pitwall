@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-27T18:06:17.633Z",
+ "updatedAt": "2026-12-28T13:16:12.950Z",
  "feeds": {
   "formel1de": {
    "ok": true
@@ -9,6 +9,114 @@
   }
  },
  "items": [
+  {
+   "title": "McLaren’s best and worst moments from 2026",
+   "summary": "McLaren just missed out on third place in the Teams' Championship, but there are positives for the squad to take forward into 2027.",
+   "url": "https://www.formula1.com/en/latest/article/end-of-year-report-mclarens-best-and-worst-moments-from-2026-and-driver-head-to-heads.5rZjxzWlMuLv4OW2GVcEtP",
+   "date": "2026-12-28T13:16:12.830Z",
+   "source": "Formula1.com",
+   "sourceId": "f1com",
+   "lang": "en",
+   "drivers": [],
+   "teams": [
+    "mclaren"
+   ],
+   "team": "mclaren",
+   "category": "News",
+   "firstSeen": "2026-12-28T13:16:12.830Z"
+  },
+  {
+   "title": "The key moments from an unforgettable 2026 season",
+   "summary": "There were plenty of big talking points to emerge from an action-packed 2026 championship.",
+   "url": "https://www.formula1.com/en/latest/article/from-record-breaking-feats-to-shock-leadership-changes-the-key-moments-from-an-unforgettable-2026-season.7458ug1U483afUljfWxvDX",
+   "date": "2026-12-28T13:15:12.830Z",
+   "source": "Formula1.com",
+   "sourceId": "f1com",
+   "lang": "en",
+   "drivers": [],
+   "teams": [],
+   "team": null,
+   "category": "News",
+   "firstSeen": "2026-12-28T13:16:12.830Z"
+  },
+  {
+   "title": "\"Absolut schockierend\": Die Gründe für den Williams-Absturz in der F1 2026",
+   "summary": "Williams fiel 2026 in der Formel 1 von Rang fünf auf neun zurück: Ein übergewichtiges Auto und verspätete Updates bremsten das Team aus",
+   "url": "https://www.formel1.de/nc/150443",
+   "date": "2026-12-28T12:01:04.000Z",
+   "source": "Formel1.de",
+   "sourceId": "formel1de",
+   "lang": "de",
+   "drivers": [],
+   "teams": [
+    "williams"
+   ],
+   "team": "williams",
+   "category": "Technik",
+   "firstSeen": "2026-12-28T13:16:12.830Z"
+  },
+  {
+   "title": "Christian Horner zu Ferrari? Darum zweifeln Ex-Formel-1-Teamchefs",
+   "summary": "Otmar Szafnauer und Günther Steiner erklären, warum sie es für unwahrscheinlich halten, dass Christian Horner Nachfolger von Frederic Vasseur bei Ferrari wird",
+   "url": "https://www.formel1.de/nc/150442",
+   "date": "2026-12-28T10:34:04.000Z",
+   "source": "Formel1.de",
+   "sourceId": "formel1de",
+   "lang": "de",
+   "drivers": [],
+   "teams": [
+    "ferrari"
+   ],
+   "team": "ferrari",
+   "category": "Transfer",
+   "firstSeen": "2026-12-28T13:16:12.830Z"
+  },
+  {
+   "title": "Wird 2026 als gute oder schlechte F1-Saison in Erinnerung bleiben?",
+   "summary": "Wie wird die Formel-1-Saison 2026 in den Geschichtsbüchern stehen? Wie die Serie selbst ist die Antwort auf diese Frage kompliziert",
+   "url": "https://www.formel1.de/nc/150441",
+   "date": "2026-12-28T08:55:04.000Z",
+   "source": "Formel1.de",
+   "sourceId": "formel1de",
+   "lang": "de",
+   "drivers": [],
+   "teams": [],
+   "team": null,
+   "category": "News",
+   "firstSeen": "2026-12-28T13:16:12.830Z"
+  },
+  {
+   "title": "Vier F1-Topteams dicht beieinander: Die FIA erklärt den überraschenden Effekt",
+   "summary": "Die vier Topteams der Formel 1 lagen 2026 enger zusammen als befürchtet - Für FIA-Direktor Nikolas Tombazis war das kein Zufall",
+   "url": "https://www.formel1.de/nc/150440",
+   "date": "2026-12-28T07:19:04.000Z",
+   "source": "Formel1.de",
+   "sourceId": "formel1de",
+   "lang": "de",
+   "drivers": [],
+   "teams": [],
+   "team": null,
+   "category": "Regeln",
+   "firstSeen": "2026-12-28T13:16:12.830Z"
+  },
+  {
+   "title": "F1-Experte über Hamilton: Ferrari-Erfolg braucht das \"System Schumacher\"",
+   "summary": "Martin Brundle glaubt dass Lewis Hamilton bei Ferrari ein eigenes Team um sich gebraucht hätte - Michael Schumacher habe es einst vorgemacht",
+   "url": "https://www.formel1.de/nc/150439",
+   "date": "2026-12-28T06:02:04.000Z",
+   "source": "Formel1.de",
+   "sourceId": "formel1de",
+   "lang": "de",
+   "drivers": [
+    "hamilton"
+   ],
+   "teams": [
+    "ferrari"
+   ],
+   "team": "ferrari",
+   "category": "News",
+   "firstSeen": "2026-12-28T13:16:12.830Z"
+  },
   {
    "title": "The F1 drivers who outperformed their odds in 2026",
    "summary": "We look at the drivers who defied their odds and delivered for F1 betting fans.",
@@ -858,126 +966,6 @@
    "team": "cadillac",
    "category": "Transfer",
    "firstSeen": "2026-12-22T19:24:10.349Z"
-  },
-  {
-   "title": "Oscar Piastri: Warum Miami die ersten Warnsignale für seinen Fahrstil lieferte",
-   "summary": "Im Gespräch verrät Oscar Piastri, dass eines seiner stärksten Wochenenden 2026 tatsächlich die ersten Warnsignale für seine späteren Schwierigkeiten lieferte",
-   "url": "https://www.formel1.de/nc/150402",
-   "date": "2026-12-22T15:00:04.000Z",
-   "source": "Formel1.de",
-   "sourceId": "formel1de",
-   "lang": "de",
-   "drivers": [
-    "piastri"
-   ],
-   "teams": [],
-   "team": "mclaren",
-   "category": "News",
-   "firstSeen": "2026-12-22T19:24:10.349Z"
-  },
-  {
-   "title": "Audi, Ferrari, Mercedes & Co: Wann die neuen F1-Autos 2027 kommen",
-   "summary": "Nichts verpassen: Alle Termine, Fotos, Infos der Design- und Autovorstellungen von Audi, Ferrari, McLaren, Mercedes, Red Bull und Co. für die Formel-1-Saison 2027",
-   "url": "https://www.formel1.de/nc/150351",
-   "date": "2026-12-22T14:10:14.000Z",
-   "source": "Formel1.de",
-   "sourceId": "formel1de",
-   "lang": "de",
-   "drivers": [],
-   "teams": [
-    "mercedes",
-    "red_bull",
-    "ferrari",
-    "mclaren",
-    "audi"
-   ],
-   "team": "mercedes",
-   "category": "News",
-   "firstSeen": "2026-12-22T19:24:10.349Z"
-  },
-  {
-   "title": "Fast unbemerkt: Diesen Formel-1-Rekord stellte Max Verstappen 2026 ein",
-   "summary": "Max Verstappen schaffte es 2026 bereits zum achten Mal in Folge in die Top 3 der Fahrer-Weltmeisterschaft - Das gelang vor ihm nur einem anderen Formel-1-Fahrer",
-   "url": "https://www.formel1.de/nc/150401",
-   "date": "2026-12-22T13:48:05.000Z",
-   "source": "Formel1.de",
-   "sourceId": "formel1de",
-   "lang": "de",
-   "drivers": [
-    "max_verstappen"
-   ],
-   "teams": [],
-   "team": "red_bull",
-   "category": "News",
-   "firstSeen": "2026-12-22T19:24:10.349Z"
-  },
-  {
-   "title": "Analyse: So haben sich die Formel-1-Kräfteverhältnisse 2026 verschoben",
-   "summary": "Die Analyse der von Mercedes, Ferrari, Red Bull und McLaren 2026 erzielten Punkte zeigt, wie sich die Kräfteverhältnisse im Laufe der Saison entwickelt haben",
-   "url": "https://www.formel1.de/nc/150400",
-   "date": "2026-12-22T12:37:05.000Z",
-   "source": "Formel1.de",
-   "sourceId": "formel1de",
-   "lang": "de",
-   "drivers": [],
-   "teams": [
-    "mercedes",
-    "red_bull",
-    "ferrari",
-    "mclaren"
-   ],
-   "team": "mercedes",
-   "category": "News",
-   "firstSeen": "2026-12-22T19:24:10.349Z"
-  },
-  {
-   "title": "How the pecking order changed throughout 2026",
-   "summary": "F1.com delves into the data to determine how the teams shuffled around over the course of the riveting 2026 season.",
-   "url": "https://www.formula1.com/en/latest/article/in-numbers-how-the-pecking-order-changed-throughout-2026.4fnxM1Val3mqI2T9sOUMDf",
-   "date": "2026-12-22T11:42:43.283Z",
-   "source": "Formula1.com",
-   "sourceId": "f1com",
-   "lang": "en",
-   "drivers": [],
-   "teams": [],
-   "team": null,
-   "category": "News",
-   "firstSeen": "2026-12-22T11:42:43.283Z"
-  },
-  {
-   "title": "Toto Wolff: 2026 musste nach schwierigen Saisons \"unser Jahr\" werden",
-   "summary": "Mercedes beendete 2026 eine lange Durststrecke und gewann erstmals seit 2020 sowohl die Konstrukteurs- als auch die Fahrer-Weltmeisterschaft in der Formel 1",
-   "url": "https://www.formel1.de/nc/150399",
-   "date": "2026-12-22T11:02:05.000Z",
-   "source": "Formel1.de",
-   "sourceId": "formel1de",
-   "lang": "de",
-   "drivers": [],
-   "teams": [
-    "mercedes"
-   ],
-   "team": "mercedes",
-   "category": "News",
-   "firstSeen": "2026-12-22T11:42:43.283Z"
-  },
-  {
-   "title": "Formel-1-Experte: Hamilton und Leclerc haben sich \"wie Kinder\" verhalten",
-   "summary": "Formel-1-Experte Jacques Villeneuve bezeichnet Lewis Hamilton und Charles Leclerc nach dem überraschenden Ferrari-Abgang von Frederic Vasseur als \"Kinder\"",
-   "url": "https://www.formel1.de/nc/150398",
-   "date": "2026-12-22T09:41:04.000Z",
-   "source": "Formel1.de",
-   "sourceId": "formel1de",
-   "lang": "de",
-   "drivers": [
-    "hamilton",
-    "leclerc"
-   ],
-   "teams": [
-    "ferrari"
-   ],
-   "team": "ferrari",
-   "category": "News",
-   "firstSeen": "2026-12-22T11:42:43.283Z"
   }
  ]
 }
