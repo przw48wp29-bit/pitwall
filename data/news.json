@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-29T12:41:29.146Z",
+ "updatedAt": "2026-12-29T21:15:09.666Z",
  "feeds": {
   "formel1de": {
    "ok": true
@@ -9,6 +9,40 @@
   }
  },
  "items": [
+  {
+   "title": "Kolumne: Wie Max Verstappen genau jene Regeln meisterte, die er hasst",
+   "summary": "In Las Vegas und Abu Dhabi bewies Max Verstappen, dass er trotz seiner Abneigung gegen das aktuelle Reglement beim Energiemanagement clever agieren kann",
+   "url": "https://www.formel1.de/nc/150452",
+   "date": "2026-12-29T17:23:04.000Z",
+   "source": "Formel1.de",
+   "sourceId": "formel1de",
+   "lang": "de",
+   "drivers": [
+    "max_verstappen"
+   ],
+   "teams": [],
+   "team": "red_bull",
+   "category": "Regeln",
+   "firstSeen": "2026-12-29T21:15:09.647Z"
+  },
+  {
+   "title": "Scheckter lobt Russell: Widerstand gegen Verstappens Rücksichtslosigkeit?",
+   "summary": "Formel-1-Legende Jody Scheckter lobt, wie sich George Russell oder Lewis Hamilton gegen die Rücksichtslosigkeit eines Max Verstappen wehren",
+   "url": "https://www.formel1.de/nc/150451",
+   "date": "2026-12-29T14:04:04.000Z",
+   "source": "Formel1.de",
+   "sourceId": "formel1de",
+   "lang": "de",
+   "drivers": [
+    "russell",
+    "hamilton",
+    "max_verstappen"
+   ],
+   "teams": [],
+   "team": "mercedes",
+   "category": "News",
+   "firstSeen": "2026-12-29T21:15:09.647Z"
+  },
   {
    "title": "The F1 team bosses choose their top 10 drivers of 2026",
    "summary": "F1's team bosses have cast their votes to select who they believe is driver of the year.",
@@ -932,38 +966,6 @@
    "team": "mercedes",
    "category": "News",
    "firstSeen": "2026-12-23T19:04:02.333Z"
-  },
-  {
-   "title": "5 of the most dramatic intra-team battle moments of 2026",
-   "summary": "F1.com looks back at some of the most nail-biting moments to occur between team mates during the 2026 season.",
-   "url": "https://www.formula1.com/en/latest/article/from-mercedes-duel-for-the-lead-to-ferraris-tense-clashes-5-of-the-most-dramatic-intra-team-battle-moments-of-2026.6eFzFb5OaL3udzRlaLlzNA",
-   "date": "2026-12-23T11:33:45.187Z",
-   "source": "Formula1.com",
-   "sourceId": "f1com",
-   "lang": "en",
-   "drivers": [],
-   "teams": [],
-   "team": null,
-   "category": "News",
-   "firstSeen": "2026-12-23T11:33:45.187Z"
-  },
-  {
-   "title": "Alpine announce 2027 season launch date",
-   "summary": "Alpine have joined the likes of Ferrari and Williams in announcing their launch date ahead of the 2027 season.",
-   "url": "https://www.formula1.com/en/latest/article/alpine-announce-2027-season-launch-date-as-they-welcome-gucci-as-title-partner.4L2GWWhQCgY6lv0jqrvBZB",
-   "date": "2026-12-23T11:32:45.187Z",
-   "source": "Formula1.com",
-   "sourceId": "f1com",
-   "lang": "en",
-   "drivers": [],
-   "teams": [
-    "williams",
-    "ferrari",
-    "alpine"
-   ],
-   "team": "alpine",
-   "category": "News",
-   "firstSeen": "2026-12-23T11:33:45.187Z"
   }
  ]
 }
