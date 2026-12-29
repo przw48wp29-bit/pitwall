@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-28T23:50:47.605Z",
+ "updatedAt": "2026-12-29T12:41:29.146Z",
  "feeds": {
   "formel1de": {
    "ok": true
@@ -9,6 +9,103 @@
   }
  },
  "items": [
+  {
+   "title": "The F1 team bosses choose their top 10 drivers of 2026",
+   "summary": "F1's team bosses have cast their votes to select who they believe is driver of the year.",
+   "url": "https://www.formula1.com/en/latest/article/exclusive-the-f1-team-bosses-choose-their-top-10-drivers-of-2026.1qfFMIiQemefd1G7bFCR1h",
+   "date": "2026-12-29T12:41:28.920Z",
+   "source": "Formula1.com",
+   "sourceId": "f1com",
+   "lang": "en",
+   "drivers": [],
+   "teams": [],
+   "team": null,
+   "category": "News",
+   "firstSeen": "2026-12-29T12:41:28.920Z"
+  },
+  {
+   "title": "Red Bull’s best and worst moments from 2026",
+   "summary": "Red Bull began 2026 in a less than ideal spot, but ended the season as arguably the form team in F1.",
+   "url": "https://www.formula1.com/en/latest/article/end-of-year-report-red-bulls-best-and-worst-moments-from-2026-and-driver-head-to-heads.4IT1IvBsUJykicgna22fsK",
+   "date": "2026-12-29T12:40:28.920Z",
+   "source": "Formula1.com",
+   "sourceId": "f1com",
+   "lang": "en",
+   "drivers": [],
+   "teams": [
+    "red_bull"
+   ],
+   "team": "red_bull",
+   "category": "News",
+   "firstSeen": "2026-12-29T12:41:28.920Z"
+  },
+  {
+   "title": "Günther Steiner: Vasseur bereut die Verpflichtung von Hamilton!",
+   "summary": "Der ehemalige Haas-Teamchef Günther Steiner glaubt, dass Frederic Vasseur im Nachhinein die Verpflichtung von Lewis Hamilton bei der Scuderia Ferrari bereut",
+   "url": "https://www.formel1.de/nc/150450",
+   "date": "2026-12-29T11:23:12.000Z",
+   "source": "Formel1.de",
+   "sourceId": "formel1de",
+   "lang": "de",
+   "drivers": [
+    "hamilton"
+   ],
+   "teams": [
+    "ferrari",
+    "haas"
+   ],
+   "team": "ferrari",
+   "category": "News",
+   "firstSeen": "2026-12-29T12:41:28.920Z"
+  },
+  {
+   "title": "Red Bull: Zwei Schlüsselfiguren verlängern in Milton Keynes!",
+   "summary": "Nach Max Verstappen und Laurent Mekies haben zwei weitere Schlüsselfiguren ihre Verträge bei Red Bull Racing langfristig verlängert",
+   "url": "https://www.formel1.de/nc/150449",
+   "date": "2026-12-29T10:01:00.000Z",
+   "source": "Formel1.de",
+   "sourceId": "formel1de",
+   "lang": "de",
+   "drivers": [
+    "max_verstappen"
+   ],
+   "teams": [
+    "red_bull"
+   ],
+   "team": "red_bull",
+   "category": "Transfer",
+   "firstSeen": "2026-12-29T12:41:28.920Z"
+  },
+  {
+   "title": "Martin Brundle: Ayrton Senna war der Grösste aller Zeiten, nicht Schumacher",
+   "summary": "In einer Radiosendung erklärt Formel-1-Experte Martin Brundle, wieso er Ayrton Senna als den grössten Fahrer der Formel-1-Geschichte betrachtet",
+   "url": "https://www.formel1.de/nc/150448",
+   "date": "2026-12-29T09:21:26.000Z",
+   "source": "Formel1.de",
+   "sourceId": "formel1de",
+   "lang": "de",
+   "drivers": [],
+   "teams": [],
+   "team": null,
+   "category": "News",
+   "firstSeen": "2026-12-29T12:41:28.920Z"
+  },
+  {
+   "title": "\"Politisch gut gemacht\": Expertin über Red Bulls Motoren-Nachteil",
+   "summary": "Bernie Collins lobt Red Bull Powertrains für die erste Saison - Bei der Vergabe zusätzlicher Motoren-Upgrades hätten Rivalen politisch geschickt agiert",
+   "url": "https://www.formel1.de/nc/150447",
+   "date": "2026-12-29T06:12:05.000Z",
+   "source": "Formel1.de",
+   "sourceId": "formel1de",
+   "lang": "de",
+   "drivers": [],
+   "teams": [
+    "red_bull"
+   ],
+   "team": "red_bull",
+   "category": "Technik",
+   "firstSeen": "2026-12-29T12:41:28.920Z"
+  },
   {
    "title": "Neue V8 ab 2030: Warum sie nicht wie die alten Formel-1-Motoren klingen",
    "summary": "Günther Steiner freut sich auf die V8-Rückkehr 2030: Vom schrillen Klang der früheren Saugmotoren sollten Fans aber nicht ausgehen",
@@ -867,99 +964,6 @@
    "team": "alpine",
    "category": "News",
    "firstSeen": "2026-12-23T11:33:45.187Z"
-  },
-  {
-   "title": "Offizielle FIA-Teilnehmerliste: Das ändert sich in der Formel 1 2027",
-   "summary": "Die offizielle Formel-1-Teilnehmerliste 2027 bringt neue Startnummern, einen neuen Teamnamen und eine personelle Konstellation von historischem Seltenheitswert",
-   "url": "https://www.formel1.de/nc/150409",
-   "date": "2026-12-23T10:14:04.000Z",
-   "source": "Formel1.de",
-   "sourceId": "formel1de",
-   "lang": "de",
-   "drivers": [],
-   "teams": [],
-   "team": null,
-   "category": "Regeln",
-   "firstSeen": "2026-12-23T11:33:45.187Z"
-  },
-  {
-   "title": "Red Bull: Die entscheidenden Faktoren für den Formel-1-Aufschwung 2026",
-   "summary": "Technikchef Pierre Wache erklärt die Gründe für Red Bulls Aufschwung in der Formel-1-Saison 2026, der das Team in der WM am Ende noch vor McLaren brachte",
-   "url": "https://www.formel1.de/nc/150408",
-   "date": "2026-12-23T08:51:04.000Z",
-   "source": "Formel1.de",
-   "sourceId": "formel1de",
-   "lang": "de",
-   "drivers": [],
-   "teams": [
-    "red_bull",
-    "mclaren"
-   ],
-   "team": "red_bull",
-   "category": "Technik",
-   "firstSeen": "2026-12-23T11:33:45.187Z"
-  },
-  {
-   "title": "Fotostrecke: Zehn überraschende Statistiken zur Formel-1-Saison 2026",
-   "summary": "Bei vielen Statistiken zur Formel-1-Saison 2026 lohnt es sich, etwas genauer hinzuschauen - Welche Zahlen auf den ersten Blick überraschend sind",
-   "url": "https://www.formel1.de/nc/150407",
-   "date": "2026-12-23T07:13:38.000Z",
-   "source": "Formel1.de",
-   "sourceId": "formel1de",
-   "lang": "de",
-   "drivers": [],
-   "teams": [],
-   "team": null,
-   "category": "News",
-   "firstSeen": "2026-12-23T11:33:45.187Z"
-  },
-  {
-   "title": "Hamilton hebt ab: Grosse Enthüllung nach Kampfjet-Flug mit der US Air Force",
-   "summary": "Lewis Hamilton erlebte vor dem US-Grand-Prix mehr als neun G in einem F-16 Kampfjet: Ein Video vom Flug hat der Ferrari-Pilot angekündigt",
-   "url": "https://www.formel1.de/nc/150406",
-   "date": "2026-12-23T05:22:04.000Z",
-   "source": "Formel1.de",
-   "sourceId": "formel1de",
-   "lang": "de",
-   "drivers": [
-    "hamilton"
-   ],
-   "teams": [
-    "ferrari"
-   ],
-   "team": "ferrari",
-   "category": "News",
-   "firstSeen": "2026-12-23T11:33:45.187Z"
-  },
-  {
-   "title": "Our writers on the best drivers and stories from 2026",
-   "summary": "As the year draws to a close, we asked our writers to give us their take on the 2026 season – from which names performed best to who needs to up their game in 2027.",
-   "url": "https://www.formula1.com/en/latest/article/our-writers-pick-their-best-drivers-and-favourite-stories-from-2026-and-who-needs-to-improve-in-2027.PFzIkzHKi5GIa7DLVpumZ",
-   "date": "2026-12-22T19:24:10.349Z",
-   "source": "Formula1.com",
-   "sourceId": "f1com",
-   "lang": "en",
-   "drivers": [],
-   "teams": [],
-   "team": null,
-   "category": "News",
-   "firstSeen": "2026-12-22T19:24:10.349Z"
-  },
-  {
-   "title": "Aston Martin’s best and worst moments from 2026",
-   "summary": "The Silverstone-based team have had a challenging season, finishing 10th in the 2026 Constructors' Championship.",
-   "url": "https://www.formula1.com/en/latest/article/end-of-year-report-aston-martins-best-and-worst-moments-from-2026-and-driver-head-to-heads.0Di7U9yAXgoFIqQ2UjvU6",
-   "date": "2026-12-22T19:23:10.349Z",
-   "source": "Formula1.com",
-   "sourceId": "f1com",
-   "lang": "en",
-   "drivers": [],
-   "teams": [
-    "aston_martin"
-   ],
-   "team": "aston_martin",
-   "category": "News",
-   "firstSeen": "2026-12-22T19:24:10.349Z"
   }
  ]
 }
