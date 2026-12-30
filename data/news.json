@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-29T21:15:09.666Z",
+ "updatedAt": "2026-12-30T11:56:48.017Z",
  "feeds": {
   "formel1de": {
    "ok": true
@@ -9,6 +9,103 @@
   }
  },
  "items": [
+  {
+   "title": "Mercedes W17: Simone Resta über die Entscheidungen, Zweifel und Strategien",
+   "summary": "Mercedes' stellvertretender Technischer Direktor Simone Resta blickt auf die Phasen des W17-Projekts zurück, dessen Ursprünge weit vor der Saison 2026 liegen",
+   "url": "https://www.formel1.de/nc/150458",
+   "date": "2026-12-30T11:52:04.000Z",
+   "source": "Formel1.de",
+   "sourceId": "formel1de",
+   "lang": "de",
+   "drivers": [],
+   "teams": [
+    "mercedes"
+   ],
+   "team": "mercedes",
+   "category": "News",
+   "firstSeen": "2026-12-30T11:56:48.002Z"
+  },
+  {
+   "title": "Lewis Hamilton in New York: Coffee-Run im Ferrari Amalfi",
+   "summary": "Lewis Hamilton posiert in New York mit Ferraris neuem Amalfi - Die Bilder entstanden vor dem ersten Flagshipstore der Marke in der Stadt",
+   "url": "https://www.formel1.de/nc/150457",
+   "date": "2026-12-30T11:47:42.000Z",
+   "source": "Formel1.de",
+   "sourceId": "formel1de",
+   "lang": "de",
+   "drivers": [
+    "hamilton"
+   ],
+   "teams": [
+    "ferrari"
+   ],
+   "team": "ferrari",
+   "category": "News",
+   "firstSeen": "2026-12-30T11:56:48.002Z"
+  },
+  {
+   "title": "Nur knapp verpasst: Hätte Felipe Massa 2007 Weltmeister werden können?",
+   "summary": "Laut Massimo Rivola, seines Zeichens früher Sportdirektor bei Ferrari, hätte Felipe Massa mit etwas mehr Glück den WM-Titel 2007 gewinnen können",
+   "url": "https://www.formel1.de/nc/150456",
+   "date": "2026-12-30T10:13:05.000Z",
+   "source": "Formel1.de",
+   "sourceId": "formel1de",
+   "lang": "de",
+   "drivers": [],
+   "teams": [
+    "ferrari"
+   ],
+   "team": "ferrari",
+   "category": "News",
+   "firstSeen": "2026-12-30T11:56:48.002Z"
+  },
+  {
+   "title": "Fotostrecke: Diese Formel-1-Prognosen sind 2026 schlecht gealtert",
+   "summary": "Nicht jede Prognose kann ein Volltreffer sein - Wir blicken auf die Vorhersagen aus der Formel-1-Saison 2026, die rückblickend komplett daneben lagen",
+   "url": "https://www.formel1.de/nc/150455",
+   "date": "2026-12-30T08:31:56.000Z",
+   "source": "Formel1.de",
+   "sourceId": "formel1de",
+   "lang": "de",
+   "drivers": [],
+   "teams": [],
+   "team": null,
+   "category": "News",
+   "firstSeen": "2026-12-30T11:56:48.002Z"
+  },
+  {
+   "title": "Saisonauftakt 2027 in Malaysia? Sepang reagiert auf Gerüchte",
+   "summary": "Sepang, wo im Oktober der verlegte Bahrain-GP ausgetragen wurde, erklärt, dass derzeit keine Gespräche darüber stattfinden, Bahrain als Saisonauftakt zu ersetzen",
+   "url": "https://www.formel1.de/nc/150454",
+   "date": "2026-12-30T07:26:04.000Z",
+   "source": "Formel1.de",
+   "sourceId": "formel1de",
+   "lang": "de",
+   "drivers": [],
+   "teams": [],
+   "team": null,
+   "category": "Rennen",
+   "firstSeen": "2026-12-30T11:56:48.002Z"
+  },
+  {
+   "title": "Günther Steiner: Hamilton-Wechsel zu Ferrari war ein Fehler",
+   "summary": "Günther Steiner glaubt nicht, dass der Wechsel zu Ferrari für Lewis Hamilton persönlich die richtige Entscheidung war - Hätte er bei Mercedes bleiben sollen?",
+   "url": "https://www.formel1.de/nc/150453",
+   "date": "2026-12-30T06:02:04.000Z",
+   "source": "Formel1.de",
+   "sourceId": "formel1de",
+   "lang": "de",
+   "drivers": [
+    "hamilton"
+   ],
+   "teams": [
+    "mercedes",
+    "ferrari"
+   ],
+   "team": "ferrari",
+   "category": "News",
+   "firstSeen": "2026-12-30T11:56:48.002Z"
+  },
   {
    "title": "Kolumne: Wie Max Verstappen genau jene Regeln meisterte, die er hasst",
    "summary": "In Las Vegas und Abu Dhabi bewies Max Verstappen, dass er trotz seiner Abneigung gegen das aktuelle Reglement beim Energiemanagement clever agieren kann",
@@ -868,103 +965,6 @@
    "teams": [],
    "team": null,
    "category": "Rennen",
-   "firstSeen": "2026-12-23T19:04:02.333Z"
-  },
-  {
-   "title": "Trotz Nachteil: Warum Laurent Mekies den Red-Bull-Kurs 2025 nicht bereut",
-   "summary": "Red-Bull-Teamchef Laurent Mekies sagt, die Unterstützung von Max Verstappens Titelkampf 2025 gehöre zur DNA seines Teams - auch wenn das seinen Preis hatte",
-   "url": "https://www.formel1.de/nc/150415",
-   "date": "2026-12-23T18:55:04.000Z",
-   "source": "Formel1.de",
-   "sourceId": "formel1de",
-   "lang": "de",
-   "drivers": [],
-   "teams": [
-    "red_bull"
-   ],
-   "team": "red_bull",
-   "category": "News",
-   "firstSeen": "2026-12-23T19:04:02.333Z"
-  },
-  {
-   "title": "Formel-1-TV-Quoten 2026: Verluste in Deutschland und Österreich",
-   "summary": "Sky, RTL, ServusTV und ORF haben in der Formel-1-Saison 2026 weniger TV-Zuschauer erreicht als im Vorjahr - Wie die Zahlen im langfristigen Vergleich einzuordnen sind",
-   "url": "https://www.formel1.de/nc/150414",
-   "date": "2026-12-23T17:42:04.000Z",
-   "source": "Formel1.de",
-   "sourceId": "formel1de",
-   "lang": "de",
-   "drivers": [],
-   "teams": [],
-   "team": null,
-   "category": "Business",
-   "firstSeen": "2026-12-23T19:04:02.333Z"
-  },
-  {
-   "title": "Jody Scheckter nach Hamilton-Leclerc-Ärger: \"Würde einen feuern!\"",
-   "summary": "Jody Scheckter sagt, Ferrari müsse wegen der Kollisionen zwischen Lewis Hamilton und Charles Leclerc einen der beiden Fahrer entlassen - \"und es wäre nicht Lewis\"",
-   "url": "https://www.formel1.de/nc/150413",
-   "date": "2026-12-23T16:28:04.000Z",
-   "source": "Formel1.de",
-   "sourceId": "formel1de",
-   "lang": "de",
-   "drivers": [
-    "hamilton",
-    "leclerc"
-   ],
-   "teams": [
-    "ferrari"
-   ],
-   "team": "ferrari",
-   "category": "News",
-   "firstSeen": "2026-12-23T19:04:02.333Z"
-  },
-  {
-   "title": "Haas: Warum der siebte WM-Platz nur die halbe Geschichte der Saison erzählt",
-   "summary": "Haas-Technikchef Andrea De Zordo ist überzeugt, dass die Reaktion des Teams auf die Schwierigkeiten zur Saisonmitte mindestens so wichtig wie der siebte WM-Platz war",
-   "url": "https://www.formel1.de/nc/150412",
-   "date": "2026-12-23T15:17:04.000Z",
-   "source": "Formel1.de",
-   "sourceId": "formel1de",
-   "lang": "de",
-   "drivers": [],
-   "teams": [
-    "haas"
-   ],
-   "team": "haas",
-   "category": "Technik",
-   "firstSeen": "2026-12-23T19:04:02.333Z"
-  },
-  {
-   "title": "Meinung: Warum Christian Horner für Ferrari die erste Wahl sein sollte",
-   "summary": "Christian Horner hat wohl die stärksten Referenzen aller Kandidaten für die Nachfolge von Frederic Vasseur - und das nicht nur wegen seiner 14 Weltmeistertitel",
-   "url": "https://www.formel1.de/nc/150411",
-   "date": "2026-12-23T13:52:04.000Z",
-   "source": "Formel1.de",
-   "sourceId": "formel1de",
-   "lang": "de",
-   "drivers": [],
-   "teams": [
-    "ferrari"
-   ],
-   "team": "ferrari",
-   "category": "News",
-   "firstSeen": "2026-12-23T19:04:02.333Z"
-  },
-  {
-   "title": "Kurios: Formel-2-Champion 2026 älter als der Formel-1-Weltmeister",
-   "summary": "Formel-1-Weltmeister Kimi Antonelli ist jünger als Formel-2-Champion Alexander Dunne - Auch in der Vergangenheit gab es dieses Szenario bereits mehrfach",
-   "url": "https://www.formel1.de/nc/150410",
-   "date": "2026-12-23T12:03:04.000Z",
-   "source": "Formel1.de",
-   "sourceId": "formel1de",
-   "lang": "de",
-   "drivers": [
-    "antonelli"
-   ],
-   "teams": [],
-   "team": "mercedes",
-   "category": "News",
    "firstSeen": "2026-12-23T19:04:02.333Z"
   }
  ]
