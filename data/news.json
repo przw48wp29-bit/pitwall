@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-30T11:56:48.017Z",
+ "updatedAt": "2026-12-30T19:38:48.220Z",
  "feeds": {
   "formel1de": {
    "ok": true
@@ -9,6 +9,91 @@
   }
  },
  "items": [
+  {
+   "title": "Cleverer Trick: Warum Michael Schumacher einst für Luxemburg startete",
+   "summary": "Bevor er in die Formel 1 kam und dort später siebenmal Weltmeister wurde, ging Michael Schumacher im Kartsport eine Zeit lang für Luxemburg an den Start",
+   "url": "https://www.formel1.de/nc/150463",
+   "date": "2026-12-30T18:21:04.000Z",
+   "source": "Formel1.de",
+   "sourceId": "formel1de",
+   "lang": "de",
+   "drivers": [],
+   "teams": [],
+   "team": null,
+   "category": "News",
+   "firstSeen": "2026-12-30T19:38:48.084Z"
+  },
+  {
+   "title": "Cadillac: Sergio Perez offenbart das Ausmass der Infrastrukturprobleme",
+   "summary": "Anhaltende Bremsprobleme während der Formel-1-Saison 2026 verdeutlichten eine Entwicklungslücke bei Cadillac, die durch begrenzte Ressourcen verursacht wurde",
+   "url": "https://www.formel1.de/nc/150462",
+   "date": "2026-12-30T17:04:04.000Z",
+   "source": "Formel1.de",
+   "sourceId": "formel1de",
+   "lang": "de",
+   "drivers": [
+    "perez"
+   ],
+   "teams": [
+    "cadillac"
+   ],
+   "team": "cadillac",
+   "category": "News",
+   "firstSeen": "2026-12-30T19:38:48.084Z"
+  },
+  {
+   "title": "Red Bull: Das steckt hinter Max Verstappens mysteriösem Problem 2026",
+   "summary": "Max Verstappen sprach 2026 mehrfach über den \"Abbau der Fahrzeugleistung\" - Gegen Ende trat das Problem weniger deutlich auf, war aber weiter vorhanden",
+   "url": "https://www.formel1.de/nc/150461",
+   "date": "2026-12-30T15:45:04.000Z",
+   "source": "Formel1.de",
+   "sourceId": "formel1de",
+   "lang": "de",
+   "drivers": [
+    "max_verstappen"
+   ],
+   "teams": [
+    "red_bull"
+   ],
+   "team": "red_bull",
+   "category": "News",
+   "firstSeen": "2026-12-30T19:38:48.084Z"
+  },
+  {
+   "title": "Vom Papst bis Messi: Die Weihnachtspause der Formel-1-Stars",
+   "summary": "Kimi Antonelli traf den Papst und Franco Colapinto kickte mit Lionel Messi: So verbrachten die Formel-1-Fahrer die Weihnachtspause",
+   "url": "https://www.formel1.de/nc/150460",
+   "date": "2026-12-30T14:22:05.000Z",
+   "source": "Formel1.de",
+   "sourceId": "formel1de",
+   "lang": "de",
+   "drivers": [
+    "antonelli",
+    "colapinto"
+   ],
+   "teams": [],
+   "team": "mercedes",
+   "category": "News",
+   "firstSeen": "2026-12-30T19:38:48.084Z"
+  },
+  {
+   "title": "Laut den Teamchefs: Max Verstappen war der beste Fahrer 2026",
+   "summary": "Die Formel-1-Teamchefs haben in einer offiziellen Umfrage einmal mehr Red-Bull-Pilot Max Verstappen zum besten Fahrer der Saison gekührt",
+   "url": "https://www.formel1.de/nc/150459",
+   "date": "2026-12-30T13:11:04.000Z",
+   "source": "Formel1.de",
+   "sourceId": "formel1de",
+   "lang": "de",
+   "drivers": [
+    "max_verstappen"
+   ],
+   "teams": [
+    "red_bull"
+   ],
+   "team": "red_bull",
+   "category": "News",
+   "firstSeen": "2026-12-30T19:38:48.084Z"
+  },
   {
    "title": "Mercedes W17: Simone Resta über die Entscheidungen, Zweifel und Strategien",
    "summary": "Mercedes' stellvertretender Technischer Direktor Simone Resta blickt auf die Phasen des W17-Projekts zurück, dessen Ursprünge weit vor der Saison 2026 liegen",
@@ -882,90 +967,6 @@
    "team": null,
    "category": "News",
    "firstSeen": "2026-12-24T11:36:46.401Z"
-  },
-  {
-   "title": "Erst 2:21, dann 27:11: Wie Audi den Kampf gegen Haas wirklich verloren hat",
-   "summary": "Audi hat den siebten Platz in der Konstrukteurs-WM laut Allan McNish schon zu Saisonbeginn verloren - Auswertung der Ergebnisse liefert interessante Erkenntnisse",
-   "url": "https://www.formel1.de/nc/150417",
-   "date": "2026-12-24T08:53:04.000Z",
-   "source": "Formel1.de",
-   "sourceId": "formel1de",
-   "lang": "de",
-   "drivers": [],
-   "teams": [
-    "haas",
-    "audi"
-   ],
-   "team": "haas",
-   "category": "News",
-   "firstSeen": "2026-12-24T11:36:46.401Z"
-  },
-  {
-   "title": "Welche TV-Sender die Formel-1-Rennen 2027 live übertragen",
-   "summary": "Alle Informationen zur Formel 1 2027 im TV und Livestream: Wie Du die Saison mit Audi, Ferrari, McLaren, Mercedes, Red Bull und Cadillac live verfolgen kannst!",
-   "url": "https://www.formel1.de/nc/123413",
-   "date": "2026-12-24T07:24:11.000Z",
-   "source": "Formel1.de",
-   "sourceId": "formel1de",
-   "lang": "de",
-   "drivers": [],
-   "teams": [
-    "mercedes",
-    "red_bull",
-    "cadillac",
-    "ferrari",
-    "mclaren",
-    "audi"
-   ],
-   "team": "mercedes",
-   "category": "Rennen",
-   "firstSeen": "2026-12-24T11:36:46.401Z"
-  },
-  {
-   "title": "Schumacher arbeitete härter als alle anderen? Irvine hält das für Unsinn",
-   "summary": "Eddie Irvine hält Michael Schumachers Arbeitsmoral nicht für den Grund seiner Erfolge: Der frühere Ferrari-Teamkollege führt sie vor allem auf sein Talent zurück",
-   "url": "https://www.formel1.de/nc/150416",
-   "date": "2026-12-24T06:24:04.000Z",
-   "source": "Formel1.de",
-   "sourceId": "formel1de",
-   "lang": "de",
-   "drivers": [],
-   "teams": [
-    "ferrari"
-   ],
-   "team": "ferrari",
-   "category": "News",
-   "firstSeen": "2026-12-24T11:36:46.401Z"
-  },
-  {
-   "title": "Williams’ best and worst moments from 2026",
-   "summary": "Williams' endured a challenging season in 2026 after a promising fifth-placed finish the year before. But was it just a blip?",
-   "url": "https://www.formula1.com/en/latest/article/end-of-year-report-williams-best-and-worst-moments-from-2026-and-driver-head-to-heads.5xfWGZSoNgG52luNcwFZdu",
-   "date": "2026-12-23T19:04:02.333Z",
-   "source": "Formula1.com",
-   "sourceId": "f1com",
-   "lang": "en",
-   "drivers": [],
-   "teams": [
-    "williams"
-   ],
-   "team": "williams",
-   "category": "News",
-   "firstSeen": "2026-12-23T19:04:02.333Z"
-  },
-  {
-   "title": "Did pole position prove profitable for bettors in 2026?",
-   "summary": "We look at the drivers who made the most of starting at the front of the grid - and those who didn't.",
-   "url": "https://www.formula1.com/en/latest/article/did-f1-bettors-make-a-profit-on-the-drivers-who-started-on-pole-this-season.3byPLP41CMPtQTDfQGS5ej",
-   "date": "2026-12-23T19:03:02.333Z",
-   "source": "Formula1.com",
-   "sourceId": "f1com",
-   "lang": "en",
-   "drivers": [],
-   "teams": [],
-   "team": null,
-   "category": "Rennen",
-   "firstSeen": "2026-12-23T19:04:02.333Z"
   }
  ]
 }
