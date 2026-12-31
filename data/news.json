@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-31T12:25:10.243Z",
+ "updatedAt": "2026-12-31T20:56:38.414Z",
  "feeds": {
   "formel1de": {
    "ok": true
@@ -9,6 +9,36 @@
   }
  },
  "items": [
+  {
+   "title": "Superlizenz als Druckmittel? Was Ben Sulayem den Formel-1-Fahrern sagte",
+   "summary": "Erst Wochen nach dem Formel-1-Saisonfinale 2026 wird deutlich, mit welchen Mitteln FIA-Präsident Mohammed Ben Sulayem auf die Fahrer eingewirkt hatte",
+   "url": "https://www.formel1.de/nc/150468",
+   "date": "2026-12-31T16:02:04.000Z",
+   "source": "Formel1.de",
+   "sourceId": "formel1de",
+   "lang": "de",
+   "drivers": [],
+   "teams": [],
+   "team": null,
+   "category": "Regeln",
+   "firstSeen": "2026-12-31T20:56:38.398Z"
+  },
+  {
+   "title": "Wie Red Bull seinen Formel-1-Motor verbesserte, ohne ihn umzubauen",
+   "summary": "Ford-Sportchef Mark Rushbrook erklärt, in welchen zwei Bereichen Red Bull 2026 grosse Fortschritte erzielte, obwohl die Motoren-Hardware unverändert blieb",
+   "url": "https://www.formel1.de/nc/150467",
+   "date": "2026-12-31T13:53:04.000Z",
+   "source": "Formel1.de",
+   "sourceId": "formel1de",
+   "lang": "de",
+   "drivers": [],
+   "teams": [
+    "red_bull"
+   ],
+   "team": "red_bull",
+   "category": "News",
+   "firstSeen": "2026-12-31T20:56:38.398Z"
+  },
   {
    "title": "Norris appointed MBE in New Year Honours list",
    "summary": "Lando Norris has been appointed as an MBE (Member of the Order of the British Empire) for services to motorsport and charity in King Charles III’s 2027 New Year Honours list.",
@@ -40,18 +70,16 @@
    "firstSeen": "2026-12-31T12:25:10.099Z"
   },
   {
-   "title": "Toto und Jack Wolff: Was nach dem WM-Titel mit Kimi Antonelli noch fehlt",
+   "title": "\"Warnschuss von einem Neunjährigen\": Wenn Toto Wolff seinem Sohn zu viel wird",
    "summary": "Toto Wolff ist einer der erfolgreichsten Teamchefs der Formel-1-Geschichte, aber ausgerechnet sein Sohn Jack bringt ihm noch etwas über Menschenführung bei",
    "url": "https://www.formel1.de/nc/150466",
    "date": "2026-12-31T11:41:05.000Z",
    "source": "Formel1.de",
    "sourceId": "formel1de",
    "lang": "de",
-   "drivers": [
-    "antonelli"
-   ],
+   "drivers": [],
    "teams": [],
-   "team": "mercedes",
+   "team": null,
    "category": "News",
    "firstSeen": "2026-12-31T12:25:10.099Z"
   },
@@ -928,38 +956,6 @@
    ],
    "teams": [],
    "team": "red_bull",
-   "category": "News",
-   "firstSeen": "2026-12-25T11:36:13.097Z"
-  },
-  {
-   "title": "Irvine sieht Schumacher-Züge in Verstappen: \"Jede Runde ein Monster\"",
-   "summary": "Eddie Irvine hält Max Verstappen für den herausragenden Fahrer der Formel 1 und stellt ihn auf eine Stufe mit seinem früheren Teamkollegen Michael Schumacher",
-   "url": "https://www.formel1.de/nc/150422",
-   "date": "2026-12-25T10:27:04.000Z",
-   "source": "Formel1.de",
-   "sourceId": "formel1de",
-   "lang": "de",
-   "drivers": [
-    "max_verstappen"
-   ],
-   "teams": [],
-   "team": "red_bull",
-   "category": "News",
-   "firstSeen": "2026-12-25T11:36:13.097Z"
-  },
-  {
-   "title": "Von Farina bis Antonelli: Die Geschichte hinter dem WM-Pokal der Formel 1",
-   "summary": "Richard Fox entwarf 1995 die Weltmeisterpokale der Formel 1 - Jetzt trägt die Fahrertrophäe auch Kimi Antonellis Namen",
-   "url": "https://www.formel1.de/nc/150421",
-   "date": "2026-12-25T07:52:13.000Z",
-   "source": "Formel1.de",
-   "sourceId": "formel1de",
-   "lang": "de",
-   "drivers": [
-    "antonelli"
-   ],
-   "teams": [],
-   "team": "mercedes",
    "category": "News",
    "firstSeen": "2026-12-25T11:36:13.097Z"
   }
