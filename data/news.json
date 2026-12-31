@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-30T19:38:48.220Z",
+ "updatedAt": "2026-12-31T12:25:10.243Z",
  "feeds": {
   "formel1de": {
    "ok": true
@@ -9,6 +9,80 @@
   }
  },
  "items": [
+  {
+   "title": "Norris appointed MBE in New Year Honours list",
+   "summary": "Lando Norris has been appointed as an MBE (Member of the Order of the British Empire) for services to motorsport and charity in King Charles III’s 2027 New Year Honours list.",
+   "url": "https://www.formula1.com/en/latest/article/norris-appointed-mbe-in-new-year-honours-list-for-services-to-motorsport-and-charity.4lzjOMk8xluoZzaVeAKWFe",
+   "date": "2026-12-31T12:25:10.099Z",
+   "source": "Formula1.com",
+   "sourceId": "f1com",
+   "lang": "en",
+   "drivers": [
+    "norris"
+   ],
+   "teams": [],
+   "team": "mclaren",
+   "category": "News",
+   "firstSeen": "2026-12-31T12:25:10.099Z"
+  },
+  {
+   "title": "Why the winter break is the perfect time for F1 bettors",
+   "summary": "We take a look at the pros and cons of F1 betting before testing takes place in February.",
+   "url": "https://www.formula1.com/en/latest/article/why-the-winter-break-is-the-perfect-time-for-f1-bettors.21TPNthdYXlv0Vv3Dfew55",
+   "date": "2026-12-31T12:24:10.099Z",
+   "source": "Formula1.com",
+   "sourceId": "f1com",
+   "lang": "en",
+   "drivers": [],
+   "teams": [],
+   "team": null,
+   "category": "News",
+   "firstSeen": "2026-12-31T12:25:10.099Z"
+  },
+  {
+   "title": "Toto und Jack Wolff: Was nach dem WM-Titel mit Kimi Antonelli noch fehlt",
+   "summary": "Toto Wolff ist einer der erfolgreichsten Teamchefs der Formel-1-Geschichte, aber ausgerechnet sein Sohn Jack bringt ihm noch etwas über Menschenführung bei",
+   "url": "https://www.formel1.de/nc/150466",
+   "date": "2026-12-31T11:41:05.000Z",
+   "source": "Formel1.de",
+   "sourceId": "formel1de",
+   "lang": "de",
+   "drivers": [
+    "antonelli"
+   ],
+   "teams": [],
+   "team": "mercedes",
+   "category": "News",
+   "firstSeen": "2026-12-31T12:25:10.099Z"
+  },
+  {
+   "title": "Bilder des Jahres: Was die Formel 1 2026 bewegte",
+   "summary": "Ein Weltmeister der nächsten Generation, ein schwieriger Neustart und grosse Emotionen: Die Formel-1-Saison 2026 im Rückblick anhand ausgewählter Bilder",
+   "url": "https://www.formel1.de/nc/150465",
+   "date": "2026-12-31T09:27:00.000Z",
+   "source": "Formel1.de",
+   "sourceId": "formel1de",
+   "lang": "de",
+   "drivers": [],
+   "teams": [],
+   "team": null,
+   "category": "News",
+   "firstSeen": "2026-12-31T12:25:10.099Z"
+  },
+  {
+   "title": "Jones, Zanardi & Co.: Diese Grössen des Motorsports haben uns 2026 verlassen",
+   "summary": "Ob Alan Jones, Alex Zanardi oder Hans Hermann: Im Jahr 2026 musste sich die Welt des Motorsports von einigen Legenden und Grössen verabschieden - Eine Erinnerung",
+   "url": "https://www.formel1.de/nc/150464",
+   "date": "2026-12-31T07:33:04.000Z",
+   "source": "Formel1.de",
+   "sourceId": "formel1de",
+   "lang": "de",
+   "drivers": [],
+   "teams": [],
+   "team": null,
+   "category": "News",
+   "firstSeen": "2026-12-31T12:25:10.099Z"
+  },
   {
    "title": "Cleverer Trick: Warum Michael Schumacher einst für Luxemburg startete",
    "summary": "Bevor er in die Formel 1 kam und dort später siebenmal Weltmeister wurde, ging Michael Schumacher im Kartsport eine Zeit lang für Luxemburg an den Start",
@@ -888,85 +962,6 @@
    "team": "mercedes",
    "category": "News",
    "firstSeen": "2026-12-25T11:36:13.097Z"
-  },
-  {
-   "title": "Audi’s best and worst moments from 2026",
-   "summary": "Audi hit the ground running in their debut season, narrowly missing out on P7 in the Teams’ Championship as they began to build the foundations for a future title challenge.",
-   "url": "https://www.formula1.com/en/latest/article/end-of-year-report-audis-best-and-worst-moments-from-2026-and-driver-head-to-heads.4wcdQXgtXld3ht8hgIfJb6",
-   "date": "2026-12-24T18:50:44.398Z",
-   "source": "Formula1.com",
-   "sourceId": "f1com",
-   "lang": "en",
-   "drivers": [],
-   "teams": [
-    "audi"
-   ],
-   "team": "audi",
-   "category": "News",
-   "firstSeen": "2026-12-24T18:50:44.398Z"
-  },
-  {
-   "title": "Jolyon Palmer hands out his awards after a dramatic 2026 season",
-   "summary": "Watching the 2026 season was former Renault F1 driver and expert F1 TV analyst Jolyon Palmer. And now the dust has settled, Jolyon has picked out his best performers and performances from across the year.",
-   "url": "https://www.formula1.com/en/latest/article/the-palmers-jolyon-palmer-hands-out-his-awards-after-a-dramatic-2026-season.3AwnQfFr5isXPIt6a05BRr",
-   "date": "2026-12-24T18:49:44.398Z",
-   "source": "Formula1.com",
-   "sourceId": "f1com",
-   "lang": "en",
-   "drivers": [],
-   "teams": [],
-   "team": null,
-   "category": "Business",
-   "firstSeen": "2026-12-24T18:50:44.398Z"
-  },
-  {
-   "title": "Formel-1-Wichteln: Wie Fernando Alonso Lando Norris auf die Schippe nimmt",
-   "summary": "Beim traditionellen Formel-1-Wichteln 2026 nehmen sich die Fahrer gegenseitig auf die Schippe: Besonders Fernando Alonso beweist bei seinem Geschenk Humor",
-   "url": "https://www.formel1.de/nc/150420",
-   "date": "2026-12-24T15:01:04.000Z",
-   "source": "Formel1.de",
-   "sourceId": "formel1de",
-   "lang": "de",
-   "drivers": [
-    "alonso",
-    "norris"
-   ],
-   "teams": [],
-   "team": "aston_martin",
-   "category": "News",
-   "firstSeen": "2026-12-24T18:50:44.398Z"
-  },
-  {
-   "title": "Verstappen, Hamilton, Alonso: Was ihre Teamduelle 2026 offenbaren",
-   "summary": "Nicht jeder Qualifying-Spezialist überzeugte auch im Rennen: Die Formel-1-Teamduelle 2026 offenbaren Unterschiede und kuriose Kräfteverhältnisse",
-   "url": "https://www.formel1.de/nc/150419",
-   "date": "2026-12-24T13:14:04.000Z",
-   "source": "Formel1.de",
-   "sourceId": "formel1de",
-   "lang": "de",
-   "drivers": [
-    "max_verstappen",
-    "hamilton",
-    "alonso"
-   ],
-   "teams": [],
-   "team": "red_bull",
-   "category": "Rennen",
-   "firstSeen": "2026-12-24T18:50:44.398Z"
-  },
-  {
-   "title": "Das \"Rat Pack\": Was ehemalige Formel-1-Fahrer bis heute verbindet",
-   "summary": "Einst träumten sie gemeinsam von der Formel 1, heute treffen sie sich jedes Jahr vor Weihnachten: Wie aus sechs Nachwuchsfahrern das \"Rat Pack\" wurde",
-   "url": "https://www.formel1.de/nc/150418",
-   "date": "2026-12-24T10:24:04.000Z",
-   "source": "Formel1.de",
-   "sourceId": "formel1de",
-   "lang": "de",
-   "drivers": [],
-   "teams": [],
-   "team": null,
-   "category": "News",
-   "firstSeen": "2026-12-24T11:36:46.401Z"
   }
  ]
 }
