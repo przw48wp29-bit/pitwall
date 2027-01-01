@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-31T20:56:38.414Z",
+ "updatedAt": "2027-01-01T12:53:52.461Z",
  "feeds": {
   "formel1de": {
    "ok": true
@@ -9,6 +9,142 @@
   }
  },
  "items": [
+  {
+   "title": "Lawrence Barretto’s 5 bold predictions for the 2027 season",
+   "summary": "Ahead of the 2027 campaign, F1.com's Lawrence Barretto shares his five bold predictions for the season ahead.",
+   "url": "https://www.formula1.com/en/latest/article/lawrence-barrettos-5-bold-predictions-for-the-2027-season.4yfR2wuVaUifHgEl5qG3Xl",
+   "date": "2027-01-01T12:53:52.450Z",
+   "source": "Formula1.com",
+   "sourceId": "f1com",
+   "lang": "en",
+   "drivers": [],
+   "teams": [],
+   "team": null,
+   "category": "News",
+   "firstSeen": "2027-01-01T12:53:52.450Z"
+  },
+  {
+   "title": "Zak Brown verkauft 1.050-PS-McLaren, Charles Leclerc fährt jetzt SUV",
+   "summary": "McLaren-Boss Zak Brown trennt sich von einem ganz besonderen Stück seiner Autosammlung, und bei Charles Leclerc ändern sich offenbar die Prioritäten …",
+   "url": "https://www.formel1.de/nc/150474",
+   "date": "2027-01-01T12:53:29.000Z",
+   "source": "Formel1.de",
+   "sourceId": "formel1de",
+   "lang": "de",
+   "drivers": [
+    "leclerc"
+   ],
+   "teams": [
+    "mclaren"
+   ],
+   "team": "mclaren",
+   "category": "News",
+   "firstSeen": "2027-01-01T12:53:52.450Z"
+  },
+  {
+   "title": "Perez evaluates the success of his return to F1 with Cadillac",
+   "summary": "Sergio Perez has assessed the highs and lows of his return to the grid with newcomers Cadillac.",
+   "url": "https://www.formula1.com/en/latest/article/perez-really-happy-with-return-to-f1-as-he-evaluates-promising-first-season-at-cadillac.2l8x4W2azgpzq2lC7BH52r",
+   "date": "2027-01-01T12:52:52.450Z",
+   "source": "Formula1.com",
+   "sourceId": "f1com",
+   "lang": "en",
+   "drivers": [
+    "perez"
+   ],
+   "teams": [
+    "cadillac"
+   ],
+   "team": "cadillac",
+   "category": "Rennen",
+   "firstSeen": "2027-01-01T12:53:52.450Z"
+  },
+  {
+   "title": "Binotto: Warum eine WM für Bortoleto mehr wert wäre als für Antonelli",
+   "summary": "Gabriel Bortoleto hat vor zwei Jahren noch Isack Hadjar und Kimi Antonelli geschlagen - Warum Mattia Binotto überzeugt ist, dass sich Geduld auszahlen wird",
+   "url": "https://www.formel1.de/nc/150473",
+   "date": "2027-01-01T11:36:04.000Z",
+   "source": "Formel1.de",
+   "sourceId": "formel1de",
+   "lang": "de",
+   "drivers": [
+    "bortoleto",
+    "antonelli",
+    "hadjar"
+   ],
+   "teams": [],
+   "team": "audi",
+   "category": "News",
+   "firstSeen": "2027-01-01T12:53:52.450Z"
+  },
+  {
+   "title": "Pierre Gasly: \"Immer wenn es ein grosses Ergebnis zu holen gab, war ich da\"",
+   "summary": "Pierre Gasly zieht eine positive Bilanz seiner Formel-1-Saison 2026: Warum die nackten Zahlen nur die halbe Wahrheit über seine Leistungen bei Alpine erzählen",
+   "url": "https://www.formel1.de/nc/150472",
+   "date": "2027-01-01T10:15:50.000Z",
+   "source": "Formel1.de",
+   "sourceId": "formel1de",
+   "lang": "de",
+   "drivers": [
+    "gasly"
+   ],
+   "teams": [
+    "alpine"
+   ],
+   "team": "alpine",
+   "category": "News",
+   "firstSeen": "2027-01-01T12:53:52.450Z"
+  },
+  {
+   "title": "Warum Max Verstappen auf den Traum von Ferrari verzichten kann",
+   "summary": "Max Verstappen verrät, welchen Traum er schon mit Dietrich Mateschitz geteilt hat und warum die Nordschleife seine Formel-1-Karriere gerettet hat",
+   "url": "https://www.formel1.de/nc/150471",
+   "date": "2027-01-01T08:55:26.000Z",
+   "source": "Formel1.de",
+   "sourceId": "formel1de",
+   "lang": "de",
+   "drivers": [
+    "max_verstappen"
+   ],
+   "teams": [
+    "ferrari"
+   ],
+   "team": "ferrari",
+   "category": "News",
+   "firstSeen": "2027-01-01T12:53:52.450Z"
+  },
+  {
+   "title": "Brundle über Hamiltons Ferrari-Vertrag: Wo der neue Chef wenig zu melden hat",
+   "summary": "Wer bei Ferrari Teamchef wird, entscheiden John Elkann und Benedetto Vigna - Ob Lewis Hamilton 2028 noch für Ferrari fährt, entscheidet womöglich Hamilton allein",
+   "url": "https://www.formel1.de/nc/150470",
+   "date": "2027-01-01T08:21:02.000Z",
+   "source": "Formel1.de",
+   "sourceId": "formel1de",
+   "lang": "de",
+   "drivers": [
+    "hamilton"
+   ],
+   "teams": [
+    "ferrari"
+   ],
+   "team": "ferrari",
+   "category": "Transfer",
+   "firstSeen": "2027-01-01T12:53:52.450Z"
+  },
+  {
+   "title": "Formel-1-Reglement 2027: Die wichtigsten Regeländerungen im Überblick",
+   "summary": "Kürzere Grand-Prix-Rennen, höhere Leistungsgrenzen bei den Antrieben und weniger Testfahrten: Die wichtigsten Änderungen im Formel-1-Reglement 2027",
+   "url": "https://www.formel1.de/nc/150469",
+   "date": "2027-01-01T07:19:12.000Z",
+   "source": "Formel1.de",
+   "sourceId": "formel1de",
+   "lang": "de",
+   "drivers": [],
+   "teams": [],
+   "team": null,
+   "category": "Regeln",
+   "firstSeen": "2027-01-01T12:53:52.450Z"
+  },
   {
    "title": "Superlizenz als Druckmittel? Was Ben Sulayem den Formel-1-Fahrern sagte",
    "summary": "Erst Wochen nach dem Formel-1-Saisonfinale 2026 wird deutlich, mit welchen Mitteln FIA-Präsident Mohammed Ben Sulayem auf die Fahrer eingewirkt hatte",
@@ -830,134 +966,6 @@
    "team": "alpine",
    "category": "News",
    "firstSeen": "2026-12-26T11:01:17.709Z"
-  },
-  {
-   "title": "The incredible stats behind the 2026 F1 season",
-   "summary": "From Kimi Antonelli’s championship triumph to the overtaking extravaganza in Las Vegas, we’ve rounded up the best statistics from the 2026 Formula 1 season.",
-   "url": "https://www.formula1.com/en/latest/article/in-numbers-the-incredible-statistics-behind-the-2026-f1-season.U4I9VvGOuxwQ07N7Ml1Rr",
-   "date": "2026-12-26T11:00:17.709Z",
-   "source": "Formula1.com",
-   "sourceId": "f1com",
-   "lang": "en",
-   "drivers": [
-    "antonelli"
-   ],
-   "teams": [],
-   "team": "mercedes",
-   "category": "News",
-   "firstSeen": "2026-12-26T11:01:17.709Z"
-  },
-  {
-   "title": "FIA gesteht: Neue Formel-1-Regeln \"deutlich komplexer, als uns lieb ist\"",
-   "summary": "Nikolas Tombazis betont, dass die Formel-1-Saison 2026 \"ziemlich gut\" war, räumt aber ein, dass die Regeln in Bezug auf das Energiemanagement zu komplex sind",
-   "url": "https://www.formel1.de/nc/150427",
-   "date": "2026-12-26T10:00:04.000Z",
-   "source": "Formel1.de",
-   "sourceId": "formel1de",
-   "lang": "de",
-   "drivers": [],
-   "teams": [],
-   "team": null,
-   "category": "Regeln",
-   "firstSeen": "2026-12-26T11:01:17.709Z"
-  },
-  {
-   "title": "Steiner setzt für 2027 auf Red Bull - trotz eines wichtigen Nachteils",
-   "summary": "Günther Steiner traut Red Bull und Max Verstappen 2027 viel zu: Den Führungsumbau nach Horner und Marko sieht er als Chance",
-   "url": "https://www.formel1.de/nc/150426",
-   "date": "2026-12-26T08:19:04.000Z",
-   "source": "Formel1.de",
-   "sourceId": "formel1de",
-   "lang": "de",
-   "drivers": [
-    "max_verstappen"
-   ],
-   "teams": [
-    "red_bull"
-   ],
-   "team": "red_bull",
-   "category": "News",
-   "firstSeen": "2026-12-26T11:01:17.709Z"
-  },
-  {
-   "title": "Formel-1-Legende Jackie Stewart: Diese zwei Fahrer waren \"definitiv die besten\"",
-   "summary": "Für den dreimaligen Formel-1-Weltmeister Jackie Stewart gibt es zwei herausragende Rennfahrer in der Motorsport-Geschichte - Michael Schumacher zählt nicht dazu",
-   "url": "https://www.formel1.de/nc/150425",
-   "date": "2026-12-26T07:25:04.000Z",
-   "source": "Formel1.de",
-   "sourceId": "formel1de",
-   "lang": "de",
-   "drivers": [],
-   "teams": [],
-   "team": null,
-   "category": "News",
-   "firstSeen": "2026-12-26T11:01:17.709Z"
-  },
-  {
-   "title": "\"Unprofessionell\": Welchen Funkspruch an Max Verstappen Lambiase bereut",
-   "summary": "Gianpiero Lambiase nennt einen Funkspruch an Max Verstappen in Ungarn 2024 unprofessionell - Was die Grundlage für das Vertrauen legte",
-   "url": "https://www.formel1.de/nc/150424",
-   "date": "2026-12-25T16:29:04.000Z",
-   "source": "Formel1.de",
-   "sourceId": "formel1de",
-   "lang": "de",
-   "drivers": [
-    "max_verstappen"
-   ],
-   "teams": [],
-   "team": "red_bull",
-   "category": "News",
-   "firstSeen": "2026-12-25T18:45:52.915Z"
-  },
-  {
-   "title": "Ein Arztgerät half McLaren beim Boxenstopp: So funktionierte der Trick",
-   "summary": "McLaren entwickelte in der Ära der Tankstopps in der Formel 1 einen genialen Trick: Mit einem medizinischen Gerät verschaffte sich das Team einen Vorteil",
-   "url": "https://www.formel1.de/nc/150423",
-   "date": "2026-12-25T13:03:51.000Z",
-   "source": "Formel1.de",
-   "sourceId": "formel1de",
-   "lang": "de",
-   "drivers": [],
-   "teams": [
-    "mclaren"
-   ],
-   "team": "mclaren",
-   "category": "News",
-   "firstSeen": "2026-12-25T18:45:52.915Z"
-  },
-  {
-   "title": "Haas’ best and worst moments from 2026",
-   "summary": "It was a season of ups and downs for Haas in 2026.",
-   "url": "https://www.formula1.com/en/latest/article/end-of-year-report-haas-best-and-worst-moments-from-2026-and-driver-head-to-heads.4hszpYZAH0ulQJtu9GrCgU",
-   "date": "2026-12-25T11:36:13.097Z",
-   "source": "Formula1.com",
-   "sourceId": "f1com",
-   "lang": "en",
-   "drivers": [],
-   "teams": [
-    "haas"
-   ],
-   "team": "haas",
-   "category": "News",
-   "firstSeen": "2026-12-25T11:36:13.097Z"
-  },
-  {
-   "title": "10 of the best F1 Secret Santa gifts",
-   "summary": "Take a look at some of the best F1 Secret Santa gifts over the years, including memorable presents from Max Verstappen, Charles Leclerc and Lando Norris.",
-   "url": "https://www.formula1.com/en/latest/article/norris-verstappen-alonso-and-more-10-of-the-best-f1-secret-santa-gifts.59rJiMO85ZywEUCQsvMfsf",
-   "date": "2026-12-25T11:35:13.097Z",
-   "source": "Formula1.com",
-   "sourceId": "f1com",
-   "lang": "en",
-   "drivers": [
-    "max_verstappen",
-    "leclerc",
-    "norris"
-   ],
-   "teams": [],
-   "team": "red_bull",
-   "category": "News",
-   "firstSeen": "2026-12-25T11:36:13.097Z"
   }
  ]
 }
