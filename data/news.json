@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-01T12:53:52.461Z",
+ "updatedAt": "2027-01-01T21:21:35.308Z",
  "feeds": {
   "formel1de": {
    "ok": true
@@ -9,6 +9,74 @@
   }
  },
  "items": [
+  {
+   "title": "Lewis Hamilton: Mit dieser Massnahme fühlt er sich \"zweieinhalb Jahre jünger\"",
+   "summary": "Formel-1-Rekordweltmeister Lewis Hamilton hat seine tägliche Routine vorgestellt, mit der er dem Erschöpfungszustand am Ende einer langen Saison entgegenwirkt",
+   "url": "https://www.formel1.de/nc/150478",
+   "date": "2027-01-01T18:47:05.000Z",
+   "source": "Formel1.de",
+   "sourceId": "formel1de",
+   "lang": "de",
+   "drivers": [
+    "hamilton"
+   ],
+   "teams": [],
+   "team": "ferrari",
+   "category": "News",
+   "firstSeen": "2027-01-01T21:21:35.288Z"
+  },
+  {
+   "title": "Exklusiv: Warum sich Laurent Mekies \"im positiven Sinne\" unwohl fühlt",
+   "summary": "Eineinhalb Jahre nach Amtsantritt spricht Laurent Mekies über die Trendwende bei Red Bull im Jahr 2026 und die Vertragsverlängerung von Max Verstappen",
+   "url": "https://www.formel1.de/nc/150477",
+   "date": "2027-01-01T17:31:04.000Z",
+   "source": "Formel1.de",
+   "sourceId": "formel1de",
+   "lang": "de",
+   "drivers": [
+    "max_verstappen"
+   ],
+   "teams": [
+    "red_bull"
+   ],
+   "team": "red_bull",
+   "category": "Transfer",
+   "firstSeen": "2027-01-01T21:21:35.288Z"
+  },
+  {
+   "title": "\"Stehen unter Zeitdruck\": Warum Cadillac aufhören musste, langfristig zu denken",
+   "summary": "Sergio Perez drängt Cadillac dazu, schneller Fortschritte zu erzielen - und das nicht nur, weil der Mexikaner Ende 2029 aus der Formel 1 zurücktreten will",
+   "url": "https://www.formel1.de/nc/150476",
+   "date": "2027-01-01T16:02:04.000Z",
+   "source": "Formel1.de",
+   "sourceId": "formel1de",
+   "lang": "de",
+   "drivers": [
+    "perez"
+   ],
+   "teams": [
+    "cadillac"
+   ],
+   "team": "cadillac",
+   "category": "News",
+   "firstSeen": "2027-01-01T21:21:35.288Z"
+  },
+  {
+   "title": "Lando Norris: Diese Auszeichnung bewertet er höher als seinen WM-Titel",
+   "summary": "Lando Norris wurde bei den Neujahrsehrungen 2027 von König Charles III. für seine Verdienste um den Motorsport und wohltätige Zwecke zum MBE ernannt",
+   "url": "https://www.formel1.de/nc/150475",
+   "date": "2027-01-01T14:18:04.000Z",
+   "source": "Formel1.de",
+   "sourceId": "formel1de",
+   "lang": "de",
+   "drivers": [
+    "norris"
+   ],
+   "teams": [],
+   "team": "mclaren",
+   "category": "News",
+   "firstSeen": "2027-01-01T21:21:35.288Z"
+  },
   {
    "title": "Lawrence Barretto’s 5 bold predictions for the 2027 season",
    "summary": "Ahead of the 2027 campaign, F1.com's Lawrence Barretto shares his five bold predictions for the season ahead.",
@@ -899,73 +967,6 @@
    "team": "mercedes",
    "category": "Regeln",
    "firstSeen": "2026-12-26T17:42:29.558Z"
-  },
-  {
-   "title": "Die strukturelle Trennung, die Marcin Budkowski bei Cadillac angeht",
-   "summary": "Verbesserungen der Zusammenarbeit zwischen Strecke und Fabrik gehören zu den wichtigsten Punkten auf der langen Liste von Cadillac-Teamchef Marcin Budkowski",
-   "url": "https://www.formel1.de/nc/150430",
-   "date": "2026-12-26T15:12:05.000Z",
-   "source": "Formel1.de",
-   "sourceId": "formel1de",
-   "lang": "de",
-   "drivers": [],
-   "teams": [
-    "cadillac"
-   ],
-   "team": "cadillac",
-   "category": "News",
-   "firstSeen": "2026-12-26T17:42:29.558Z"
-  },
-  {
-   "title": "Entscheidung im Januar: Ferrari lässt sich Zeit bei Teamchef-Entscheidung",
-   "summary": "Ferrari-Präsident John Elkann sondiert Christian Horner, CEO Benedetto Vigna prüft weitere Kandidaten wie Massimo Rivola für die technisch-sportliche Führung",
-   "url": "https://www.formel1.de/nc/150429",
-   "date": "2026-12-26T13:33:04.000Z",
-   "source": "Formel1.de",
-   "sourceId": "formel1de",
-   "lang": "de",
-   "drivers": [],
-   "teams": [
-    "ferrari"
-   ],
-   "team": "ferrari",
-   "category": "News",
-   "firstSeen": "2026-12-26T17:42:29.558Z"
-  },
-  {
-   "title": "Formel-1-Experten: Verstappen war 2026 besser als Weltmeister Antonelli",
-   "summary": "Obwohl Max Verstappen den WM-Titel auch 2026 wieder verpasste, war der Red-Bull-Pilot für mehrere Experten erneut der beste Fahrer im Formel-1-Feld",
-   "url": "https://www.formel1.de/nc/150428",
-   "date": "2026-12-26T11:51:04.000Z",
-   "source": "Formel1.de",
-   "sourceId": "formel1de",
-   "lang": "de",
-   "drivers": [
-    "max_verstappen",
-    "antonelli"
-   ],
-   "teams": [
-    "red_bull"
-   ],
-   "team": "red_bull",
-   "category": "News",
-   "firstSeen": "2026-12-26T17:42:29.558Z"
-  },
-  {
-   "title": "Alpine’s best and worst moments from 2026",
-   "summary": "Alpine enjoyed a marked improvement in 2026, rising up to finish sixth after their disappointing 2025.",
-   "url": "https://www.formula1.com/en/latest/article/end-of-year-report-alpines-best-and-worst-moments-from-2026-and-driver-head-to-heads.n2aoMfyFPeWg06ydYlIlf",
-   "date": "2026-12-26T11:01:17.709Z",
-   "source": "Formula1.com",
-   "sourceId": "f1com",
-   "lang": "en",
-   "drivers": [],
-   "teams": [
-    "alpine"
-   ],
-   "team": "alpine",
-   "category": "News",
-   "firstSeen": "2026-12-26T11:01:17.709Z"
   }
  ]
 }
