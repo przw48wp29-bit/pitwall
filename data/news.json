@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-01T21:21:35.308Z",
+ "updatedAt": "2027-01-02T11:33:31.343Z",
  "feeds": {
   "formel1de": {
    "ok": true
@@ -9,6 +9,97 @@
   }
  },
  "items": [
+  {
+   "title": "Betting stats to learn from before the 2027 season",
+   "summary": "We look back at the important betting lessons to learn from the 2026 season.",
+   "url": "https://www.formula1.com/en/latest/article/betting-stats-you-can-learn-from-ahead-of-the-2027-season.4ZS3tWOTkMj8cvu8jmzZ6b",
+   "date": "2027-01-02T11:33:31.247Z",
+   "source": "Formula1.com",
+   "sourceId": "f1com",
+   "lang": "en",
+   "drivers": [],
+   "teams": [],
+   "team": null,
+   "category": "News",
+   "firstSeen": "2027-01-02T11:33:31.247Z"
+  },
+  {
+   "title": "5 things to be excited for in the 2027 F1 season",
+   "summary": "A new Formula 1 season beckons, with fresh faces, a new-look calendar and exhilarating championship battle all in store …",
+   "url": "https://www.formula1.com/en/latest/article/5-things-to-be-excited-for-in-the-2027-formula-1-season.2VvK2ahHUPxou2WsrxBCKz",
+   "date": "2027-01-02T11:32:31.247Z",
+   "source": "Formula1.com",
+   "sourceId": "f1com",
+   "lang": "en",
+   "drivers": [],
+   "teams": [],
+   "team": null,
+   "category": "Business",
+   "firstSeen": "2027-01-02T11:33:31.247Z"
+  },
+  {
+   "title": "Formel 1 2027: Warum mehr als eine Grand-Prix-Distanz wegfällt",
+   "summary": "Die Formel 1 verkürzt 2027 ihre Rennen: Über die gesamte Saison summiert sich das auf rechnerisch rund 338 Kilometer weniger Renndistanz",
+   "url": "https://www.formel1.de/nc/150482",
+   "date": "2027-01-02T10:46:04.000Z",
+   "source": "Formel1.de",
+   "sourceId": "formel1de",
+   "lang": "de",
+   "drivers": [],
+   "teams": [],
+   "team": null,
+   "category": "Rennen",
+   "firstSeen": "2027-01-02T11:33:31.247Z"
+  },
+  {
+   "title": "Rivola erinnert sich: Jules Bianchis Tipp führte Ferrari zu Charles Leclerc",
+   "summary": "Jules Bianchi empfahl Charles Leclerc bei Ferrari - 2017 setzte sich der Monegasse im direkten Formel-2-Duell gegen Antonio Fuoco durch",
+   "url": "https://www.formel1.de/nc/150481",
+   "date": "2027-01-02T09:43:51.000Z",
+   "source": "Formel1.de",
+   "sourceId": "formel1de",
+   "lang": "de",
+   "drivers": [
+    "leclerc"
+   ],
+   "teams": [
+    "ferrari"
+   ],
+   "team": "ferrari",
+   "category": "News",
+   "firstSeen": "2027-01-02T11:33:31.247Z"
+  },
+  {
+   "title": "FIA-Präsident Ben Sulayem erwägt Gehaltsgrenze für Formel-1-Fahrer",
+   "summary": "FIA-Präsident Mohammed Ben Sulayem will die Fahrergehälter in der Formel 1 begrenzen - Die höchsten Einkommen lägen bei mehr als 110 Millionen Dollar",
+   "url": "https://www.formel1.de/nc/150480",
+   "date": "2027-01-02T08:21:04.000Z",
+   "source": "Formel1.de",
+   "sourceId": "formel1de",
+   "lang": "de",
+   "drivers": [],
+   "teams": [],
+   "team": null,
+   "category": "Regeln",
+   "firstSeen": "2027-01-02T11:33:31.247Z"
+  },
+  {
+   "title": "Formel-1-Experte: Ferrari hätte 2026 erfolgreicher sein müssen",
+   "summary": "Ferrari holte in den letzten vier Rennen der Formel-1-Saison 2026 lediglich 41 Punkte, während beispielsweise McLaren im gleichen Zeitraum auf 119 Zähler kam",
+   "url": "https://www.formel1.de/nc/150479",
+   "date": "2027-01-02T06:13:05.000Z",
+   "source": "Formel1.de",
+   "sourceId": "formel1de",
+   "lang": "de",
+   "drivers": [],
+   "teams": [
+    "ferrari",
+    "mclaren"
+   ],
+   "team": "ferrari",
+   "category": "Rennen",
+   "firstSeen": "2027-01-02T11:33:31.247Z"
+  },
   {
    "title": "Lewis Hamilton: Mit dieser Massnahme fühlt er sich \"zweieinhalb Jahre jünger\"",
    "summary": "Formel-1-Rekordweltmeister Lewis Hamilton hat seine tägliche Routine vorgestellt, mit der er dem Erschöpfungszustand am Ende einer langen Saison entgegenwirkt",
@@ -873,100 +964,6 @@
    "team": "rb",
    "category": "News",
    "firstSeen": "2026-12-27T11:12:42.719Z"
-  },
-  {
-   "title": "The F1 drivers' best side quests of 2026",
-   "summary": "From launching businesses and helping the next generation to competing in other racing championships, F1 drivers have been keeping busy away from the grid in 2026, from Max Verstappen, George Russell and Lando Norris.",
-   "url": "https://www.formula1.com/en/latest/article/from-verstappen-to-norris-the-f1-drivers-best-side-quests-of-2026.2MV5RBne0BcFZbGbAeNRZR",
-   "date": "2026-12-27T11:10:42.719Z",
-   "source": "Formula1.com",
-   "sourceId": "f1com",
-   "lang": "en",
-   "drivers": [
-    "max_verstappen",
-    "russell",
-    "norris"
-   ],
-   "teams": [],
-   "team": "red_bull",
-   "category": "Rennen",
-   "firstSeen": "2026-12-27T11:12:42.719Z"
-  },
-  {
-   "title": "Eddie Irvine: Wie Michael Schumacher im Katastrophen-Ferrari siegte",
-   "summary": "Eddie Irvine hielt Ferraris F310 für ein miserables Auto - Michael Schumacher gewann damit trotzdem drei Rennen",
-   "url": "https://www.formel1.de/nc/150435",
-   "date": "2026-12-27T10:29:05.000Z",
-   "source": "Formel1.de",
-   "sourceId": "formel1de",
-   "lang": "de",
-   "drivers": [],
-   "teams": [
-    "ferrari"
-   ],
-   "team": "ferrari",
-   "category": "Rennen",
-   "firstSeen": "2026-12-27T11:12:42.719Z"
-  },
-  {
-   "title": "Honda erklärt, warum seine Verbrennungstechnik 2026 nicht mehr funktionierte",
-   "summary": "Hondas schnelle Verbrennung brachte unter dem alten Reglement Vorteile - 2026 erschwerten geringerer Kraftstofffluss und niedrigere Verdichtung den Einsatz",
-   "url": "https://www.formel1.de/nc/150434",
-   "date": "2026-12-27T08:19:04.000Z",
-   "source": "Formel1.de",
-   "sourceId": "formel1de",
-   "lang": "de",
-   "drivers": [],
-   "teams": [],
-   "team": null,
-   "category": "Regeln",
-   "firstSeen": "2026-12-27T11:12:42.719Z"
-  },
-  {
-   "title": "Nur ein Grand Prix ohne Neutralisation: Die aussergewöhnliche F1-Statistik 2026",
-   "summary": "Bei 95,7 Prozent aller Grands Prix 2026 kam das Safety-Car oder das virtuelle Safety-Car zum Einsatz: Wie aussergewöhnlich dieser Wert im Vergleich ist",
-   "url": "https://www.formel1.de/nc/150433",
-   "date": "2026-12-27T07:28:04.000Z",
-   "source": "Formel1.de",
-   "sourceId": "formel1de",
-   "lang": "de",
-   "drivers": [],
-   "teams": [],
-   "team": null,
-   "category": "Rennen",
-   "firstSeen": "2026-12-27T11:12:42.719Z"
-  },
-  {
-   "title": "Kimi Antonelli ist der jüngste Formel-1-Weltmeister - aber nicht der schnellste",
-   "summary": "Kimi Antonelli brauchte 43 Grand-Prix-Starts bis zu seinem ersten WM-Titel in der Formel 1 - In der Geschichte der Königsklasse schafften es zwölf Fahrer schneller",
-   "url": "https://www.formel1.de/nc/150432",
-   "date": "2026-12-26T17:45:04.000Z",
-   "source": "Formel1.de",
-   "sourceId": "formel1de",
-   "lang": "de",
-   "drivers": [
-    "antonelli"
-   ],
-   "teams": [],
-   "team": "mercedes",
-   "category": "News",
-   "firstSeen": "2026-12-26T21:57:09.478Z"
-  },
-  {
-   "title": "118 überzählige Komponenten: Die Motorenbilanz der Formel 1 2026",
-   "summary": "Mercedes überzeugt, Honda hat erheblichen Nachholbedarf: Was der Verbrauch an Antriebskomponenten über die erste Saison unter dem neuen Reglement verrät",
-   "url": "https://www.formel1.de/nc/150431",
-   "date": "2026-12-26T16:29:04.000Z",
-   "source": "Formel1.de",
-   "sourceId": "formel1de",
-   "lang": "de",
-   "drivers": [],
-   "teams": [
-    "mercedes"
-   ],
-   "team": "mercedes",
-   "category": "Regeln",
-   "firstSeen": "2026-12-26T17:42:29.558Z"
   }
  ]
 }
